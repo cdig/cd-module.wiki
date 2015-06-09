@@ -1,4 +1,3 @@
-# Goals for 2.0
 Here are the planned goals for a new version of cd-module (and related systems). If you are reading this, and you have specific goals of your own for a next major version of this tech, please add them in a new section here. If you have individual feature requests, open an issue and assign it to the "2.0" milestone.
 
 ## Progressive Enhancement
