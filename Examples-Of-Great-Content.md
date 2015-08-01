@@ -8,3 +8,5 @@ Con: The writing and concept are pretty bad. The site is janky on Safari. It pro
 #### http://www.nytimes.com/interactive/2015/07/30/world/asia/what-china-has-been-building-in-the-south-china-sea.html
 
 Pro: The article works every bit as well on iPhone as it does on a Mac. Nice use of interactivity (using it only where necessary, not just for pointless flashiness). The many "cd-map"-like graphics are excellently done, especially considering the need to be highly responsive.
+
+Con: About halfway down the article, they have a graphic showing how a dredger sucks up sediment from the seabed and pipes it to the reef. The graphic is greatly wider than it is tall, so getting it to work on iPhone in portrait would be a hard challenge. So on iPhone, it just doesn't even show the graphic at all. Which.. is one solution, I guess.
