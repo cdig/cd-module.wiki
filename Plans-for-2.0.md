@@ -9,7 +9,7 @@ Work should happen in a branch named `2.0` (or somesuch). It should be completel
 * New layout primitives, deprecating cd-row / cd-map / center-block / etc. See also, the "breaking" version of this feature.
 * Aggressively pursue better HTTP performance — better use of cache-friendly modules, balanced against the benefits of concat+min. Likewise, pursue CDN support.
 * Consider using [Duo](http://duojs.org) instead of Bower
-* Better page locking. Activities should lock on themselves (rather than the cd-page their inside of). You should be able to move the lock point. You should be able to create a lock point and trigger, which can be controlled from module code (eg: you have to click a button 5 times to unlock the next bit of content — not something that warrants a full cd-activity).
+* Better page locking. Activities should lock on themselves (rather than the cd-page they're inside of). You should be able to move the lock point. You should be able to create a lock point and trigger, which can be controlled from module code (eg: you have to click a button 5 times to unlock the next bit of content — not something that warrants a full cd-activity).
 
 ### Potential Breaking Changes
 * Add support for Gulp, and kill the dependency on CodeKit.
