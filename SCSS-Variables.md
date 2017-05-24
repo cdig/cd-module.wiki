@@ -30,9 +30,9 @@ $medium-pressure: #F70;
 $high-pressure: #F00;
 $vacuum-pressure: #F0F;
 
-// ELECTRICAL COLORS (not variables yet)
-electric - #00DAFF RGB(0,218,255)
-magnetic - #8D02FF RGB(141,2,155)
+// ELECTRICAL COLORS
+$electric: #00DAFF
+$magnetic: #8D02FF
 
 // LBS COLORS
 $silver: hsl(210,  12%, 80%); // #c6ccd2
@@ -43,7 +43,7 @@ $red:    hsl(  2,  75%, 53%); // #e1332d
 $orange: hsl( 25, 100%, 59%); // #ff852e
 $yellow: hsl( 43, 100%, 50%); // #ffb700
 $green:  hsl(130,  85%, 35%); // #0da527
-$blue: 	 #0063be;             // approximately hsl(209, 100%, 37%)
+$blue: 	 hsl(209, 100%, 37%); // #0063be
 $indigo: hsl(270,  50%, 58%); // #945ec9
 $violet: hsl(330,  55%, 50%); // #c63980
 
