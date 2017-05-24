@@ -1,6 +1,6 @@
 Here's a list of SCSS variables available in cd-module. You can use them in your stylesheets like so:
 
-```scss
+```css
 .my-thing {
   color: $red;
   @media (max-width: $iPhoneLandscape) {
