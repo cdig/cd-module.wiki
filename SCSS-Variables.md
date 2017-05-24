@@ -1,0 +1,56 @@
+Here's a list of SCSS variables available in cd-module. You can use them in your stylesheets like so:
+
+```scss
+.my-thing {
+  color: $red;
+  @media (max-width: $iPhoneLandscape) {
+    display: none;
+  }
+}
+```
+
+Colors are given in HSL to encourage tweaking. How does that work? Well, instead of using the variable directly, you'd copy-paste the actual HSL values on this wiki page, paste them into your stylesheet, and tweak them to find just the right color for your needs. In short, use the variable when you want to stick with the standard value (and get auto updates when that value changes), or copy-paste the value to make your own customizations.
+
+Don't forget, you can use these colors in HTML as [classes](CSS Classes), too.
+
+```scss
+// SIZES
+$maxPageWidth: 64rem;
+$maxLineLength: 42em;
+$iPadLandscape: 1024px;
+$iPadPortrait: 768px;
+$iPhoneLandscape: 667px;
+$iPhonePortrait: 375px;
+
+// HYDRAULIC PRESSURE COLORS
+$atmospheric-pressure: #00F;
+$no-pressure: #00F;
+$low-pressure: #FF0;
+$medium-pressure: #F70;
+$high-pressure: #F00;
+$vacuum-pressure: #F0F;
+
+// ELECTRICAL COLORS (not variables yet)
+electric - #00DAFF RGB(0,218,255)
+magnetic - #8D02FF RGB(141,2,155)
+
+// LBS COLORS
+$silver: hsl(210,  12%, 80%); // #c6ccd2
+$grey:   hsl(210,   9%, 52%); // #7a8590
+$smoke:  hsl(210,  12%, 26%); // #3a424a
+
+$red:    hsl(  2,  75%, 53%); // #e1332d
+$orange: hsl( 25, 100%, 59%); // #ff852e
+$yellow: hsl( 43, 100%, 50%); // #ffb700
+$green:  hsl(130,  85%, 35%); // #0da527
+$blue: 	 #0063be;             // approximately hsl(209, 100%, 37%)
+$indigo: hsl(270,  50%, 58%); // #945ec9
+$violet: hsl(330,  55%, 50%); // #c63980
+
+$teal:   hsl(180, 100%, 29%); // #009494
+$mint:   hsl(153,  80%, 41%); // #15bc71
+$pink:   hsl(357, 100%, 75%); // #ff8086
+$brown:  hsl( 23,  40%, 46%); // #a46a46
+$navy:   hsl(235,  52%, 22%); // #1b2055
+$maroon: hsl(359,  65%, 40%); // #a82426
+```
