@@ -26,7 +26,7 @@ Other components documented elsewhere: [cd-map](https://github.com/cdig/cd-map),
 <cd-text-bubble class="red">Text in here goes in a red bubble.</cd-text-bubble>
 ```
 
-Color as you wish with the [background color classes](Module-CSS-Classes#colors).
+Color as you wish with the [background color classes](css-classes#colors).
 
 <br>
 
@@ -109,8 +109,7 @@ Et Tu, Q? is part of the cd-module project itself, so if you'd like to file issu
 
 ## cd-page
 This custom element is the highest-level grouping of content within a module.
-Following the example of the [module starter](https://github.com/cdig/cd-module-starter),
-your module will have a `source/pages` folder.
+Your module will have a `source/pages` folder.
 Each file in this folder will have exactly one `<cd-page>` element that wraps all the page contents.
 You'll import all of these page files into the `<body>` of the `index.kit` for your module.
 
