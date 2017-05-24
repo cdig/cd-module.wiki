@@ -1,5 +1,7 @@
 This page lists all the variables available in cd-module.
 
+<br>
+
 ### Overview
 
 You can use them in your stylesheets like so:
