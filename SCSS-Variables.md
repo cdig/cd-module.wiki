@@ -1,4 +1,8 @@
-Here's a list of SCSS variables available in cd-module. You can use them in your stylesheets like so:
+This page lists all the variables available in cd-module.
+
+### Overview
+
+You can use them in your stylesheets like so:
 
 ```scss
 .my-thing {
@@ -13,6 +17,8 @@ Here's a list of SCSS variables available in cd-module. You can use them in your
 Colors are given in HSL to encourage tweaking. How does that work? Well, instead of using the variable directly, you'd copy-paste the actual HSL values on this wiki page, paste them into your stylesheet, and tweak them to find just the right color for your needs. In short, use the variable when you want to stick with the standard value (and get auto updates when that value changes), or copy-paste the value to make your own customizations.
 
 Don't forget, you can use these colors in HTML as [classes](CSS Classes), too.
+
+### Variables
 
 ```scss
 // SIZES
