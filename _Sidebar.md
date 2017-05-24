@@ -10,3 +10,5 @@ Jump to [cd-module Wiki](https://github.com/cdig/cd-module/wiki)<br>
 * [[Embedded Content]]
 * [[Responsive Content]]
 * [[SCSS Variables]]
+
+* [[Upgrading old content to v4]]
