@@ -1,9 +1,3 @@
-This page lists all the variables available in cd-module.
-
-<br>
-
-### Overview
-
 You can use them in your stylesheets like so:
 
 ```scss
@@ -20,7 +14,7 @@ Colors are given in HSL to encourage tweaking. How does that work? Well, instead
 
 Don't forget, you can use these colors in HTML as [classes](CSS Classes), too.
 
-### Variables
+## Variables
 
 ```scss
 // SIZES
