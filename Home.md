@@ -1,1 +1,1 @@
-Welcome to the cd-module wiki!
+### Note: The cd-module wiki is in the process of being updated for v4.
