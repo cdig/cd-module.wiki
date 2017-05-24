@@ -31,8 +31,8 @@ $high-pressure: #F00;
 $vacuum-pressure: #F0F;
 
 // ELECTRICAL COLORS
-$electric: #00DAFF
-$magnetic: #8D02FF
+$electric: #00DAFF;
+$magnetic: #8D02FF;
 
 // LBS COLORS
 $silver: hsl(210,  12%, 80%); // #c6ccd2
@@ -53,4 +53,6 @@ $pink:   hsl(357, 100%, 75%); // #ff8086
 $brown:  hsl( 23,  40%, 46%); // #a46a46
 $navy:   hsl(235,  52%, 22%); // #1b2055
 $maroon: hsl(359,  65%, 40%); // #a82426
+
+$transparent: transparent;
 ```
