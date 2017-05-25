@@ -1,4 +1,4 @@
-In your cd-module, there's a file at `source/styles/fonts.scss`. It'll look like something like this:
+In your cd-module, there's a file at `source/styles/fonts.scss` that looks like:
 
 ```scss
 // Lato is our main official CDIG/LBS font. Pick the variants you'd like.
