@@ -8,6 +8,7 @@ Jump to [cd-module Wiki](https://github.com/cdig/cd-module/wiki)<br>
 * [[Components]]
 * [[CSS Classes]]
 * [[Embedded Content]]
+* [[Fonts]]
 * [[Responsive Content]]
 * [[SCSS Variables]]
 * [[Upgrading old content to v4]]
