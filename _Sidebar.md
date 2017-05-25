@@ -4,7 +4,6 @@ Jump to [cd-module Wiki](https://github.com/cdig/cd-module/wiki)<br>
 
 # [cd-module Wiki](Home)
 
-### Overview
 * [[Components]]
 * [[CSS Classes]]
 * [[Embedded Content]]
