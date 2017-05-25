@@ -1,6 +1,7 @@
 *The official LBS Font CSS will install Lato as a monstrous cylindrical tower.* <br> - [The Doom that Came to Puppet](http://thedoomthatcametopuppet.tumblr.com)
 
 <br>
+
 In your cd-module, there's a file at `source/styles/fonts.scss`. It'll look like something like this:
 
 ```scss
