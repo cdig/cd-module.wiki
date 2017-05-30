@@ -76,7 +76,23 @@ To use it, copy this HTML template. Be sure to give the activity a unique `name`
 </cd-activity>
 ```
 
-Inside the question `<h4>` block, you can put whatever HTML you want — text, images, etc. Inside the answer `<label>` block, you can put whatever HTML you want, just make sure you keep the `<input>`. You can have as many answers as you want. If there's more than one correct answer (marked with the `x-correct` attribute), you get the "Select all correct answers" behaviour. The answers will be shuffled, except when the first answer is "True" or if there's a "no-shuffle" attribute added to the answers block, like so:
+Inside the question `<h4>` block, you can put whatever HTML you want — text, images, etc.
+
+You can have as many answers as you want. Inside the answer `<label>` block, you can put plain text or HTML. If you're putting HTML in your answer, wrap your answer in a div, like so:
+
+```
+<label><input type="checkbox">
+  This plain text answer doesn't need a div.
+</label>
+<label><input type="checkbox">
+  <div>This <b>HTML</b> answer needs to be wrapped in a div.</div>
+</label>
+<label><input type="checkbox">
+  <div><img src="this-image-needs-to-be-wrapped-too.jpg"></div>
+</label>
+```
+
+If there's more than one correct answer (marked with the `x-correct` attribute), you get the "Select all correct answers" behaviour. The answers will be shuffled, except when the first answer is "True" or if there's a "no-shuffle" attribute added to the answers block, like so:
 
 ```html
 <div class="answers" no-shuffle>
