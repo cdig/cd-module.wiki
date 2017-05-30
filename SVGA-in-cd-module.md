@@ -10,7 +10,7 @@ _Is this SVGA unique to this module? Or is it shared by several modules, or also
 * If this SVGA is meant to be used in several places, you'd probably be better off creating the SVGA as a standalone first, and then linking it into the module.
 * You're not locked into an either-or situation — there's a nice way to switch between compiling inside a module, and compiling standalone, when you're ready to get a little more advanced. (If you want to learn this, ask Ivan to show you)
 
-### Auto-Compiling Inside a Module
+### Creating a New Auto-Compiling SVGA Inside a Module
 
 1. Create a folder named `svga` in your cd-module project root (that is, _right beside_ the `source` folder).
 
