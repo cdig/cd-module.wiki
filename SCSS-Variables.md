@@ -18,32 +18,34 @@ Don't forget, you can use these colors in HTML as [[CSS Classes]], too.
 
 ```scss
 // SIZES
-$maxPageWidth: 64rem;
-$maxLineLength: 42em;
+$maxPageWidth: 60rem;
+$maxLineLength: 44rem;
 $iPadLandscape: 1024px;
 $iPadPortrait: 768px;
-$iPhoneLandscape: 667px;
+$iPhoneLandscape: 666px; // This is cheesed by 1px, because when we say (max-width: $iPhoneLandscape) we want it to apply to things smaller than a sideways iPhone
 $iPhonePortrait: 375px;
 
 // LBS COLORS
-$silver: hsl(210,  12%, 80%); // #c6ccd2
-$grey:   hsl(210,   9%, 52%); // #7a8590
-$smoke:  hsl(210,  12%, 26%); // #3a424a
+$white:  white;
+$silver: hsl(220,  15%, 80%);
+$grey:   hsl(220,   9%, 52%);
+$smoke:  hsl(227,  15%, 25%);
+$black:  black;
 
-$red:    hsl(  2,  75%, 53%); // #e1332d
-$orange: hsl( 25, 100%, 59%); // #ff852e
-$yellow: hsl( 43, 100%, 50%); // #ffb700
-$green:  hsl(130,  85%, 35%); // #0da527
-$blue: 	 hsl(223,  45%, 45%); // #3f5ca6
-$indigo: hsl(270,  50%, 58%); // #945ec9
-$violet: hsl(330,  55%, 50%); // #c63980
+$red:    hsl(  2,  75%, 53%);
+$orange: hsl( 25, 100%, 59%);
+$yellow: hsl( 43, 100%, 50%);
+$green:  hsl(130,  85%, 35%);
+$blue: 	 hsl(223,  45%, 45%);
+$indigo: hsl(270,  50%, 58%);
+$violet: hsl(330,  55%, 50%);
 
-$teal:   hsl(180, 100%, 29%); // #009494
-$mint:   hsl(153,  80%, 41%); // #15bc71
-$pink:   hsl(357, 100%, 75%); // #ff8086
-$brown:  hsl( 23,  40%, 46%); // #a46a46
-$navy:   hsl(235,  52%, 22%); // #1b2055
-$maroon: hsl(359,  65%, 40%); // #a82426
+$teal:   hsl(180, 100%, 29%);
+$mint:   hsl(153,  80%, 41%);
+$pink:   hsl(357, 100%, 75%);
+$brown:  hsl( 23,  40%, 46%);
+$navy:   hsl(235,  52%, 22%);
+$maroon: hsl(359,  65%, 40%);
 
 $transparent: transparent;
 
@@ -68,5 +70,4 @@ $newButtonBlueActive: hsl(180, 100%, 32%);
 $dark-blue: #0045AF;
 $light-blue: #0084AF;
 $light-green: #99ff66;
-
 ```
