@@ -25,18 +25,6 @@ $iPadPortrait: 768px;
 $iPhoneLandscape: 667px;
 $iPhonePortrait: 375px;
 
-// HYDRAULIC PRESSURE COLORS
-$atmospheric-pressure: #00F;
-$no-pressure: #00F;
-$low-pressure: #FF0;
-$medium-pressure: #F70;
-$high-pressure: #F00;
-$vacuum-pressure: #F0F;
-
-// ELECTRICAL COLORS
-$electric: #00DAFF;
-$magnetic: #8D02FF;
-
 // LBS COLORS
 $silver: hsl(210,  12%, 80%); // #c6ccd2
 $grey:   hsl(210,   9%, 52%); // #7a8590
@@ -58,4 +46,27 @@ $navy:   hsl(235,  52%, 22%); // #1b2055
 $maroon: hsl(359,  65%, 40%); // #a82426
 
 $transparent: transparent;
+
+// HYDRAULIC PRESSURE COLORS
+$atmospheric-pressure: #00F;
+$no-pressure: #00F;
+$low-pressure: #FF0;
+$medium-pressure: #F70;
+$high-pressure: #F00;
+$vacuum-pressure: #F0F;
+
+// ELECTRICAL COLORS
+$electric: #00DAFF;
+$magnetic: #8D02FF;
+
+// UI COLORS
+$newButtonBlue: hsl(220, 55%, 55%);
+$newButtonBlueHover: hsl(220, 55%, 52%);
+$newButtonBlueActive: hsl(180, 100%, 32%);
+
+// OTHER COLORS
+$dark-blue: #0045AF;
+$light-blue: #0084AF;
+$light-green: #99ff66;
+
 ```
