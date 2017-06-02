@@ -1,6 +1,6 @@
 New in v4, SVGAs can be automatically compiled and prepared for your module, making it much easier to build animation-rich lessons.
 
-### When Should I Do This?
+## When Should I Do This?
 
 Right off the bat, you have a big decision to make:
 
@@ -10,7 +10,7 @@ _Is this SVGA unique to this module? Or is it shared by several modules, or also
 * If this SVGA is meant to be used in several places, you'd probably be better off creating the SVGA as a standalone first, and then linking it into the module.
 * You're not locked into an either-or situation — there's a nice way to switch between compiling inside a module, and compiling standalone, when you're ready to get a little more advanced. (If you want to learn this, ask Ivan to show you)
 
-### Creating a New Auto-Compiling SVGA Inside a Module
+## Creating a New Auto-Compiling SVGA Inside a Module
 
 1. Create a folder named `svga` in your cd-module project root (that is, _right beside_ the `source` folder).
 
@@ -25,11 +25,17 @@ _Is this SVGA unique to this module? Or is it shared by several modules, or also
 1. To load the SVGA into a module page, write an `<object>` tag as normal for SVGA. The file path will be `svga/name-of-svga.html`. For instance:
 
 ```html
-<object data="svga/three-section-valve.html" x-autosize></object>
+<object x-autosize data="svga/three-section-valve.html"></object>
 ```
 
 That's it, that's all.
 
-### Loading a Standalone SVGA Into a Module
+## Loading a Standalone SVGA Into a Module
 
-This feature isn't ready yet.
+Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field at the bottom labelled `Embed in a cd-module`. Copy the contents of this field, and use it as the `src` attribute in your object. For instance:
+
+```html
+<object x-autosize data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
+```
+
+This method of embedding comes with a caveat: you need to be logged-in to LBS in whatever browser you're using. If you get an "Access Denied" or similar error, that means you aren't logged in.
