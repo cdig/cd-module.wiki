@@ -32,10 +32,10 @@ That's it, that's all.
 
 ## Loading a Standalone SVGA Into a Module
 
-Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field at the bottom labelled `Embed in a cd-module`. Copy the contents of this field, and use it as the `src` attribute in your object. For instance:
+Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field at the bottom labelled `Embed in a cd-module`. Copy the contents of this field, and use it as the `data` attribute in your object. For instance:
 
 ```html
-<object x-autosize data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
+<object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
 ```
 
 This method of embedding comes with a caveat: you need to be logged-in to LBS in whatever browser you're using. If you get an "Access Denied" or similar error, that means you aren't logged in.
