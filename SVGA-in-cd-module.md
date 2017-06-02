@@ -1,4 +1,4 @@
-There are two approaches to embedding an SVGA inside a cd-module. First, we'll look at the new auto-compiling feature for module-specific SVGAs. Second, we'll look at embedding an SVGA from LBS, so that it can be used by multiple modules or offered as standalone content.
+There are two approaches to embedding an SVGA inside a cd-module. First, we'll look at the new auto-compiling feature for module-specific SVGAs. Second, we'll look at embedding an SVGA from LBS, so that it can be used by multiple modules and offered as standalone content.
 
 <br>
 
