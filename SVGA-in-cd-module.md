@@ -38,4 +38,4 @@ Start your SVGA as a standalone project. When you're ready, deploy it to LBS. Wh
 <object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
 ```
 
-This method of embedding comes with a caveat: you need to be logged-in to LBS in whatever browser you're using. If you get an "Access Denied" or similar error, that means you aren't logged in.
+This method of embedding comes with a caveat: you need to be logged-in to LBS in whatever browser you're using. If you see an "Access Denied" or similar error in the browser, or a `403` error in your browser console, that means you aren't logged in.
