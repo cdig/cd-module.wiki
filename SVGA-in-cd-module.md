@@ -1,16 +1,10 @@
-New in v4, SVGAs can be automatically compiled and prepared for your module, making it much easier to build animation-rich lessons.
+There are two approaches to embedding an SVGA inside a cd-module. First, we'll look at the new auto-compiling feature for module-specific SVGAs. Second, we'll look at embedding an SVGA from LBS, so that it can be used by multiple modules or offered as standalone content.
 
-## When Should I Do This?
+<br>
 
-Right off the bat, you have a big decision to make:
+# Auto-Compiling
 
-_Is this SVGA unique to this module? Or is it shared by several modules, or also published standalone?_
-
-* If this SVGA is a module-specific one-off, you'll benefit from the new auto-compiling! Yay!
-* If this SVGA is meant to be used in several places, you'd probably be better off creating the SVGA as a standalone first, and then linking it into the module.
-* You're not locked into an either-or situation — there's a nice way to switch between compiling inside a module, and compiling standalone, when you're ready to get a little more advanced. (If you want to learn this, ask Ivan to show you)
-
-## Creating a New Auto-Compiling SVGA Inside a Module
+### Auto-Compile a Brand New SVGA
 
 1. Create a folder named `svga` in your cd-module project root (that is, _right beside_ the `source` folder).
 
@@ -28,19 +22,23 @@ _Is this SVGA unique to this module? Or is it shared by several modules, or also
 <object x-autosize data="svga/three-section-valve.html"></object>
 ```
 
-That's it, that's all.
+### Auto-Compile an Existing SVGA
 
-## Loading a Standalone SVGA Into a Module
+Follow the instructions above, but instead of creating a new SVGA, just move your existing SVGA project folder to the right place. Make sure that project folder is clean (as in `cdig clean`).
 
-Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field at the bottom labelled `Embed in a cd-module`. Copy the contents of this field, and use it as the `data` attribute in your object. For instance:
+<br>
+
+# Embedding from LBS
+
+Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field at the bottom labelled `Embed in a cd-module`. Copy the contents of this field, and use it as the `data` attribute in an <object> in your cd-module:
 
 ```html
 <object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
 ```
 
-#### Caveats
+### Caveats
 
-* You need to be logged-in to LBS in whatever browser you're using. If you see an "Access Denied" or similar error in the browser, or a `403` error in your browser console, that means you aren't logged in.
-* If you update the SVGA, you need to grab the new embed URL and then update (and re-deploy) and modules where this SVGA is embedded.
+* You need to be logged-in to LBS in whatever browser you're using whenever you work on this module. If you see an "Access Denied" or similar error in the browser, or a `403` error in your browser console, that means you aren't logged in. Once you log in, the cookies set by LBS should be good for 24 hours. You do not need to keep LBS open in a window.
+* If you update the SVGA, you need to grab the new embed URL and then update and re-deploy any modules where this SVGA is embedded.
 
-It's also possible to embed a cd-module inside a cd-module using this technique. If this is something you'd like to do (eg: for puzzles), I'll figure out how to make it work nicely.
+_(It's also possible to embed a cd-module inside a cd-module using this technique. If this is something you'd like to do (eg: for puzzles), I'll figure out how to make it work nicely.)_
