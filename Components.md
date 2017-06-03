@@ -5,10 +5,11 @@
 - [Et Tu, Q?](#et-tu-q)
 - [cd-page](#cd-page)
 - [cd-main](#cd-main)
+- [cd-map](#cd-map)
 - [cd-row](#cd-row)
 - [call-out](#call-out)
 
-Other components documented elsewhere: [cd-map](https://github.com/cdig/cd-map), [Piece It Together](https://github.com/cdig/piece-it-together).
+Other components documented elsewhere: [Piece It Together](https://github.com/cdig/piece-it-together).
 
 <br>
 
@@ -177,6 +178,151 @@ This is a great way to showcase beautiful photos.
 
 **Requirements:**
 * The cd-main element must be a direct child of a cd-page.
+
+<br>
+
+## cd-map
+
+Perfectly scalable layouts, responsive both horizontally and vertically. It works beautifully with the [Editor](https://github.com/cdig/editor).
+
+### Motivation
+
+With an uncanny mixture of padding, width, margin, absolute positioning, and magic,
+cd-map gives you graphical CSS layouts that look and behave like a real vector graphic, or a photo.
+They scale up and down perfectly, keeping everything in exact proportion.
+
+You get to control how text is handled. By default, it does not scale (because that'd be silly),
+but rather slides around on the image, to fit in the most comfortable location at any size. If you wanna cheese your way to an SVG-like behaviour, simply throw a `scale-text` attr on the map itself.
+
+Using cd-map, you can even make content that is vertically-responsive, that scales down or up
+based on the amount of available height, in addition to being perfectly horizontally responsive.
+
+And of course, you can use CSS breakpoints to dynamically switch layouts,
+CSS animations and transitions to move things around,
+and whatever hand-written styling you'd like to spice things up.
+
+### Markup
+
+```html
+<cd-map>
+  <img src="background.png">
+  <img pin         class="wellhead"    src="image/wellhead.png">
+  <img pin         class="valve1"      src="image/hamer-valve.png">
+  <img pin         class="valve2"      src="image/hamer-valve.png">
+  <img pin         class="quintuplex"  src="image/quintuplex.png">
+  <div pin="right" class="text">This is the pumping circuit.</div>
+</cd-map>
+```
+
+Most commonly, you'll use a single background element like an img or object,
+and a bunch of `pin`ned images and text positioned against the background.
+
+#### pin
+
+The `pin` attribute makes an element absolutely positioned within cdMap,
+and gives that element helpful default values.
+You can override these defaults with [your own values](#styling) as needed.
+
+#### pin valves
+
+The (optional) values of the `pin` attribute are used to set the registration/origin point:
+When the content moves and scales, it'll scale relative to this point.
+You can use any combination of X and Y values: `left`, `center`, `right`, and `top`, `middle`, `bottom`.
+The default (when no value is given) is `top left`.
+Most of the time, you only need to adjust the registration point for elements that don't scale,
+like text or flow content.
+
+```html
+  <!-- These three are the same -->
+  <img pin            class="" src="">
+  <img pin="top left" class="" src="">
+  <img pin="left top" class="" src="">
+  
+  <!-- These three are the same -->
+  <img pin="top"        class="" src="">
+  <img pin="top center" class="" src="">
+  <img pin="center top" class="" src="">
+  
+  <!-- These two are the same -->
+  <img pin="center"        class="" src="">
+  <img pin="center center" class="" src="">
+  
+  <!-- These are invalid -->
+  <img pin="top top"    class="" src="">
+  <img pin="left right" class="" src="">
+```
+
+#### editable
+
+The `editable` attribute activates the [Editor](https://github.com/cdig/editor) for that element.
+
+```html
+  <img editable pin="right" class="" src="">
+````
+
+### Styling
+
+```scss
+cd-map {
+  .wellhead {
+    left: 14.55%;
+    margin-top: 24.66%;
+    width: 11.45%;
+  }
+  
+  .valve1 {
+    margin-top: 21.75%;
+    left: 33.75%;
+    width: 2.6%;
+  }
+
+  .valve2 {
+    margin-top: 22%;
+    left: 40.25%;
+    width: 2.6%;
+  }
+
+  .quintuplex {
+    margin-top: 25.35%;
+    left: 79.9%;
+    width: 20.98%;
+  }
+}
+```
+
+#### Styling Items in The Map
+
+*These styles rules apply to direct children of the map.
+Deeper descendants can be styled however you want.*
+
+You use `margin-top` and `left` to position graphical elements within the map,
+using units that are a percentage of the size of the map.
+
+These values don't even need to be typed-in by hand.
+You can use the [Editor](https://github.com/cdig/editor) to do your layout visually,
+and then just copy-paste the output into your stylesheet.
+
+You can use any other hand-written CSS that you want.
+
+To size these elements, you should add a `width`.
+For images, make the `width` a percentage (proportional to the width of the map).
+For text, set the `width` using `em` units, and optionally add the `scale-text` attribute to the `<cd-map>` itself for responsive text.
+Use z-index for stacking, or backgrounds, border-radius, you name it.
+
+#### Styling The Map Itself
+
+If you aren't using a background element, or if your background element is insufficiently large, you will need to manually set the height of the cd-map.
+You do this using `padding-top`, as a percentage of the width.
+That gives you a scalable map that preserves aspect ratio.
+
+```scss
+cd-map {
+  padding-top: 55%;
+}
+```
+
+...Just guess and check until you find a nice value.
+
 
 <br>
 
