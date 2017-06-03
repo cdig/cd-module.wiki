@@ -8,5 +8,4 @@ Jump to [cd-module Wiki](https://github.com/cdig/cd-module/wiki)<br>
 * [[Embedded Content]]
 * [[Fonts]]
 * [[Responsive Content]]
-* [[SCSS Variables]]
 * [[SVGA in cd-module]]
