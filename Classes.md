@@ -1,18 +1,19 @@
 ## General
-* `.button` - Standard LBS button style.
-* `.caption` - For captions on photos, etc.
-* `.caution` - Dark red bold text styling for warning statements.
-* `.center-text` - sets `text-align: center` on the element.
-* `.circle` - Crop the element to a circle (or pill, if rectangular).
-* `.framed` - Adds blue border which is typically used on photos.
-* `.oval` - Crop the element to an oval (or circle, if square).
-* `.width-auto` - Set `width: auto` on the element. Good for images.
+* `button` - Standard LBS button style.
+* `caption` - For captions on photos, etc.
+* `caution` - Dark red bold text styling for warning statements.
+* `center-text` - sets `text-align: center` on the element.
+* `circle` - Crop the element to a circle (or pill, if rectangular).
+* `framed` - Adds blue border which is typically used on photos.
+* `inbl` - `display: inline-block`, which is great for text that should wrap together (like formulae).
+* `oval` - Crop the element to an oval (or circle, if square).
+* `width-auto` - Set `width: auto` on the element. Good for images.
 
 ## cd-map Labels
 Note: These classes only work inside a cd-map.
-* `.dark` - For dark grey labels.
-* `.light` - Grey background with white text for placing on images.
-* `.controls` - Smaller font for control labels like "click and drag".
+* `dark` - For dark grey labels.
+* `light` - Grey background with white text for placing on images.
+* `controls` - Smaller font for control labels like "click and drag".
 
 ## Colors
 All the following colors are available as classes.
