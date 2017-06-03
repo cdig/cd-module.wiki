@@ -15,9 +15,16 @@ Note: These classes only work inside a cd-map.
 * `.controls` - Smaller font for control labels like "click and drag".
 
 ## Colors
-All the [[SCSS Variables]] colors can be used as classes.
+All the following colors are available as classes.
+```
+white, silver, grey, smoke, black
+red, orange, yellow, green, blue, indigo, violet
+navy, maroon, teal, mint, pink, brown
+light-green, light-blue, dark-blue
+transparent
+```
 
-If you use the color name as a class, it sets the element's background color. This is great for text bubbles.
+These colors set the element's background color. This is great for text bubbles.
 ```html
 <cd-text-bubble class="blue">Blue Background Bubble, Boom!</cd-text-bubble>
 ```
@@ -27,11 +34,9 @@ If you add "-text" to the end of the color name, it'll color the text inside tha
 <p class="orange-text">I'm orange!</p>
 ```
 
-Hydraulic Pressure colors are also available, but they work a little differently. They only change the text color, and don't have a "-text" in the name. This makes them work well with CSS flow arrows and buttons.
+Hydraulic Pressure colors are also available, but they work a little differently. They only change the text color, and don't have a "-text" in the class name.
 ```html
-<cd-flow-arrow class="medium-pressure"></cd-flow-arrow>
-
-<div class="high-pressure button">High Pressure, Please!</div>
+<div class="high-pressure">High Pressure Text, Please!</div>
 ```
 
 Does something have a default color and you want to remove it? Transparent to the rescue!
