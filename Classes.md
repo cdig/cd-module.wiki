@@ -4,7 +4,7 @@
 * `caution` - Dark red bold text styling for warning statements.
 * `center-text` - sets `text-align: center` on the element.
 * `circle` - Crop the element to a circle (or pill, if rectangular).
-* `framed` - Adds blue border which is typically used on photos.
+* `framed` - Adds a grey border to images.
 * `inbl` - `display: inline-block`, which is great for text that should wrap together (like formulae).
 * `oval` - Crop the element to an oval (or circle, if square).
 * `width-auto` - Set `width: auto` on the element. Good for images.
