@@ -36,6 +36,8 @@ Start your SVGA as a standalone project. When you're ready, deploy it to LBS. Wh
 <object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
 ```
 
+You'll need to update that link whenever the SVGA is updated. It's probably a good idea to keep a list of where each SVGA is used. If you start a list for that purpose (eg: a Google doc), please add a link to it here.
+
 ### Caveats
 
 * If you see an "Access Denied" or similar error in the browser, or a `403` error in your browser console, that means your LBS cookies have gone stale. Open a new browser window, log in to LBS, open _any_ piece of v4 content, then close that window. Doing this will set some fresh cookies in your browser, and you should be good to load LBS content for 24 hours.
