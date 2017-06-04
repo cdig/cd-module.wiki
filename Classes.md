@@ -35,11 +35,6 @@ If you add "-text" to the end of the color name, it'll color the text inside tha
 <p class="orange-text">I'm orange!</p>
 ```
 
-Hydraulic Pressure colors are also available, but they work a little differently. They only change the text color, and don't have a "-text" in the class name.
-```html
-<div class="high-pressure">High Pressure Text, Please!</div>
-```
-
 Does something have a default color and you want to remove it? Transparent to the rescue!
 ```html
 <select class="transparent"> ... </select>
