@@ -5,6 +5,5 @@ Jump to [cd-module Wiki](https://github.com/cdig/cd-module/wiki)<br>
 # cd-module
 * [[Classes]]
 * [[Components]]
-* [[Embedded Content]]
 * [[Fonts]]
 * [[SVGA in cd-module]]
