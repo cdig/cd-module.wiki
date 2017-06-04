@@ -36,12 +36,10 @@ Start your SVGA as a standalone project. When you're ready, deploy it to LBS. Wh
 <object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
 ```
 
-You'll need to update that link whenever the SVGA is updated. It's probably a good idea to keep a list of where each SVGA is used. If you start a list for that purpose (eg: a Google doc), please add a link to it here.
-
 ### Caveats
 
 * If you see an "Access Denied" or similar error in the browser, or a `403` error in your browser console, that means your LBS cookies have gone stale. Open a new browser window, log in to LBS, open _any_ piece of v4 content, then close that window. Doing this will set some fresh cookies in your browser, and you should be good to load LBS content for 24 hours.
-* If you update the SVGA, you need to grab the new embed URL and then update and re-deploy any modules where this SVGA is embedded.
+* If you update the SVGA, you need to grab the new embed URL and then update and re-deploy any modules where this SVGA is embedded. It's probably a good idea to keep a list of where each SVGA is used. If you start a list for that purpose (eg: a Google doc), please add a link to it here.
 
 _(It's also possible to embed a cd-module inside a cd-module using this technique. If this is something you'd like to do (eg: for puzzles), I'll figure out how to make it work nicely.)_
 
