@@ -7,11 +7,10 @@ Here's how you embed content from other sources into your cd-module.
 Just load the HTML file for the SVGA inside an object tag.
 
 ```html
-<object data="animations/my-svga.min.html" x-autosize x-background="false" x-nav="false"></object>
+<object data="svga/my-svga.html" x-autosize x-background="false" x-nav="false"></object>
 ```
 
-* Remember to run `gulp deploy` on your SVGA before adding it to a module. It should have a `.min.html` extension.
-* For now, don't put SVGAs in the `pages` folder — use `animations` or some other folder.
+* Check the docs on [[SVGA in cd-module]] for details on building your SVGA.
 * The optional `x-autosize` attribute tells the SVGA to automatically resize itself based on its width, preserving the aspect ratio of the SVGA (which is derived from the stage size when exporting from Flash).
   * You can set the width however you want. The SVGA size will be updated whenever the window is resized.
   * When using this property, you should _not_ set the height yourself.
