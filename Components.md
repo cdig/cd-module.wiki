@@ -14,10 +14,11 @@ Other components documented elsewhere: [Piece It Together](https://github.com/cd
 <br>
 
 ## Color Key Legend
-```html
-<cd-pressure-legend-btn class="button">Hydraulic Color Key</cd-pressure-legend-btn>
 
-<cd-electrical-legend-btn class="button">Electrical Color Key</cd-electrical-legend-btn>
+```html
+<div class="center-text"><cd-pressure-legend-btn class="new-button">Hydraulic Color Key</cd-pressure-legend-btn></div>
+
+<div class="center-text"><cd-electrical-legend-btn class="new-button">Electrical Color Key</cd-electrical-legend-btn></div>
 ```
 
 <br>
