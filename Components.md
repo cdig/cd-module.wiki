@@ -184,23 +184,9 @@ This is a great way to showcase beautiful photos.
 
 ## cd-map
 
-Perfectly scalable layouts, responsive both horizontally and vertically. It works beautifully with the [Editor](https://github.com/cdig/editor).
-
-### Motivation
-
 With an uncanny mixture of padding, width, margin, absolute positioning, and magic,
-cd-map gives you graphical CSS layouts that look and behave like a real vector graphic, or a photo.
-They scale up and down perfectly, keeping everything in exact proportion.
-
-You get to control how text is handled. By default, it does not scale (because that'd be silly),
-but rather slides around on the image, to fit in the most comfortable location at any size. If you wanna cheese your way to an SVG-like behaviour, simply throw a `scale-text` attr on the map itself.
-
-Using cd-map, you can even make content that is vertically-responsive, that scales down or up
-based on the amount of available height, in addition to being perfectly horizontally responsive.
-
-And of course, you can use CSS breakpoints to dynamically switch layouts,
-CSS animations and transitions to move things around,
-and whatever hand-written styling you'd like to spice things up.
+cd-map gives you spatial CSS layouts that look and behave like a vector graphic or photo.
+They scale up and down smoothly, keeping everything closely proportional.
 
 ### Markup
 
@@ -220,9 +206,8 @@ and a bunch of `pin`ned images and text positioned against the background.
 
 #### pin
 
-The `pin` attribute makes an element absolutely positioned within cdMap,
+The `pin` attribute makes an element absolutely positioned within cd-map,
 and gives that element helpful default values.
-You can override these defaults with [your own values](#styling) as needed.
 
 #### pin valves
 
@@ -230,8 +215,6 @@ The (optional) values of the `pin` attribute are used to set the registration/or
 When the content moves and scales, it'll scale relative to this point.
 You can use any combination of X and Y values: `left`, `center`, `right`, and `top`, `middle`, `bottom`.
 The default (when no value is given) is `top left`.
-Most of the time, you only need to adjust the registration point for elements that don't scale,
-like text or flow content.
 
 ```html
   <!-- These three are the same -->
@@ -262,34 +245,6 @@ The `editable` attribute activates the [Editor](https://github.com/cdig/editor) 
 ````
 
 ### Styling
-
-```scss
-cd-map {
-  .wellhead {
-    left: 14.55%;
-    margin-top: 24.66%;
-    width: 11.45%;
-  }
-  
-  .valve1 {
-    margin-top: 21.75%;
-    left: 33.75%;
-    width: 2.6%;
-  }
-
-  .valve2 {
-    margin-top: 22%;
-    left: 40.25%;
-    width: 2.6%;
-  }
-
-  .quintuplex {
-    margin-top: 25.35%;
-    left: 79.9%;
-    width: 20.98%;
-  }
-}
-```
 
 #### Styling Items in The Map
 
