@@ -16,9 +16,9 @@ Other components documented elsewhere: [Piece It Together](https://github.com/cd
 ## Color Key Legend
 
 ```html
-<center><cd-pressure-legend-btn class="button">Hydraulic Color Key</cd-pressure-legend-btn></center>
+<center><button hydraulic-legend>Hydraulic Color Key</button></center>
 
-<center><cd-electrical-legend-btn class="button">Electrical Color Key</cd-electrical-legend-btn></center>
+<center><button electrical-legend>Electrical Color Key</button></center>
 ```
 
 <br>
