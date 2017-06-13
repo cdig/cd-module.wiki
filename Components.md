@@ -59,10 +59,10 @@ To use it, copy this HTML template. Be sure to give the activity a unique `name`
 
 ```html
 <cd-activity name="NAME" points="100" type="Et Tu, Q?">
-  <h4 class="question blue-text">
+  <h4 class="question">
     QUESTION
   </h4>
-  <div class="subtitle grey-text"><!-- Dynamic --></div>
+  <div class="subtitle"><!-- Dynamic --></div>
   <div class="answers">
     <label><input type="checkbox" x-correct>
       CORRECT ANSWER
@@ -98,14 +98,6 @@ If there's more than one correct answer (marked with the `x-correct` attribute),
 
 ```html
 <div class="answers" no-shuffle>
-```
-
-You can style any of the elements however you want. You can add new classes, but don't delete any of the existing classes since they're used by JS. Here's the recommended way to style an answer.
-
-```html
-<label class="my-custom-answer"><input type="checkbox" x-correct>
-  Note the class on the label, which you can use from CSS.
-</label>
 ```
 
 If you want to have an image off to the left like in the old Q&A activity, just put the activity inside a cd-row. Note that there's now a `row="1/3"` on the `cd-activity` tag.
