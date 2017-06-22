@@ -82,7 +82,7 @@ Inside the question `<h4>` block, you can put whatever HTML you want — text, 
 
 You can have as many answers as you want. Inside the answer `<label>` block, you can put plain text or HTML. If you're putting HTML in your answer, wrap your answer in a div, like so:
 
-```
+```html
 <label><input type="checkbox">
   This plain text answer doesn't need a div.
 </label>
