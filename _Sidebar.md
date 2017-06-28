@@ -3,6 +3,8 @@ Jump to [SVGA Wiki](https://github.com/cdig/svga/wiki)<br>
 Jump to [cd-module Wiki](https://github.com/cdig/cd-module/wiki)<br>
 
 # cd-module
+* [[API Reference]]
+
 * [[Classes]]
 * [[Components]]
 * [[Fonts]]
