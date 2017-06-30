@@ -1,3 +1,9 @@
+<hr>
+
+**WORK IN PROGRESS**
+* This notice will be removed once this document is sufficiently completed. Until that time, there may be incomplete or incorrect information.
+<hr>
+
 This wiki is a technical reference for everything in cd-module. Do a "find on page" in your browser to quickly look things up. If something is missing, let me know!
 
 * [Features](#features)
@@ -6,9 +12,13 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [Fonts](#fonts)
   * [Piece It Together](#piece-it-together)
   * [Print](#print)
-  * [SVGA FPS](#svga-fps)
-  * [Title & Ending](#title-ending)
+  * [Title, Ending, Byline](#title-ending-byline)
   * [Warnings](#warnings)
+* [SVGA](#svga)
+  * [SVGA Auto-Compiling](#svga-auto-compiling)
+  * [SVGA Embedding from LBS](#svga-embedding-from-lbs)
+  * [SVGA Configuration](#svga-configuration)
+  * [SVGA FPS](#svga-fps)
 * [Elements](#elements)
   * [Standard HTML Elements](#standard-html-elements)
   * [`<call-out>`](#call-out)
@@ -23,6 +33,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
 * [Classes](#classes)
   * [Alignment Classes](#alignment-classes)
   * [Button Classes](#button-classes)
+  * [cd-map Labels](#cd-map-labels)
   * [Color Classes](#color-classes)
   * [Float Classes](#float-classes)
   * [Shape Classes](#shape-classes)
@@ -97,18 +108,13 @@ There are special CSS rules that apply when a cd-module is printed, which should
 
 <br>
 
-### SVGA FPS
-When running in [dev mode](#dev-mode), embedded SVGA content will show the **Frames Per Second** faintly in the top left. If the frame rate gets too low, the number will turn red.
-
-> Rule: You are not to release a cd-module that includes any SVGA that shows a red FPS number when tested on the office iPad.
-
-<br>
-
-### Title & Ending
-Your module's `index.kit` file includes `#title` and `#ending` elements.
+### Title, Ending, Byline
+Your module's `index.kit` file includes `#title`, `#ending`, and `#byline` elements.
+* You should not modify the title or ending elements.
+* Edit the byline to reflect how you'd like to be credited for the module.
+  * You can add HTML inside the byline, but please keep it very minimal, tasteful, and passingly similar to the rest of the team.
 * If your module has only one page, you should delete these elements.
-* You should not modify the title and ending elements in any other way.
-* Their styling is subject to change.
+* Styling is subject to change.
 
 <br>
 
@@ -124,6 +130,57 @@ Here are a few examples of errors caught by the Warnings feature.
 * Each id must be unique
 * Each activity must have a unique name
 * Don't put images, objects, or videos directly in cd-row — wrap them in a div
+
+
+
+<br>
+
+# SVGA
+
+<br>
+
+### SVGA Auto-Compiling
+
+#### Auto-Compile a Brand New SVGA
+
+1. Create a folder named `svga` in your cd-module project root (that is, next to the `source` folder).
+1. Inside this `svga` folder, create a new folder with the name of your SVGA, written in `lowercase-with-dashes` form.
+1. Next, `cd` into that folder, run `cdig new`, type `s` for SVGA, then run `cdig clean`. You should be left with a source folder and a resources folder, as normal.
+1. Add your `.svg` file to that source folder, as normal.
+1. `cd` back to your outer cd-module project folder. Run the `cdig run` command to build your module. This will also build the SVGA, and auto-update when it changes.
+1. To load the SVGA into a module page, write an `<object>` tag (more details in the [configuration](#svga-configuration) section below. The file path will be `svga/name-of-svga.html`. For instance:
+
+```html
+<object data="svga/three-section-valve.html"></object>
+```
+
+#### Auto-Compile an Existing SVGA
+Follow the instructions above, but instead of creating a new SVGA, just move your existing SVGA project folder to the right place. Make sure that project folder is clean (as in `cdig clean`).
+
+#### Embedding from LBS
+Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field at the bottom labelled "Embed in a cd-module". Copy the contents of this field, and use it as the data attribute in an in your cd-module:
+
+```html
+<object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
+```
+
+* If you see an "Access Denied" or similar error in the browser, or a 403 error in your browser console, that means your LBS cookies have gone stale. Open a new browser window, log in to LBS, open any piece of v4 content, then close that window. Doing this will set some fresh cookies in your browser, and you should be good to load LBS content for 24 hours.
+* If you update the SVGA, you need to grab the new embed URL and then update and re-deploy any modules where this SVGA is embedded. It's probably a good idea to keep a list of where each SVGA is used. If you start a list for that purpose (eg: a Google doc), please add a link to it here.
+
+#### SVGA Configuration
+You can add some additional attributes to your tag to configure out the SVGA is displayed and how it behaves.
+
+```html
+<object data="svga/my-svga.html" x-background="false" x-nav="false"></object>
+```
+
+* You can set the width however you want (eg: using a `width`, `em-width`, or by putting the SVGA inside a cd-row).
+* The height will be automatically calculated whenever the window size changes.
+
+#### SVGA FPS
+When running in [dev mode](#dev-mode), embedded SVGA content will show the **Frames Per Second** faintly in the top left. If the frame rate gets too low, the number will turn red.
+
+> Rule: You are not to release a cd-module that includes any SVGA that shows a red FPS number when tested on the office iPad.
 
 
 
@@ -232,18 +289,26 @@ By default, when the viewport is narrower than the [main column width](#cd-main)
 * If the cd-map is inside a [cd-row](#cd-row), the font size will double when the cd-row switches to column layout. To disable this, add the `no-col` attribute to the `<cd-map>`. `no-col` and `no-scale` are redundant, so only use the one that's appropriate for your situation.
 
 #### cd-map Padding
-If you aren't using a background image, or if your background image is insufficiently large, you will need to manually set the height of the cd-map. You do this using `padding-top`, as a percentage. Just guess and check until you find a nice value.
+If you aren't using a background image, or if your background image is insufficiently large, you will need to manually control the size of the cd-map. You do this using `padding`, as a percentage. Just guess and check until you find a nice value.
+
+Expanding the size of a cd-map:
+
+```scss
+cd-map {
+  padding-top: 15%;
+  padding-left: 13%;
+  padding-right: 23%;
+  padding-bottom: 45%;
+}
+```
+
+Establishing the size of a cd-map that has no background image:
 
 ```scss
 cd-map {
   padding-top: 55%;
 }
 ```
-
-#### cd-map Labels
-* `dark` - For dark grey labels.
-* `light` - Grey background with white text for placing on images.
-* `controls` - Smaller font for control labels like "click and drag".
 
 <br>
 
@@ -296,6 +361,14 @@ TODO
 
 <br>
 
+#### cd-map Labels
+Apply these classes to the [pin](#cd-map-pin)ned items in a [cd-map](#cd-map).
+* `dark` - Sets the text color to [smoke](https://github.com/cdig/lunchboxsessions/wiki/Colors).
+* `light` - For placing text on images. [Grey](https://github.com/cdig/lunchboxsessions/wiki/Colors) background, white text, slight text shadow, padding, center-alignment.
+* `controls` - Smaller font for control labels like "click and drag", in [smoke](https://github.com/cdig/lunchboxsessions/wiki/Colors).
+
+<br>
+
 ### Color Classes
 These are applied as background colors. To use them on text, add `-text` to the end of the color name.
 * `white`, `black`
@@ -310,6 +383,13 @@ These are applied as background colors. To use them on text, add `-text` to the 
 These are applied as text colors. To use them on backgrounds, add `-bg` to the end of the color name.
 * `atmospheric-pressure`, `no-pressure`, `low-pressure`, `medium-pressure`, `high-pressure`, `vacuum-pressure`
 * `electric`, `magnetic`
+
+See also: the LBS Wiki [page on colors](https://github.com/cdig/lunchboxsessions/wiki/Colors), which gives the hsl/hex values for each color.
+
+<br>
+
+### Float Classes
+TODO
 
 <br>
 
