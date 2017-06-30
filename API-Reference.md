@@ -1,5 +1,3 @@
-<hr>
-
 **WORK IN PROGRESS**
 * This notice will be removed once this document is sufficiently completed. Until that time, there may be incomplete or incorrect information.
 <hr>
@@ -176,6 +174,12 @@ You can add some additional attributes to your tag to configure out the SVGA is 
 
 * You can set the width however you want (eg: using a `width`, `em-width`, or by putting the SVGA inside a cd-row).
 * The height will be automatically calculated whenever the window size changes.
+  * `x-autosize` has been removed. You don't need to specify it.
+  * You should not set the height yourself.
+* You can add attributes like `x-background` or `x-nav`, which override the values set in the SVGA's `config.coffee` file.
+  * The above example shows the most common usage, but you could just as easily have `x-background="#F00"` or `x-background="blue"`.
+  * You can also tweak the control panel: `x-controlPanel='{ "x":-1, "y":0 }'`. The value must be valid JSON, so you have to use single quotes on the outside and double quotes around each property. Let's say you want the control panel to be at the bottom, with rounded corners, forced into the horizontal arrangement: `x-controlPanel='{ "x":0, "y":0.95, "vertical":false }'`
+  * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki/Config#custom-options) tool.
 
 #### SVGA FPS
 When running in [dev mode](#dev-mode), embedded SVGA content will show the **Frames Per Second** faintly in the top left. If the frame rate gets too low, the number will turn red.
