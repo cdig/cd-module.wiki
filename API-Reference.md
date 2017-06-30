@@ -3,6 +3,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
 * [Features](#features)
   * [Dev Mode](#dev-mode)
   * [Focus Mode](#focus-mode)
+  * [Fonts](#fonts)
   * [Piece It Together](#piece-it-together)
   * [Print](#print)
   * [SVGA FPS](#svga-fps)
@@ -62,6 +63,27 @@ When running in [dev mode](#dev-mode), option-click / alt-click on any [cd-main]
 If you're having difficulty option-clicking on certain elements, here are some tips:
 * Click on the white background rather than on images
 * Click on a neighbouring cd-main, then edit the number in the `?focus-mode=X` query param in the URL.
+
+<br>
+
+### Fonts
+In your cd-module, there's a file [`source/styles/fonts.scss`](https://github.com/cdig/cd-module-starter/blob/v4/dist/source/styles/fonts.scss), with a bunch of import statements for various fonts, most of which are commented out.
+
+* Uncomment the fonts you want to use.
+* Apply fonts in your HTML as a class:
+
+```html
+<div class="lato-heavy">I'm Lato Heavy</div>
+<div class="lato-medium-italic">I'm Lato Medium Italic</div>
+<div class="quicksand">I'm Quicksand (Regular)</div>
+<div class="rock-salt">I'm Rock Salt</div>
+<div class="varela-round">I'm Varela Round (Regular)</div>
+```
+
+* The file name of the font is the class name you should use.
+  * If a font name ends with `-regular`, you can optionally omit or include that part of the name in the class.
+* Fonts are inherited, so you should apply them to a common ancestor rather than individually to each child.
+* There is a small cost to each additional font family you include in your module, so please only uncomment the fonts you are going to use.
 
 <br>
 
