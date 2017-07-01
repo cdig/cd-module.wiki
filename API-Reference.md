@@ -97,7 +97,27 @@ In your cd-module, there's a file [`source/styles/fonts.scss`](https://github.co
 <br>
 
 ### Piece It Together
-TODO
+
+```html
+<cd-activity name="squeeze-manifold-pit" points="100" type="piece-it-together">
+  <cd-map>
+    <img fit src="image/squeeze-manifold.png">
+    <img pin piece         class="wellhead"   src="image/wellhead.png">
+    <img pin piece         class="quintuplex" src="image/quintuplex.png">
+    <img pin piece="valve" class="valve1"     src="image/hamer-valve.png">
+    <img pin piece="valve" class="valve2"     src="image/hamer-valve.png">
+    <img pin piece="wrong" class="puppy"      src="image/puppy.png">
+  </cd-map>
+</cd-activity>
+```
+
+* Set up your [cd-activity](#cd-activity) as normal with `type="piece-it-together"`.
+* Put a [cd-map](#cd-map) inside the activity, and lay out your graphics and text however you wish.
+* For each piece that should be draggable in the game, add a `piece` attribute.
+  * If you want two elements to be interchangeable, give them matching values, like `piece="valve"` for all the valves.
+  * If you want a piece to be unused, mark it with `piece="wrong"`.
+  * If you want to tweak the layout using [editable](#editable), remove the `piece` attribute temporarily. I just like to do a quick selection of all the `piece` values, and replace them with `editable` — it'll work perfectly fine if your HTML says something like `editable="valve"`, which makes it easier to revert back to `piece` afterward.
+* The game creates the pieces panel for you, so bear in mind that it's going to get prepended to your activity (before the cd-map).
 
 <br>
 
@@ -138,6 +158,11 @@ Here are a few examples of errors caught by the Warnings feature.
 <br>
 
 ### SVGA Auto-Compiling
+Auto-compiling is new in v4, and is the recommended way to compile SVGAs whenever you can get away with it. The only times it won't work are:
+* if the SVGA needs to be used in multiple cd-modules, or
+* if the SVGA needs to be used standalone.
+
+In those cases, you'll need to follow [Embedding from LBS](#embedding-from-lbs).
 
 #### Auto-Compile a Brand New SVGA
 
@@ -149,7 +174,7 @@ Here are a few examples of errors caught by the Warnings feature.
 1. To load the SVGA into a module page, write an `<object>` tag (more details in the [configuration](#svga-configuration) section below. The file path will be `svga/name-of-svga.html`. For instance:
 
 ```html
-<object data="svga/three-section-valve.html"></object>
+<object data="svga/three-section-valve.html" x-autosize></object>
 ```
 
 #### Auto-Compile an Existing SVGA
@@ -159,25 +184,26 @@ Follow the instructions above, but instead of creating a new SVGA, just move you
 Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field at the bottom labelled "Embed in a cd-module". Copy the contents of this field, and use it as the data attribute in an in your cd-module:
 
 ```html
-<object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
+<object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html" x-autosize></object>
 ```
 
+* For the time being, embedded SVGAs will fail to load in dev. This is due to changes in our content security protocols in v4, but SVGA hasn't been updated accordingly yet. This will be resolved later this fall.
 * If you see an "Access Denied" or similar error in the browser, or a 403 error in your browser console, that means your LBS cookies have gone stale. Open a new browser window, log in to LBS, open any piece of v4 content, then close that window. Doing this will set some fresh cookies in your browser, and you should be good to load LBS content for 24 hours.
 * If you update the SVGA, you need to grab the new embed URL and then update and re-deploy any modules where this SVGA is embedded. It's probably a good idea to keep a list of where each SVGA is used. If you start a list for that purpose (eg: a Google doc), please add a link to it here.
 
 #### SVGA Configuration
-You can add some additional attributes to your tag to configure out the SVGA is displayed and how it behaves.
+You can add attributes to your `<object>` to configure the SVGA.
 
 ```html
-<object data="svga/my-svga.html" x-background="false" x-nav="false"></object>
+<object em-width="10em" data="svga/my-svga.html" x-autosize x-background="false" x-nav="false"></object>
 ```
 
-* You can set the width however you want (eg: using a `width`, `em-width`, or by putting the SVGA inside a cd-row).
-* The height will be automatically calculated whenever the window size changes.
-  * `x-autosize` has been removed. You don't need to specify it.
+* You can set the width however you want — using `width`, `em-width`, or by putting the SVGA inside a cd-row.
+  * The `x-autosize` attribute is now required. This will make sure all SVGAs (even ones that haven't been updated recently) will have the correct height.
   * You should not set the height yourself.
-* You can add attributes like `x-background` or `x-nav`, which override the values set in the SVGA's `config.coffee` file.
-  * The above example shows the most common usage, but you could just as easily have `x-background="#F00"` or `x-background="blue"`.
+* Attributes like `x-background` or `x-nav` override the values set in the SVGA's `config.coffee` file.
+  * For a full list of options, see the [Config](https://github.com/cdig/svga/wiki/Config) page on the SVGA wiki.
+  * The above example shows the most common configuration for SVGAs embedded in a cd-module, but you could just as easily have `x-background="#F00"` or `x-background="blue"`.
   * You can also tweak the control panel: `x-controlPanel='{ "x":-1, "y":0 }'`. The value must be valid JSON, so you have to use single quotes on the outside and double quotes around each property. Let's say you want the control panel to be at the bottom, with rounded corners, forced into the horizontal arrangement: `x-controlPanel='{ "x":0, "y":0.95, "vertical":false }'`
   * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki/Config#custom-options) tool.
 
