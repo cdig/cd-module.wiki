@@ -460,13 +460,10 @@ You'll import all of these page files into the `index.kit` for your module.
 * You must give each page an `id`, which must be unique within the module.
 * The page file should have the same name as the `id` of the `<cd-page>`
 * The default styling creates a centred column with lots of top and bottom margin, with a nice shadow poking out from the corners to establish the vertical flow of the module. The ID is used for the title of the page in the Page Switcher, and the filename for Page Audio.
-
-### Standalone
-If you're creating a standalone animation-in-a-module, you'll probably only have one cd-page, so it should get some special styling. You can use the `standalone` class in this situation.
-
-```html
-<cd-page id="my-animation" class="standalone">
-```
+* If you're creating a standalone animation-in-a-module, you'll probably only have one cd-page, so it should get some special styling. You can use the `standalone` class in this situation.
+  ```html
+  <cd-page id="my-animation" class="standalone">
+  ```
 
 <br>
 
@@ -551,7 +548,6 @@ Attribute | Description
 ```html
 <cd-text-bubble class="red">Text in here goes in a red bubble.</cd-text-bubble>
 ```
-
 * Color as you wish with the [background color classes](#color-classes).
 * The text color will be set automatically to white or black, whichever is easier to read.
 
@@ -559,7 +555,6 @@ Attribute | Description
 
 ### center-block
 Put one or more block-level elements inside a center-block. They'll be centered if they're smaller than the screen width. If they're larger, text will wrap, but it'll be left-aligned. This is generally nicer for paragraphs than traditional center alignment.
-
 ```html
 <center-block>
   <p>This text is short. It's centered.</p>
