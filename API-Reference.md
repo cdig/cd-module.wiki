@@ -10,6 +10,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [Fonts](#fonts)
   * [Piece It Together](#piece-it-together)
   * [Print](#print)
+  * [Q&A](#q-a)
   * [Title, Ending, Byline](#title-ending-byline)
   * [Warnings](#warnings)
 * [SVGA](#svga)
@@ -41,7 +42,8 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [hide-loading](#hide-loading)
   * [legend](#legend)
   * [outline](#outline)
-
+* [Other](#other)
+  * [Blinking Caution Sign](#caution-sign)
 
 
 <br>
@@ -123,6 +125,69 @@ In your cd-module, there's a file [`source/styles/fonts.scss`](https://github.co
 
 ### Print
 There are special CSS rules that apply when a cd-module is printed, which should make it easier to review the module on paper. These rules haven't been updated in years, so if you're planning to do some printing, _caveat emptor!_
+
+<br>
+
+### Q & A
+Copy this HTML template, give it a unique name (in accordance with [cd-activity](#cd-activity) and away you go.
+
+```html
+<cd-activity name="NAME" points="100" type="Et Tu, Q?">
+  <h4 class="question">
+    QUESTION
+  </h4>
+  <div class="subtitle"><!-- Dynamic --></div>
+  <div class="answers">
+    <label><input type="checkbox" x-correct>
+      CORRECT ANSWER
+    </label>
+    <label><input type="checkbox">
+      ANSWER
+    </label>
+    <label><input type="checkbox">
+      ANSWER
+    </label>
+  </div>
+  <button>Submit</button>
+</cd-activity>
+```
+
+Inside the question `<h4>` block, you can put whatever HTML you want — text, images, etc.
+
+You can have as many answers as you want. Inside the answer `<label>` block, you can put plain text or HTML. If you're putting HTML in your answer, wrap your answer in a div, like so:
+
+```html
+<label><input type="checkbox">
+  This plain text answer doesn't need a div.
+</label>
+<label><input type="checkbox">
+  <div>This <b>HTML</b> answer needs to be wrapped in a div.</div>
+</label>
+<label><input type="checkbox">
+  <div><img src="this-image-needs-to-be-wrapped-too.jpg"></div>
+</label>
+```
+
+If there's more than one correct answer (marked with the `x-correct` attribute), you get the "Select all correct answers" behaviour. The answers will be shuffled, except when the first answer is "True" or if there's a "no-shuffle" attribute added to the answers block, like so:
+
+```html
+<div class="answers" no-shuffle>
+```
+
+If you want to have an image off to the left like in the old Q&A activity, just put the activity inside a cd-row. Note that there's now a `row="1/3"` on the `cd-activity` tag.
+
+```html
+<cd-row>
+  <div row="1/2">
+    <img src="path/to/image.svg">
+  </div>
+  <cd-activity row="1/3" name="q-what-is" points=200 type="Et Tu, Q?">
+    <!-- same as above -->
+  </cd-activity>
+</cd-row>
+```
+
+* Writing guidelines for questions [found here](https://github.com/cdig/lunchboxsessions/wiki/Writing-Standards#multiple-choice-questions).
 
 <br>
 
@@ -525,7 +590,22 @@ See also: the LBS Wiki [page on colors](https://github.com/cdig/lunchboxsessions
 <br>
 
 ### Float Classes
-TODO
+Floats are standard part of CSS/HTML layout. If you've never worked with them before, you're probably best to not use them, since they're very powerful but also very difficult to use, unless you're confident in your understanding of the way HTML is rendered.
+
+```html
+<p class="contain-float">
+  This text will flow around the example image.
+  It looks rather nice, especially when the surrounding text is quite long.
+  <img class="float-left" src="example.jpg">
+  You generally want to have some text above the image, and quite a bit of text after the image.
+  If you're looking for examples where floats are useful, I'd be happy to provide some.
+  That said, in general, cd-row is a much richer tool and you should stick with it.
+</p>
+```
+
+* `float-left`, `float-right` - When an element is floated, it's pulled out of normal flow, and pushed to either the left or right edge of a containing element. Inline elements (like text) will flow around the floating element.
+* `clear-float` - You can "clear" an element, which forces it to come after any floating elements.
+* `contain-float` - You can also set a parent of a floating element to "contain" the floating element. If you _don't_ do this, the floating element might poke out the bottom of the parent. The contain uses `overflow: hidden`, so it might cause some unexpected side effects. Use only when necessary.
 
 <br>
 
@@ -575,7 +655,7 @@ The `hide-loading` attribute makes an element `display: none` while the cd-modul
 ### legend
 The legends (aka color keys) are popup panels that show the meaning of hydraulic and electrical colors. You add the `hydraulic-legend` or `electrical-legend` attribute to a button, and the rest is automatic. For convenience, just copy these examples.
 
-```
+```html
 <center><button hydraulic-legend>Hydraulic Color Key</button></center>
 
 <center><button electrical-legend>Electrical Color Key</button></center>
@@ -599,3 +679,28 @@ To debug the size and position of an element, add the `outline` attribute.
 * You can add it to as many elements as you need.
 * It only shows up in [Dev Mode](#dev-mode).
 * It's very, very helpful for building a [Piece It Together](#piece-it-together).
+
+
+
+<br>
+
+# Other
+
+<br>
+
+### Blinking Caution Sign
+
+```svg
+<svg width="260px" height="280px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 260 280" style="max-width:100%"><style>@keyframes caution{from{fill:#FC0}to{fill:#F90}}</style><path style="animation:caution .5s ease-out infinite alternate" fill="#FB0" stroke="#000" stroke-width="6" d="M25,225 C11,225 5,215 12,203 L117,21 C124,9 135,9 142,21 L247,203 C254,215 248,225 234,225 Z"></path><g fill="#000"><path d="M143,158 L116,158 L113,58 L147,58"></path><circle cx="130" cy="188" r="20"></circle><text font-family="Lato" font-size="40" font-weight="bold" x="130" y="275" text-anchor="middle">
+  CAUTION!
+</text></g></svg>
+```
+
+* To resize the sign, change the width and height attributes. It's on you to preserve the aspect ratio - it doesn't have to be exact, but try to stay within 10%.
+* This sign might not blink in some versions of IE. It should still be a nice vivid orange, just without the animation.
+* You are encouraged to tweak it to suit your needs, or to request changes to this original.
+  * Suggestions for tweaks:
+    1. Change the "CAUTION!" text
+    2. Change the animating colors by editing the bit that says
+
+        @keyframes caution{from{fill:#FC0}to{fill:#F90}}
