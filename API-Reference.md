@@ -22,7 +22,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [`<cd-activity>`](#cd-activity)
   * [`<cd-main>`](#cd-main)
   * [`<cd-map>`](#cd-map)
-  * [`<cd-module>`](#cd-module)
+  * [`<cd-module>`](#cd-module-wrapper)
   * [`<cd-page>`](#cd-page)
   * [`<cd-row>`](#cd-row)
   * [`<cd-text-bubble>`](#cd-text-bubble)
@@ -430,7 +430,7 @@ cd-map {
 
 <br>
 
-### `<cd-module>`
+### `<cd-module>` wrapper
 You'll see this in your web inspector. It's just a wrapper element that encloses everything from the [title](#title-ending-byline) to the [ending](#title-ending-byline), and all the [pages](#cd-page) in between. It establishes a bit of a styling "safety net" for the pages, containing absolutes and floats.
 
 <br>
