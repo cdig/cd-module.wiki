@@ -135,8 +135,6 @@ Auto-compiling is new in v4, and is the recommended way to compile SVGAs for a c
 
 In those cases, you'll need to follow [Embedding from LBS](#svga-embedding-from-lbs).
 
-<br>
-
 #### Auto-Compile a Brand New SVGA
 
 1. Create a folder named `svga` in your cd-module project root (that is, next to the `source` folder).
@@ -149,8 +147,6 @@ In those cases, you'll need to follow [Embedding from LBS](#svga-embedding-from-
 ```html
 <object data="svga/three-section-valve.html" x-autosize></object>
 ```
-
-<br>
 
 #### Auto-Compile an Existing SVGA
 Follow the instructions above, but instead of creating a new SVGA, just move your existing SVGA project folder to the right place. Make sure that project folder is clean (as in `cdig clean`).
