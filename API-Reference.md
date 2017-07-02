@@ -130,7 +130,6 @@ There are special CSS rules that apply when a cd-module is printed, which should
 Your module's `index.kit` file includes `#title`, `#ending`, and `#byline` elements.
 * You should not modify the title or ending elements.
 * Edit the byline to reflect how you'd like to be credited for the module.
-  * You can add HTML inside the byline, but please keep it very minimal, tasteful, and passingly similar to the rest of the team.
 * If your module has only one page, you should delete these elements.
 * Styling is subject to change.
 
@@ -210,7 +209,7 @@ You can add attributes to your `<object>` to configure the SVGA.
 #### SVGA FPS
 When running in [dev mode](#dev-mode), embedded SVGA content will show the **Frames Per Second** faintly in the top left. If the frame rate gets too low, the number will turn red.
 
-> Rule: You are not to release a cd-module that includes any SVGA that shows a red FPS number when tested on the office iPad.
+* You are not to release a cd-module that includes any SVGA that shows a red FPS number when tested on the office iPad.
 
 
 
@@ -343,29 +342,136 @@ cd-map {
 <br>
 
 ### cd-module
-TODO
+You'll see this in your web inspector. It's just a wrapper element that encloses everything from the [title](#title-ending-byline) to the [ending](#title-ending-byline), and all the [pages](#cd-page) in between. It establishes a bit of a styling "safety net" for the pages, containing absolutes and floats.
 
 <br>
 
 ### cd-page
-TODO
+This custom element is the highest-level grouping of content within a module.
+Your module will have a `source/pages` folder.
+Each file in this folder will have exactly one `<cd-page>` element that wraps all the page contents.
+You'll import all of these page files into the `index.kit` for your module.
+
+```html
+<cd-page id="my-amazing-page">
+  <!-- page content -->
+</cd-page>
+```
+
+* You must give each page an `id`, which must be unique within the module.
+* The page file should have the same name as the `id` of the `<cd-page>`.
+* The default styling creates a centred column with lots of top and bottom margin, with a nice shadow poking out from the corners to establish the vertical flow of the module. The ID is used for the title of the page in the Page Switcher, and the filename for Page Audio.
+
+### Standalone
+If you're creating a standalone animation-in-a-module, you'll probably only have one cd-page, so it should get some special styling. You can use the `standalone` class in this situation.
+
+```html
+<cd-page id="my-animation" class="standalone">
+```
 
 <br>
 
 ### cd-row
-TODO
+`<cd-row>` uses flexbox to create a dynamic multi-column layout.
+
+#### cd-row Row X-Alignment
+These attributes are applied to the `<cd-row>` element directly, and determine what happens when the items in the row aren't wide enough to occupy all available space in the row.
+
+Modes: `row` and `col`<br>
+Example: `<cd-row row="space-between" col="left">`<br>
+Default: `row="center" col="center"`
+
+Attribute     | Visual  | Description
+-------------:|:-------:|------------------
+center        | -abc-   | Items in the center, extra space on both sides.
+left          | abc-    | Items to the left, extra space at the right.
+right         | -abc    | Items to the right, extra space at the left.
+space-around  | -a-b-c- | `row` only! Extra space evenly split between items and around the outside.
+space-between | a-b-c   | `row` only! Extra space evenly split between items, but not around the outside.
+
+#### cd-row Row Height & Y-Alignment
+These attributes are applied to the `<cd-row>` element directly, and determine what happens when the items in the row have differing heights.
+
+Modes: `row` only<br>
+Example: `<cd-row row="top">`<br>
+Default: `center`, or `top` if the cd-row has `class="text"`
+
+Attribute | Description
+---------:|------------------
+center    | Items aligned at their vertical centers, ragged at the top and bottom. Good for rows of mixed text and graphics.
+top       | Items aligned at the top, ragged at the bottom. Good for rows of text.
+bottom    | Items aligned at the bottom, ragged at the top. Good for rows of graphics with captions.
+baseline  | Items aligned at their text baseline. Good for rows of single words of text.
+stretch   | The height of row contents is stretched, matching the largest item. Good for rows of colored boxes (like [cd-text-bubble](#cd-text-bubble)) with roughly equal amounts of text.
+
+#### cd-row Item Width
+These attributes are applied to the row items individually, and control their widths.
+
+Modes: `row` and `col`<br>
+Example: `<cd-row><div row="1/2" col="2/3">`<br>
+Default: Automatic content-based width. This row item's width will depend on the natural size of the item's content. The item may grow or shrink depending on the available space.
+
+Attribute                                | Description
+----------------------------------------:|------------------
+n/1 n/2 n/3 n/4 n/5 n/6 n/7 n/8 n/16 ... | Fractional widths. These sizes force the item to be a certain fraction of the width of the cd-row. By using these sizes, you can have a row that doesn't use all the available width — this is fine. You can also make a row that's too wide — don't do this.
+
+#### cd-row Item Height & Y Alignment
+These attributes are applied to the row items individually, and control their vertical size and positioning.
+
+Modes: `row` only<br>
+Example: `<div row="top">`<br>
+Default: `center`
+
+Attribute | Description
+---------:|------------------
+center    | The item's center is aligned with the center of the row's height.
+top       | The item's top is aligned with the top of the row's height.
+bottom    | The item's bottom is aligned with the bottom of the row's height.
+baseline  | The item is aligned at the row's text baseline.
+stretch   | The height of the item is stretched, matching the height of the row. If the item is the tallest in the row, then this (usually) has no effect.
+
+#### cd-row Item Ordering
+These attributes let you arrange the row items in a different order than they appear in your HTML. If two items have the same order, they'll take their order from the HTML. `3rd` is the default, so use `1st` or `2nd` to pull something to the front, or `4th` or `5th` to push something to the end.
+
+Modes: `row` and `col`<br>
+Example: `<div row="2nd">` or `<div col="4th">`<br>
+Default: `3rd`
+
+Attribute | Description
+---------:|------------------
+1st       | First
+2nd       | Second
+3rd       | Third (Default)
+4th       | Fourth
+5th       | Last
 
 <br>
 
 ### cd-text-bubble
-TODO
+
+```html
+<cd-text-bubble class="red">Text in here goes in a red bubble.</cd-text-bubble>
+```
+
+* Color as you wish with the [background color classes](#color-classes).
+* The text color will be set automatically to white or black, whichever is easier to read.
 
 <br>
 
 ### center-block
-TODO
+Put one or more block-level elements inside a center-block. They'll be centered if they're smaller than the screen width. If they're larger, text will wrap, but it'll be left-aligned. This is generally nicer for paragraphs than traditional center alignment.
 
-
+```html
+<center-block>
+  <p>This text is short. It's centered.</p>
+  <p>
+    This text is much longer.
+    If it's wider than the width of the screen,
+    it'll be wrapped and left-aligned.
+    That looks nice.
+  </p>
+</center-block>
+```
 
 <br>
 
