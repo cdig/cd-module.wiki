@@ -1,7 +1,3 @@
-**WORK IN PROGRESS**
-* This notice will be removed once this document is sufficiently completed. Until that time, there may be incomplete or incorrect information.
-<hr>
-
 This wiki is a technical reference for everything in cd-module. Do a "find on page" in your browser to quickly look things up. If something is missing, let me know!
 
 * [Features](#features)
@@ -86,9 +82,8 @@ In your cd-module, there's a file [`source/styles/fonts.scss`](https://github.co
 ```html
 <div class="lato-heavy">I'm Lato Heavy</div>
 <div class="lato-medium-italic">I'm Lato Medium Italic</div>
-<div class="quicksand">I'm Quicksand (Regular)</div>
-<div class="rock-salt">I'm Rock Salt</div>
-<div class="varela-round">I'm Varela Round (Regular)</div>
+<div class="quicksand-regular">I'm Quicksand Regular</div>
+<div class="quicksand">I'm also Quicksand Regular</div>
 ```
 
 * The file name of the font is the class name you should use.
@@ -103,7 +98,7 @@ In your cd-module, there's a file [`source/styles/fonts.scss`](https://github.co
 ```html
 <cd-activity name="squeeze-manifold-pit" points="100" type="piece-it-together">
   <cd-map>
-    <img fit src="image/squeeze-manifold.png">
+    <img src="image/squeeze-manifold.png">
     <img pin piece         class="wellhead"   src="image/wellhead.png">
     <img pin piece         class="quintuplex" src="image/quintuplex.png">
     <img pin piece="valve" class="valve1"     src="image/hamer-valve.png">
@@ -218,11 +213,12 @@ Here are a few examples of errors caught by the Warnings feature.
 <br>
 
 # SVGA
+Here are some details about SVGAs when embedded into a cd-module.
 
 <br>
 
 ### SVGA Auto-Compiling
-Auto-compiling is new in v4, and is the recommended way to compile SVGAs whenever you can get away with it. The only times it won't work are:
+Auto-compiling is new in v4, and is the recommended way to compile SVGAs for a cd-module. The only times it won't work are:
 * if the SVGA needs to be used in multiple cd-modules, or
 * if the SVGA needs to be used standalone.
 
