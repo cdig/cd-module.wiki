@@ -6,4 +6,3 @@ Jump to [cd-module Wiki](https://github.com/cdig/cd-module/wiki)<br>
 * [[API Reference]]
 <br><br>
 * [[Components]]
-* [[SVGA in cd-module]]
