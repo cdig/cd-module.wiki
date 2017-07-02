@@ -15,7 +15,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
 * [Components](#components)
   * [Caution Sign](#caution-sign)
   * [Piece It Together](#piece-it-together)
-  * [Q&A](#q-a)
+  * [Q&A](#q--a)
 * [Elements](#elements)
   * [Standard HTML Elements](#standard-html-elements)
   * [`<call-out>`](#call-out)
@@ -430,7 +430,7 @@ cd-map {
 
 <br>
 
-### cd-module
+### `<cd-module>`
 You'll see this in your web inspector. It's just a wrapper element that encloses everything from the [title](#title-ending-byline) to the [ending](#title-ending-byline), and all the [pages](#cd-page) in between. It establishes a bit of a styling "safety net" for the pages, containing absolutes and floats.
 
 <br>
