@@ -51,7 +51,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
 Dev mode can be activated in several ways:
 * When the URL contains a port (eg: `localhost:3000`)
 * When a `?dev=true` query param is added to the URL.
-* When `window.config.dev` is set to `true`.
+* When `window.config.dev` is set to `true`
   * Please don't do this. It's only for advanced debugging.
 
 There are several special features of cd-module available during development.
@@ -140,7 +140,7 @@ In those cases, you'll need to follow [Embedding from LBS](#svga-embedding-from-
 1. Create a folder named `svga` in your cd-module project root (that is, next to the `source` folder).
 1. Inside this `svga` folder, create a new folder with the name of your SVGA, written in `lowercase-with-dashes` form.
 1. Next, `cd` into that folder, run `cdig new`, type `s` for SVGA, then run `cdig clean`. You should be left with a source folder and a resources folder, as normal.
-1. Add your `.svg` file to that source folder, as normal.
+1. Add your SVG file to that source folder, as normal.
 1. `cd` back to your outer cd-module project folder. Run the `cdig run` command to build your module. This will also build the SVGA, and auto-update when it changes.
 1. To load the SVGA into a module page, write an `<object>` tag (more details in the [configuration](#svga-configuration) section below. The file path will be `svga/name-of-svga.html`. For instance:
 
@@ -178,7 +178,7 @@ You can add attributes to your `<object>` to configure the SVGA.
   * You should not set the height yourself.
 * Attributes like `x-background` or `x-nav` override the values set in the SVGA's `config.coffee` file.
   * For a full list of options, see the [Config](https://github.com/cdig/svga/wiki/Config) page on the SVGA wiki.
-  * The above example shows the most common configuration for SVGAs embedded in a cd-module, but you could just as easily have `x-background="#F00"` or `x-background="blue"`.
+  * The above example shows the most common configuration for SVGAs embedded in a cd-module, but you could just as easily have `x-background="#F00"` or `x-background="blue"`
   * You can also tweak the control panel: `x-controlPanel='{ "x":-1, "y":0 }'`. The value must be valid JSON, so you have to use single quotes on the outside and double quotes around each property. Let's say you want the control panel to be at the bottom, with rounded corners, forced into the horizontal arrangement: `x-controlPanel='{ "x":0, "y":0.95, "vertical":false }'`
   * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki/Config#custom-options) tool.
 
@@ -233,11 +233,11 @@ Copy-paste this HTML into your module:
 </cd-activity>
 ```
 
-* Set up your [cd-activity](#cd-activity) as normal with `type="piece-it-together"`.
+* Set up your [cd-activity](#cd-activity) as normal with `type="piece-it-together"`
 * Put a [cd-map](#cd-map) inside the activity, and lay out your graphics and text however you wish.
 * For each piece that should be draggable in the game, add a `piece` attribute.
   * If you want two elements to be interchangeable, give them matching values, like `piece="valve"` for all the valves.
-  * If you want a piece to be unused, mark it with `piece="wrong"`.
+  * If you want a piece to be unused, mark it with `piece="wrong"`
   * If you want to tweak the layout using [editable](#editable), remove the `piece` attribute temporarily. I just like to do a quick selection of all the `piece` values, and replace them with `editable` — it'll work perfectly fine if your HTML says something like `editable="valve"`, which makes it easier to revert back to `piece` afterward.
 * The game creates the pieces panel for you, so bear in mind that it's going to get prepended to your activity (before the cd-map).
 
@@ -353,7 +353,7 @@ You can put styled HTML elements inside the call-out, and they _should_ work jus
 </cd-map>
 ```
 
-* You must specify a position attribute on the call-out element: `top`, `left`, `right`, or `bottom`.
+* You must specify a position attribute on the call-out element: `top`, `left`, `right`, or `bottom`
 * The call-out point is positioned just like any other cd-map element — using the `left` and `margin-top` CSS properties. You can use the [Editor](#editable) to position the call-out.
 
 <br>
@@ -413,7 +413,7 @@ Apply these classes to the [pin](#cd-map-pin)ned items.
 #### cd-map Responsive Text
 By default, when the viewport is narrower than the [main column width](#cd-main), the font size of the cd-map scales with the width of the viewport.
 * To customize this, set a different `font-size` for your individual cd-map items.
-* To disable this, add the `no-scale` attribute to the `<cd-map>`.
+* To disable this, add the `no-scale` attribute to the `<cd-map>`
 * If the cd-map is inside a [cd-row](#cd-row), the font size will double when the cd-row switches to column layout. To disable this, add the `no-col` attribute to the `<cd-map>`. `no-col` and `no-scale` are redundant, so only use the one that's appropriate for your situation.
 
 #### cd-map Padding
@@ -458,7 +458,7 @@ You'll import all of these page files into the `index.kit` for your module.
 ```
 
 * You must give each page an `id`, which must be unique within the module.
-* The page file should have the same name as the `id` of the `<cd-page>`.
+* The page file should have the same name as the `id` of the `<cd-page>`
 * The default styling creates a centred column with lots of top and bottom margin, with a nice shadow poking out from the corners to establish the vertical flow of the module. The ID is used for the title of the page in the Page Switcher, and the filename for Page Audio.
 
 ### Standalone
@@ -572,6 +572,8 @@ Put one or more block-level elements inside a center-block. They'll be centered 
 </center-block>
 ```
 
+
+
 <br><br>
 
 # Classes
@@ -579,6 +581,11 @@ Put one or more block-level elements inside a center-block. They'll be centered 
 <br>
 
 ### Alignment Classes
+Yay, it's like Web 1.0 all over again. Sigh.
+```html
+<div class="left">"Purple chips are pretty good."</div>
+<div class="right"><em>Prime Minister Ivan</em></div>
+```
 * `center` - Center-aligns inline content.
 * `center-text` - Center-aligns inline content.
   * DEPRECATED: use `center` instead.
@@ -588,15 +595,29 @@ Put one or more block-level elements inside a center-block. They'll be centered 
 <br>
 
 ### Button Classes
+You probably won't ever need to make buttons, unless you're doing some custom scripting.
+```html
+<div class="buttons">
+  <a class="button">FEED ME YOUR CLICKS</a>
+  <a class="button">NO, FEED ME</a>
+</div>
+```
 * `button` - Standard LBS button style.
-  * Best used on an `<a>`.
+  * Best used on an `<a>`
   * Consider using the `<button>` element instead.
 * `buttons` - Put this on the parent of buttons to make them contiguous.
-  * Best used on a `<div>`.
+  * Best used on a `<div>`
 
 <br>
 
 ### Color Classes
+You can see the background or text color using these classes.
+```html
+<cd-text-bubble class="yellow orange-text">
+  I'm damned impossible to read :(
+</cd-text-bubble>
+```
+
 These are applied as background colors. To use them on text, add `-text` to the end of the color name.
 * `white`, `black`
 * `silver`, `grey`, `smoke` - Blue-tinted shades of grey.
@@ -617,7 +638,6 @@ See also: the LBS Wiki [page on colors](https://github.com/cdig/lunchboxsessions
 
 ### Float Classes
 Floats are standard part of CSS/HTML layout. If you've never worked with them before, you're probably best to not use them, since they're very powerful but also very difficult to use, unless you're confident in your understanding of the way HTML is rendered.
-
 ```html
 <p class="contain-float">
   This text will flow around the example image.
@@ -628,7 +648,6 @@ Floats are standard part of CSS/HTML layout. If you've never worked with them be
   That said, in general, cd-row is a much richer tool and you should stick with it.
 </p>
 ```
-
 * `float-left`, `float-right` - When an element is floated, it's pulled out of normal flow, and pushed to either the left or right edge of a containing element. Inline elements (like text) will flow around the floating element.
 * `clear-float` - You can "clear" an element, which forces it to come after any floating elements.
 * `contain-float` - You can also set a parent of a floating element to "contain" the floating element. If you _don't_ do this, the floating element might poke out the bottom of the parent. The contain uses `overflow: hidden`, so it might cause some unexpected side effects. Use only when necessary.
@@ -636,22 +655,58 @@ Floats are standard part of CSS/HTML layout. If you've never worked with them be
 <br>
 
 ### Shape Classes
+The shape classes use CSS to crop an image or element to a certain shape. We only have two basic shapes for now, but more advanced shapes (triangles, paths) are possible if there's a desire to use them.
+```html
+<img class="circle" src="square-image.png">
+<img class="oval" src="rectangular-image.png">
+```
 * `circle` - Crop the element to a circle (or pill, if rectangular).
 * `oval` - Crop the element to an oval (or circle, if square).
+* Best used on images and videos. Also usable on colored boxes like [cd-text-bubble](#cd-text-bubble), though beware that contents might get cut off.
+
 
 <br>
 
 ### Special Classes
-* `caption` - For styled text that sits nicely under an image, video, or object.
-  * Best used on a `<div>`.
-* `caution` - Bold red text for warning statements.
-  * Best used on an `<em>`.
-* `formula` - Inline-block navy text for science & math formulae.
-  * Best used on a `<span>`.
-  * The inline-block means it won't break when wrapping.
-* `framed` - Adds a grey border to images.
-  * Best used on an `<img>`, `<video>`, or `<object>`.
-  * Under normal circumstances, the frame is created using an **outline**. Outlines don't occupy space, which allows the frame to be cut-off by the edge of the screen if the image is full-width. However, outlines don't support border-radius, so when you use `framed` along with `circle` or `oval`, it'll use a real **border** instead of an outline. If you encounter other cases where `framed` is interacting badly with other styling, please report it.
+
+<br>
+
+#### caption
+For styled text that sits nicely under an image, video, or object.
+```html
+<img src="blah.png">
+<div class="caption">A wild Blah in its natural habitat.</div>
+```
+* Best used on a `<div>`
+
+<br>
+
+#### caution
+Bold red text for warning statements.
+```html
+<p class="caution">Never tell me the odds!</p>
+```
+* Best used on an `<em>` or `<p>`
+
+<br>
+
+#### formula
+Inline-block navy text for science & math formulae.
+```html
+<p>The most trite example of a formula is <span class="formula">e = mc<sup>2</sup></span>, also known as "Rolly's Theorem" (calculus joke, move along).</p>
+```
+* Best used on a `<span>`
+* The inline-block means it won't break when wrapping.
+
+<br>
+
+#### framed
+Adds a grey border to images.
+```html
+<img class="framed" src="caravaggio.jpg">
+```
+* Best used on an `<img>`, `<video>`, or `<object>`
+* Under normal circumstances, the frame is created using an **outline**. Outlines don't occupy space, which allows the frame to be cut-off by the edge of the screen if the image is full-width. However, outlines don't support border-radius, so when you use `framed` along with `circle` or `oval`, it'll use a real **border** instead of an outline. If you encounter other cases where `framed` is interacting badly with other styling, please report it.
 
 
 
@@ -662,31 +717,36 @@ Floats are standard part of CSS/HTML layout. If you've never worked with them be
 <br>
 
 ### editable
-The `editable` attribute activates the [Editor](https://github.com/cdig/editor) for that element.
-
-You use `margin-top` and `left` to position graphical elements within the map,
-using units that are a percentage of the size of the map.
-
-These values don't even need to be typed-in by hand.
-You can use the [Editor](https://github.com/cdig/editor) to do your layout visually,
+When running in [dev mode](#dev-mode), the `editable` attribute activates the [Editor](https://github.com/cdig/editor) for that element.
+```html
+<cd-map>
+  <div pin editable>I'm draggable!</div>
+</cd-map>
+```
+Use the [Editor](https://github.com/cdig/editor) to do your [cd-map](#cd-map) layout,
 and then just copy-paste the output into your stylesheet.
 
 <br>
 
 ### hide-loading
-The `hide-loading` attribute makes an element `display: none` while the cd-module is loading. The element is unhidden after all HTML finishes downloading, but not necessarily after scripts, styles, images, videos, or objects have finished (i.e. when `DOMContentLoaded` fires).
+The `hide-loading` attribute makes an element `display: none` while the cd-module is loading.
+```html
+<div hide-loading>
+  I'm broken until everything has loaded — probably because I require JavaScript for part of my setup.
+</div>
+```
+The element is unhidden after all HTML finishes downloading and scripts begin to execute (i.e. when `DOMContentLoaded` scripts fire), but not necessarily after styles, images, videos, or objects have loaded.
 
 <br>
 
 ### legend
 The legends (aka color keys) are popup panels that show the meaning of hydraulic and electrical colors. You add the `hydraulic-legend` or `electrical-legend` attribute to a button, and the rest is automatic. For convenience, just copy these examples.
-
 ```html
 <center><button hydraulic-legend>Hydraulic Color Key</button></center>
-
+```
+```html
 <center><button electrical-legend>Electrical Color Key</button></center>
 ```
-
 * You are free to change the text in the button.
 * You can change or remove the `<center>` if you'd prefer a different placement.
 
@@ -694,13 +754,11 @@ The legends (aka color keys) are popup panels that show the meaning of hydraulic
 
 ### outline
 To debug the size and position of an element, add the `outline` attribute.
-
 ```html
 <div outline>
   Where am I?
 </div>
 ```
-
 * `outline` adds a magenta outline to the element.
 * You can add it to as many elements as you need.
 * It only shows up in [Dev Mode](#dev-mode).
