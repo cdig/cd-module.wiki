@@ -134,7 +134,7 @@ Auto-compiling is new in v4, and is the recommended way to compile SVGAs for a c
 * if the SVGA needs to be used in multiple cd-modules, or
 * if the SVGA needs to be used standalone.
 
-In those cases, you'll need to follow [Embedding from LBS](#embedding-from-lbs).
+In those cases, you'll need to follow [Embedding from LBS](#svga-embedding-from-lbs).
 
 #### Auto-Compile a Brand New SVGA
 
@@ -152,7 +152,7 @@ In those cases, you'll need to follow [Embedding from LBS](#embedding-from-lbs).
 #### Auto-Compile an Existing SVGA
 Follow the instructions above, but instead of creating a new SVGA, just move your existing SVGA project folder to the right place. Make sure that project folder is clean (as in `cdig clean`).
 
-#### Embedding from LBS
+### SVGA Embedding from LBS
 Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field at the bottom labelled "Embed in a cd-module". Copy the contents of this field, and use it as the data attribute in an in your cd-module:
 
 ```html
@@ -163,7 +163,7 @@ Start your SVGA as a standalone project. When you're ready, deploy it to LBS. Wh
 * If you see an "Access Denied" or similar error in the browser, or a 403 error in your browser console, that means your LBS cookies have gone stale. Open a new browser window, log in to LBS, open any piece of v4 content, then close that window. Doing this will set some fresh cookies in your browser, and you should be good to load LBS content for 24 hours.
 * If you update the SVGA, you need to grab the new embed URL and then update and re-deploy any modules where this SVGA is embedded. It's probably a good idea to keep a list of where each SVGA is used. If you start a list for that purpose (eg: a Google doc), please add a link to it here.
 
-#### SVGA Configuration
+### SVGA Configuration
 You can add attributes to your `<object>` to configure the SVGA.
 
 ```html
@@ -179,7 +179,7 @@ You can add attributes to your `<object>` to configure the SVGA.
   * You can also tweak the control panel: `x-controlPanel='{ "x":-1, "y":0 }'`. The value must be valid JSON, so you have to use single quotes on the outside and double quotes around each property. Let's say you want the control panel to be at the bottom, with rounded corners, forced into the horizontal arrangement: `x-controlPanel='{ "x":0, "y":0.95, "vertical":false }'`
   * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki/Config#custom-options) tool.
 
-#### SVGA FPS
+### SVGA FPS
 When running in [dev mode](#dev-mode), embedded SVGA content will show the **Frames Per Second** faintly in the top left. If the frame rate gets too low, the number will turn red.
 
 * You are not to release a cd-module that includes any SVGA that shows a red FPS number when tested on the office iPad.
