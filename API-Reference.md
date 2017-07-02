@@ -30,7 +30,6 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
 * [Classes](#classes)
   * [Alignment Classes](#alignment-classes)
   * [Button Classes](#button-classes)
-  * [cd-map Labels](#cd-map-labels)
   * [Color Classes](#color-classes)
   * [Float Classes](#float-classes)
   * [Shape Classes](#shape-classes)
@@ -400,6 +399,12 @@ and gives that element helpful default values.
   * Use the `width` CSS property with a `%` value to set the size of `pin`ned images.
   * Don't apply any other CSS to cd-map items.
 
+#### cd-map Labels
+Apply these classes to the [pin](#cd-map-pin)ned items.
+* `dark` - Sets the text color to smoke.
+* `light` - For placing text on images. Grey background, white text, slight text shadow, padding, center-alignment.
+* `controls` - Smaller font for control labels like "click and drag", in smoke.
+
 #### cd-map Responsive Text
 By default, when the viewport is narrower than the [main column width](#cd-main), the font size of the cd-map scales with the width of the viewport.
 * To customize this, set a different `font-size` for your individual cd-map items.
@@ -583,14 +588,6 @@ Put one or more block-level elements inside a center-block. They'll be centered 
   * Consider using the `<button>` element instead.
 * `buttons` - Put this on the parent of buttons to make them contiguous.
   * Best used on a `<div>`.
-
-<br>
-
-#### cd-map Labels
-Apply these classes to the [pin](#cd-map-pin)ned items in a [cd-map](#cd-map).
-* `dark` - Sets the text color to [smoke](https://github.com/cdig/lunchboxsessions/wiki/Colors).
-* `light` - For placing text on images. [Grey](https://github.com/cdig/lunchboxsessions/wiki/Colors) background, white text, slight text shadow, padding, center-alignment.
-* `controls` - Smaller font for control labels like "click and drag", in [smoke](https://github.com/cdig/lunchboxsessions/wiki/Colors).
 
 <br>
 
