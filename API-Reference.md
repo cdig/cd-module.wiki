@@ -460,7 +460,7 @@ You'll import all of these page files into the `index.kit` for your module.
 * You must give each page an `id`, which must be unique within the module.
 * The page file should have the same name as the `id` of the `<cd-page>`
 * The default styling creates a centred column with lots of top and bottom margin, with a nice shadow poking out from the corners to establish the vertical flow of the module. The ID is used for the title of the page in the Page Switcher, and the filename for Page Audio.
-* If you're creating a standalone animation-in-a-module, you'll probably only have one cd-page, so it should get some special styling. You can use the `standalone` class in this situation.
+* If you're creating a standalone puzzle-in-a-module, you'll probably only have one cd-page, so it should get some special styling. You can use the `standalone` class in this situation.
   ```html
   <cd-page id="my-animation" class="standalone">
   ```
