@@ -209,13 +209,12 @@ Copy-paste this HTML into your module:
 
 * To resize the sign, change the width and height attributes. It's on you to preserve the aspect ratio - it doesn't have to be exact, but try to stay within 10%.
 * This sign might not blink in some versions of IE. It should still be a nice vivid orange, just without the animation.
-* You are encouraged to tweak it to suit your needs, or to request changes to this original.
-  * Suggestions for tweaks:
-    1. Change the "CAUTION!" text
-    2. Change the animating colors by editing the bit that says
-        ```css
-        @keyframes caution{from{fill:#FC0}to{fill:#F90}}
-        ```
+* You are encouraged to tweak it to suit your needs, or to request changes to this original. Suggestions for tweaks:
+  1. Change the "CAUTION!" text
+  2. Change the animating colors by editing the bit that says
+      ```css
+      @keyframes caution{from{fill:#FC0}to{fill:#F90}}
+      ```
       
 <br>
 
