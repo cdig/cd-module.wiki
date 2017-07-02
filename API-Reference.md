@@ -4,9 +4,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [Dev Mode](#dev-mode)
   * [Focus Mode](#focus-mode)
   * [Fonts](#fonts)
-  * [Piece It Together](#piece-it-together)
   * [Print](#print)
-  * [Q&A](#q-a)
   * [Title, Ending, Byline](#title-ending-byline)
   * [Warnings](#warnings)
 * [SVGA](#svga)
@@ -14,6 +12,10 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [SVGA Embedding from LBS](#svga-embedding-from-lbs)
   * [SVGA Configuration](#svga-configuration)
   * [SVGA FPS](#svga-fps)
+* [Components](#components)
+  * [Caution Sign](#caution-sign)
+  * [Piece It Together](#piece-it-together)
+  * [Q&A](#q-a)
 * [Elements](#elements)
   * [Standard HTML Elements](#standard-html-elements)
   * [`<call-out>`](#call-out)
@@ -38,8 +40,6 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [hide-loading](#hide-loading)
   * [legend](#legend)
   * [outline](#outline)
-* [Other](#other)
-  * [Blinking Caution Sign](#caution-sign)
 
 
 <br>
@@ -93,96 +93,8 @@ In your cd-module, there's a file [`source/styles/fonts.scss`](https://github.co
 
 <br>
 
-### Piece It Together
-
-```html
-<cd-activity name="squeeze-manifold-pit" points="100" type="piece-it-together">
-  <cd-map>
-    <img src="image/squeeze-manifold.png">
-    <img pin piece         class="wellhead"   src="image/wellhead.png">
-    <img pin piece         class="quintuplex" src="image/quintuplex.png">
-    <img pin piece="valve" class="valve1"     src="image/hamer-valve.png">
-    <img pin piece="valve" class="valve2"     src="image/hamer-valve.png">
-    <img pin piece="wrong" class="puppy"      src="image/puppy.png">
-  </cd-map>
-</cd-activity>
-```
-
-* Set up your [cd-activity](#cd-activity) as normal with `type="piece-it-together"`.
-* Put a [cd-map](#cd-map) inside the activity, and lay out your graphics and text however you wish.
-* For each piece that should be draggable in the game, add a `piece` attribute.
-  * If you want two elements to be interchangeable, give them matching values, like `piece="valve"` for all the valves.
-  * If you want a piece to be unused, mark it with `piece="wrong"`.
-  * If you want to tweak the layout using [editable](#editable), remove the `piece` attribute temporarily. I just like to do a quick selection of all the `piece` values, and replace them with `editable` — it'll work perfectly fine if your HTML says something like `editable="valve"`, which makes it easier to revert back to `piece` afterward.
-* The game creates the pieces panel for you, so bear in mind that it's going to get prepended to your activity (before the cd-map).
-
-<br>
-
 ### Print
 There are special CSS rules that apply when a cd-module is printed, which should make it easier to review the module on paper. These rules haven't been updated in years, so if you're planning to do some printing, _caveat emptor!_
-
-<br>
-
-### Q & A
-Copy this HTML template, give it a unique name (in accordance with [cd-activity](#cd-activity) and away you go.
-
-```html
-<cd-activity name="NAME" points="100" type="Et Tu, Q?">
-  <h4 class="question">
-    QUESTION
-  </h4>
-  <div class="subtitle"><!-- Dynamic --></div>
-  <div class="answers">
-    <label><input type="checkbox" x-correct>
-      CORRECT ANSWER
-    </label>
-    <label><input type="checkbox">
-      ANSWER
-    </label>
-    <label><input type="checkbox">
-      ANSWER
-    </label>
-  </div>
-  <button>Submit</button>
-</cd-activity>
-```
-
-Inside the question `<h4>` block, you can put whatever HTML you want — text, images, etc.
-
-You can have as many answers as you want. Inside the answer `<label>` block, you can put plain text or HTML. If you're putting HTML in your answer, wrap your answer in a div, like so:
-
-```html
-<label><input type="checkbox">
-  This plain text answer doesn't need a div.
-</label>
-<label><input type="checkbox">
-  <div>This <b>HTML</b> answer needs to be wrapped in a div.</div>
-</label>
-<label><input type="checkbox">
-  <div><img src="this-image-needs-to-be-wrapped-too.jpg"></div>
-</label>
-```
-
-If there's more than one correct answer (marked with the `x-correct` attribute), you get the "Select all correct answers" behaviour. The answers will be shuffled, except when the first answer is "True" or if there's a "no-shuffle" attribute added to the answers block, like so:
-
-```html
-<div class="answers" no-shuffle>
-```
-
-If you want to have an image off to the left like in the old Q&A activity, just put the activity inside a cd-row. Note that there's now a `row="1/3"` on the `cd-activity` tag.
-
-```html
-<cd-row>
-  <div row="1/2">
-    <img src="path/to/image.svg">
-  </div>
-  <cd-activity row="1/3" name="q-what-is" points=200 type="Et Tu, Q?">
-    <!-- same as above -->
-  </cd-activity>
-</cd-row>
-```
-
-* Writing guidelines for questions [found here](https://github.com/cdig/lunchboxsessions/wiki/Writing-Standards#multiple-choice-questions).
 
 <br>
 
@@ -271,6 +183,122 @@ You can add attributes to your `<object>` to configure the SVGA.
 When running in [dev mode](#dev-mode), embedded SVGA content will show the **Frames Per Second** faintly in the top left. If the frame rate gets too low, the number will turn red.
 
 * You are not to release a cd-module that includes any SVGA that shows a red FPS number when tested on the office iPad.
+
+
+
+<br>
+
+# Components
+
+<br>
+
+### Caution Sign
+
+Copy-paste this HTML into your module:
+
+```svg
+<svg width="260px" height="280px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 260 280" style="max-width:100%"><style>@keyframes caution{from{fill:#FC0}to{fill:#F90}}</style><path style="animation:caution .5s ease-out infinite alternate" fill="#FB0" stroke="#000" stroke-width="6" d="M25,225 C11,225 5,215 12,203 L117,21 C124,9 135,9 142,21 L247,203 C254,215 248,225 234,225 Z"></path><g fill="#000"><path d="M143,158 L116,158 L113,58 L147,58"></path><circle cx="130" cy="188" r="20"></circle><text font-family="Lato" font-size="40" font-weight="bold" x="130" y="275" text-anchor="middle">
+  CAUTION!
+</text></g></svg>
+```
+
+* To resize the sign, change the width and height attributes. It's on you to preserve the aspect ratio - it doesn't have to be exact, but try to stay within 10%.
+* This sign might not blink in some versions of IE. It should still be a nice vivid orange, just without the animation.
+* You are encouraged to tweak it to suit your needs, or to request changes to this original.
+  * Suggestions for tweaks:
+    1. Change the "CAUTION!" text
+    2. Change the animating colors by editing the bit that says
+        ```css
+        @keyframes caution{from{fill:#FC0}to{fill:#F90}}
+        ```
+      
+<br>
+
+### Piece It Together
+
+```html
+<cd-activity name="squeeze-manifold-pit" points="100" type="piece-it-together">
+  <cd-map>
+    <img src="image/squeeze-manifold.png">
+    <img pin piece         class="wellhead"   src="image/wellhead.png">
+    <img pin piece         class="quintuplex" src="image/quintuplex.png">
+    <img pin piece="valve" class="valve1"     src="image/hamer-valve.png">
+    <img pin piece="valve" class="valve2"     src="image/hamer-valve.png">
+    <img pin piece="wrong" class="puppy"      src="image/puppy.png">
+  </cd-map>
+</cd-activity>
+```
+
+* Set up your [cd-activity](#cd-activity) as normal with `type="piece-it-together"`.
+* Put a [cd-map](#cd-map) inside the activity, and lay out your graphics and text however you wish.
+* For each piece that should be draggable in the game, add a `piece` attribute.
+  * If you want two elements to be interchangeable, give them matching values, like `piece="valve"` for all the valves.
+  * If you want a piece to be unused, mark it with `piece="wrong"`.
+  * If you want to tweak the layout using [editable](#editable), remove the `piece` attribute temporarily. I just like to do a quick selection of all the `piece` values, and replace them with `editable` — it'll work perfectly fine if your HTML says something like `editable="valve"`, which makes it easier to revert back to `piece` afterward.
+* The game creates the pieces panel for you, so bear in mind that it's going to get prepended to your activity (before the cd-map).
+
+<br>
+
+### Q & A
+Copy this HTML template, give it a unique name (in accordance with [cd-activity](#cd-activity) and away you go.
+
+```html
+<cd-activity name="NAME" points="100" type="Et Tu, Q?">
+  <h4 class="question">
+    QUESTION
+  </h4>
+  <div class="subtitle"><!-- Dynamic --></div>
+  <div class="answers">
+    <label><input type="checkbox" x-correct>
+      CORRECT ANSWER
+    </label>
+    <label><input type="checkbox">
+      ANSWER
+    </label>
+    <label><input type="checkbox">
+      ANSWER
+    </label>
+  </div>
+  <button>Submit</button>
+</cd-activity>
+```
+
+Inside the question `<h4>` block, you can put whatever HTML you want — text, images, etc.
+
+You can have as many answers as you want. Inside the answer `<label>` block, you can put plain text or HTML. If you're putting HTML in your answer, wrap your answer in a div, like so:
+
+```html
+<label><input type="checkbox">
+  This plain text answer doesn't need a div.
+</label>
+<label><input type="checkbox">
+  <div>This <b>HTML</b> answer needs to be wrapped in a div.</div>
+</label>
+<label><input type="checkbox">
+  <div><img src="this-image-needs-to-be-wrapped-too.jpg"></div>
+</label>
+```
+
+If there's more than one correct answer (marked with the `x-correct` attribute), you get the "Select all correct answers" behaviour. The answers will be shuffled, except when the first answer is "True" or if there's a "no-shuffle" attribute added to the answers block, like so:
+
+```html
+<div class="answers" no-shuffle>
+```
+
+If you want to have an image off to the left like in the old Q&A activity, just put the activity inside a cd-row. Note that there's now a `row="1/3"` on the `cd-activity` tag.
+
+```html
+<cd-row>
+  <div row="1/2">
+    <img src="path/to/image.svg">
+  </div>
+  <cd-activity row="1/3" name="q-what-is" points=200 type="Et Tu, Q?">
+    <!-- same as above -->
+  </cd-activity>
+</cd-row>
+```
+
+* Writing guidelines for questions [found here](https://github.com/cdig/lunchboxsessions/wiki/Writing-Standards#multiple-choice-questions).
 
 
 
@@ -675,28 +703,3 @@ To debug the size and position of an element, add the `outline` attribute.
 * You can add it to as many elements as you need.
 * It only shows up in [Dev Mode](#dev-mode).
 * It's very, very helpful for building a [Piece It Together](#piece-it-together).
-
-
-
-<br>
-
-# Other
-
-<br>
-
-### Blinking Caution Sign
-
-```svg
-<svg width="260px" height="280px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 260 280" style="max-width:100%"><style>@keyframes caution{from{fill:#FC0}to{fill:#F90}}</style><path style="animation:caution .5s ease-out infinite alternate" fill="#FB0" stroke="#000" stroke-width="6" d="M25,225 C11,225 5,215 12,203 L117,21 C124,9 135,9 142,21 L247,203 C254,215 248,225 234,225 Z"></path><g fill="#000"><path d="M143,158 L116,158 L113,58 L147,58"></path><circle cx="130" cy="188" r="20"></circle><text font-family="Lato" font-size="40" font-weight="bold" x="130" y="275" text-anchor="middle">
-  CAUTION!
-</text></g></svg>
-```
-
-* To resize the sign, change the width and height attributes. It's on you to preserve the aspect ratio - it doesn't have to be exact, but try to stay within 10%.
-* This sign might not blink in some versions of IE. It should still be a nice vivid orange, just without the animation.
-* You are encouraged to tweak it to suit your needs, or to request changes to this original.
-  * Suggestions for tweaks:
-    1. Change the "CAUTION!" text
-    2. Change the animating colors by editing the bit that says
-
-            @keyframes caution{from{fill:#FC0}to{fill:#F90}}
