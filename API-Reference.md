@@ -703,4 +703,4 @@ To debug the size and position of an element, add the `outline` attribute.
     1. Change the "CAUTION!" text
     2. Change the animating colors by editing the bit that says
 
-        @keyframes caution{from{fill:#FC0}to{fill:#F90}}
+            @keyframes caution{from{fill:#FC0}to{fill:#F90}}
