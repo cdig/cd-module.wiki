@@ -378,7 +378,7 @@ You may include as many `<cd-main>` elements within the page as you'd like,
 to break up the flow of the page into nice units.
 
 * cd-main establishes the main column of your content. Typically, the content of your module will go inside the `<cd-main>` element.
-  * You are also free to place content outside of the `<cd-main>` element. This can be used to create full-width "hero" content, which will stretch edge-to-edge on mobile.
+  * You are also free to place content outside of the `<cd-main>` element. This can be used to create extra large "hero" content. And, if you give it the `full` class, it'll stretch right edge-to-edge.
   * It's also sometimes useful to put the `<h1>` page titles above the first `<cd-main>`
 * cd-main must always be a direct child of a [cd-page](#cd-page).
 
@@ -413,8 +413,9 @@ Apply these classes to the [pin](#cd-map-pin)ned items.
 #### cd-map Responsive Text
 By default, when the viewport is narrower than the [main column width](#cd-main), the font size of the cd-map scales with the width of the viewport.
 * To customize this, set a different `font-size` for your individual cd-map items.
-* To disable this, add the `no-scale` attribute to the `<cd-map>`
+* To disable this, add the `no-scale` attribute to the `<cd-map>`.
 * If the cd-map is inside a [cd-row](#cd-row), the font size will double when the cd-row switches to column layout. To disable this, add the `no-col` attribute to the `<cd-map>`. `no-col` and `no-scale` are redundant, so only use the one that's appropriate for your situation.
+* Please use these customizations sparingly.
 
 #### cd-map Padding
 If you aren't using a background image, or if your background image is insufficiently large, you will need to manually control the size of the cd-map. You do this using `padding`, as a percentage. Just guess and check until you find a nice value.
@@ -459,11 +460,6 @@ You'll import all of these page files into the `index.kit` for your module.
 
 * You must give each page an `id`, which must be unique within the module.
 * The page file should have the same name as the `id` of the `<cd-page>`
-* The default styling creates a centred column with lots of top and bottom margin, with a nice shadow poking out from the corners to establish the vertical flow of the module. The ID is used for the title of the page in the Page Switcher, and the filename for Page Audio.
-* If you're creating a standalone puzzle-in-a-module, you'll probably only have one cd-page, so it should get some special styling. You can use the `standalone` class in this situation.
-  ```html
-  <cd-page id="my-animation" class="standalone">
-  ```
 
 <br>
 
