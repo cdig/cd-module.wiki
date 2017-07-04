@@ -4,6 +4,5 @@ Jump to [cd-module Wiki](https://github.com/cdig/cd-module/wiki)<br>
 
 # cd-module
 * [[API Reference]]
-* [[Colors]]
 <br><br>
 * Guides (coming soon)
