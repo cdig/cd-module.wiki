@@ -27,6 +27,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [`<cd-row>`](#cd-row)
   * [`<cd-text-bubble>`](#cd-text-bubble)
   * [`<center-block>`](#center-block)
+  * [`<video>`(#video)
 * [Classes](#classes)
   * [Alignment Classes](#alignment-classes)
   * [Button Classes](#button-classes)
@@ -562,6 +563,31 @@ Put one or more block-level elements inside a center-block. They'll be centered 
   </p>
 </center-block>
 ```
+
+<br>
+
+### `<video>`
+Here's primer on how to use videos (such as those rendered by Chris) in our HTML media. In addition to this info, it's worth reviewing the docs on [Asset Optimization](https://github.com/cdig/lunchboxsessions/wiki/Asset-Optimization).
+
+The standard pattern for embedding a looping video is as follows.
+
+```html
+<video src="video/my-video.mp4" autoplay loop muted playsinline></video>
+```
+
+* The `autoplay` attribute will both preload the video and automatically start playing it.
+  * If you're using `autoplay`, it's best to use the `muted` attribute as well, or else it might not autoplay on some mobile devices.
+  * Normally videos don't count toward your module size budget, but if you use `autoplay`, then it does count.
+* The `loop` attribute will.. you know.
+* The `playsinline` attribute tells mobile devices not to open the video up in a fullscreen window when played.
+* The `controls` attribute will show browser controls for the video. If you don't include it, the video may or may not have controls, depending on the browser. If the video is not `autoplay`ing, then you should ask for controls.
+    ```html
+    <video src="video/my-video.mp4" controls></video>
+    ```
+*  The poster attribute will let you specify an image to show until the video is played. This is nice to use when the video isn't set to `autoplay`.
+    ```html
+    <video src="video/my-video.mp4" poster="image/my-video-preview.png"></video>
+    ```
 
 
 
