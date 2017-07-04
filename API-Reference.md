@@ -572,18 +572,14 @@ Here's primer on how to use videos (such as those rendered by Chris) in our HTML
 The standard pattern for embedding a looping video is as follows.
 
 ```html
-<video src="video/my-video.mp4" autoplay loop muted playsinline></video>
+<video src="video/my-video.mp4" autoplay controls loop muted playsinline></video>
 ```
 
 * The `autoplay` attribute will both preload the video and automatically start playing it.
   * If you're using `autoplay`, it's best to use the `muted` attribute as well, or else it might not autoplay on some mobile devices.
-  * Normally videos don't count toward your module size budget, but if you use `autoplay`, then it does count.
+* The `controls` attribute will show browser controls for the video. If you don't include it, the video may or may not have controls, depending on the browser.
 * The `loop` attribute will.. you know.
 * The `playsinline` attribute tells mobile devices not to open the video up in a fullscreen window when played.
-* The `controls` attribute will show browser controls for the video. If you don't include it, the video may or may not have controls, depending on the browser. If the video is not `autoplay`ing, then you should ask for controls.
-    ```html
-    <video src="video/my-video.mp4" controls></video>
-    ```
 *  The poster attribute will let you specify an image to show until the video is played. This is nice to use when the video isn't set to `autoplay`.
     ```html
     <video src="video/my-video.mp4" poster="image/my-video-preview.png"></video>
