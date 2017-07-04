@@ -615,8 +615,9 @@ These are applied as background colors. To use them on text, add `-text` to the 
 * `red`, `orange`, `yellow`, `green`, `blue`, `indigo`, `violet` - LBS-standard primaries.
   * `blue` is LBS blue, not CDIG blue.
 * `cdig-blue` - Ah, there it is!
+* `off-white` - A nice super-silver. Good for subtle backgrounds.
 * `navy`, `maroon`, `teal`, `mint`, `pink`, `brown` - Weird extra LBS colors.
-* `light-green`, `light-blue`, `dark-blue` - cd-module colors from long, long ago.
+* `light-green`, `light-blue`, `dark-blue` - Weird extra cd-module colors.
 * `transparent` - Used to kill a default background color.
 
 These are applied as text colors. To use them on backgrounds, add `-bg` to the end of the color name.
