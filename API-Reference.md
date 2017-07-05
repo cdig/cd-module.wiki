@@ -748,22 +748,30 @@ and then just copy-paste the output into your stylesheet.
 The `em-width` attribute is now the preferred way to set the size of elements.
 
 ```html
-<p em-width="24">This is a paragraph that'll wrap to a very nice, narrow column.<p>
+<p em-width="24">This is a paragraph that'll wrap to a nice, narrow column.<p>
 <img em-width="16" src="this-image-will-be-a-good-size.png">
 <cd-row>
   <div em-width="10">
-    You can use em-width to set the size of your cd-row items! This is super helpful.
+    You can use em-width to set the size of your cd-row items!
   </div>
   <div em-width="20" row="1/2">
-    If you set em-width and row, em-width will win.
+    If you set both em-width and row, em-width will probably win.
   </div>
 </cd-row>
 <cd-map em-width="16">
   <img src="map.png">
-  <div pin class="thing">You can use em-width to constrain the size of cd-map, but be sure to test carefully and apply no-scale if needed.</div>
+  <div pin class="thing">
+    You can use em-width to constrain the size of cd-map.
+    Apply it to the map, or a parent element of the map,
+    and not to the background image/object inside the map.
+    Be sure to test carefully and apply no-scale if needed.
+  </div>
 </cd-map>
 ```
 
+* The unitless number you set as `em-width` will be used to set the element's `width` CSS property, using `rem` units.
+* A `max-width: 100%` rule will also be applied.
+  * This gives the `em-width` a bit of a "try to be this large, but shrink if you need to" behaviour that plays nicely with width-constraining layout tools like [cd-row](#cd-row).
 
 <br>
 
