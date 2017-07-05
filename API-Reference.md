@@ -17,7 +17,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [Piece It Together](#piece-it-together)
   * [Q&A](#q--a)
 * [Elements](#elements)
-  * [Standard HTML Elements](#standard-html-elements)
+  * [Standard Element Styling](#standard-element-styling)
   * [`<call-out>`](#call-out)
   * [`<cd-activity>`](#cd-activity)
   * [`<cd-main>`](#cd-main)
@@ -27,6 +27,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [`<cd-row>`](#cd-row)
   * [`<cd-text-bubble>`](#cd-text-bubble)
   * [`<center-block>`](#center-block)
+  * [`<html>` element)(#html-element)
   * [`<video>`](#video)
 * [Classes](#classes)
   * [Alignment Classes](#alignment-classes)
@@ -316,7 +317,7 @@ If you want to have an image off to the left like in the old Q&A activity, just 
 
 <br>
 
-### Standard HTML Elements
+### Standard Element Styling
 Custom styling is added to certain standard elements.
 * `<a>` - Inline block in LBS blue with an underline.
 * `<button>` - Styled to match the [button class](#button-classes).
@@ -329,7 +330,6 @@ Custom styling is added to certain standard elements.
 * `<h2>`, `<h3>`, `<h4>`, `<h5>`, `<h6>` - Center-aligned block with top & bottom margin.
 * `<hr>` - 1.5px silver line.
   * If you place the `<hr>` as a direct child of a cd-main, it'll add `4vw` of top & bottom margin. This is great for breaking up subsections within a densely-packed cd-main.
-* `<html>` - Extensively customized to establish overall page style.
 * `<ol>`, `<ul>` - Extensively customized to support responsiveness and nesting. Limited to standard column width, with top & bottom margin.
 * `<p>` - Limited to standard column width, with top & bottom margin.
 
@@ -565,6 +565,15 @@ Put one or more block-level elements inside a center-block. They'll be centered 
   </p>
 </center-block>
 ```
+
+<br>
+
+### `<html>` element
+Extensively customized to establish overall page style. Things that might noticeably affect your module will be listed here.
+
+* A boatload of media queries slightly, gradually ramp up the font size as the screen width increases, from `17px` for devices smaller than 1000px wide, up to `24px` for devices larger than 2350px wide.
+* The tap highlight color for smartphones is a very transparent white.
+* The line-height is ~10% larger than normal.
 
 <br>
 
