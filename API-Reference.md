@@ -241,6 +241,7 @@ Copy-paste this HTML into your module:
   * If you want a piece to be unused, mark it with `piece="wrong"`
   * If you want to tweak the layout using [editable](#editable), remove the `piece` attribute temporarily. I just like to do a quick selection of all the `piece` values, and replace them with `editable`. Don't worry if your HTML says something like `editable="valve"`, that won't break anything.
 * If the piece is just text (rather than an image), add the `text` attribute. The text will be wrapped in a padded box, to make it easier for smartphone users.
+  * The default background color for `text` pieces is off-white, but you can easily override that using a color class.
 * The game creates the pieces panel for you, so bear in mind that it's going to get prepended to your activity (before the cd-map).
 
 <br>
