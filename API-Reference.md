@@ -226,10 +226,10 @@ Copy-paste this HTML into your module:
   <cd-map>
     <img src="image/squeeze-manifold.png">
     <img pin piece         class="wellhead"   src="image/wellhead.png">
-    <img pin piece         class="quintuplex" src="image/quintuplex.png">
     <img pin piece="valve" class="valve1"     src="image/hamer-valve.png">
     <img pin piece="valve" class="valve2"     src="image/hamer-valve.png">
     <img pin piece="wrong" class="puppy"      src="image/puppy.png">
+    <div pin piece text    class="t-port">T-Port</div>
   </cd-map>
 </cd-activity>
 ```
@@ -239,7 +239,8 @@ Copy-paste this HTML into your module:
 * For each piece that should be draggable in the game, add a `piece` attribute.
   * If you want two elements to be interchangeable, give them matching values, like `piece="valve"` for all the valves.
   * If you want a piece to be unused, mark it with `piece="wrong"`
-  * If you want to tweak the layout using [editable](#editable), remove the `piece` attribute temporarily. I just like to do a quick selection of all the `piece` values, and replace them with `editable` — it'll work perfectly fine if your HTML says something like `editable="valve"`, which makes it easier to revert back to `piece` afterward.
+  * If you want to tweak the layout using [editable](#editable), remove the `piece` attribute temporarily. I just like to do a quick selection of all the `piece` values, and replace them with `editable`. Don't worry if your HTML says something like `editable="valve"`, that won't break anything.
+* If the piece is just text (rather than an image), add the `text` attribute. The text will be wrapped in a padded box, to make it easier for smartphone users.
 * The game creates the pieces panel for you, so bear in mind that it's going to get prepended to your activity (before the cd-map).
 
 <br>
