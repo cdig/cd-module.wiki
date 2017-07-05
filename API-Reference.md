@@ -745,7 +745,7 @@ and then just copy-paste the output into your stylesheet.
 <br>
 
 ### em-width
-The `em-width` attribute is now the preferred way to set the size of elements.
+The `em-width` attribute is (along with [cd-row](#cd-row)) one of the most powerful ways to control the size of elements in your module.
 
 ```html
 <p em-width="24">This is a paragraph that'll wrap to a nice, narrow column.<p>
@@ -771,8 +771,9 @@ The `em-width` attribute is now the preferred way to set the size of elements.
 
 * The unitless number you set as `em-width` will be used to set the element's `width` CSS property, using `rem` units.
 * A `max-width: 100%` rule will also be applied.
-  * This gives the `em-width` a bit of a "try to be this large, but shrink if you need to" behaviour that plays nicely with width-constraining layout tools like [cd-row](#cd-row).
-* `em-width` applies to both wide and narrow layouts. Due to the slight, gradual decrease of font size as the screen width decreases, `em-width` works great for sizing things that should only slightly adapt to the change in screen size. Examples of this include character graphics and short [cd-text-bubbles](#cd-text-bubble). It's often best to give them an `em-width` and otherwise leave their size unconstrained — for instance, if they're in a cd-row, you don't need to worry about setting `row="1/2" col="2/5"`-type rules for them.
+  * This gives the `em-width` a bit of a "try to be this large, but shrink if you need to" behaviour.
+  * This plays nicely with width-constraining layout tools like [cd-row](#cd-row).
+* `em-width` applies uniformly in both wide and narrow layouts. Due to the [HTML element](#html-element)'s slight, gradual decrease of font size as the screen width decreases, `em-width` works great for sizing things that should only slightly adapt to the change in screen size. Examples of this include character graphics and short [cd-text-bubbles](#cd-text-bubble). It's often best to give them an `em-width` and otherwise leave their size unconstrained — for instance, if they're in a cd-row, you don't need to worry about setting `row="1/2" col="2/5"`-type rules for them.
 
 <br>
 
