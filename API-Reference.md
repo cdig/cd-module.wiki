@@ -27,7 +27,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [`<cd-row>`](#cd-row)
   * [`<cd-text-bubble>`](#cd-text-bubble)
   * [`<center-block>`](#center-block)
-  * [`<html>` element)(#html-element)
+  * [`<html>` element](#html-element)
   * [`<video>`](#video)
 * [Classes](#classes)
   * [Alignment Classes](#alignment-classes)
