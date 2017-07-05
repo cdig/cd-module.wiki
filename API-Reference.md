@@ -37,6 +37,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [Special Classes](#special-classes)
 * [Attributes](#attributes)
   * [editable](#editable)
+  * [em-width](#em-width)
   * [hide-loading](#hide-loading)
   * [legend](#legend)
   * [outline](#outline)
@@ -418,12 +419,6 @@ By default, when the viewport is narrower than the [main column width](#cd-main)
 * To customize this, set a different `font-size` for your individual cd-map items.
 * To disable this, add the `no-scale` attribute to the `<cd-map>`.
 * If the cd-map is inside a [cd-row](#cd-row), the font size will double when the cd-row switches to column layout. To disable this, add the `no-col` attribute to the `<cd-map>`. `no-col` and `no-scale` are redundant, so only use the one that's appropriate for your situation.
-* If you use `em-width` on your cd-map, responsive text sizing is disabled, to avoid a conflict. If you'd like to keep the responsive text sizing and also set a maximum width using `em-width`, wrap the `cd-map` in a `<div>` and apply `em-width` to that:
-    ```html
-    <div em-width="20">
-      <cd-map>
-        ...
-    ```
 
 #### cd-map Padding
 If you aren't using a background image, or if your background image is insufficiently large, you will need to manually control the size of the cd-map. You do this using `padding`, as a percentage. Just guess and check until you find a nice value.
@@ -746,6 +741,29 @@ When running in [dev mode](#dev-mode), the `editable` attribute activates the [E
 ```
 Use the [Editor](https://github.com/cdig/editor) to do your [cd-map](#cd-map) layout,
 and then just copy-paste the output into your stylesheet.
+
+<br>
+
+### em-width
+The `em-width` attribute is now the preferred way to set the size of elements.
+
+```html
+<p em-width="24">This is a paragraph that'll wrap to a very nice, narrow column.<p>
+<img em-width="16" src="this-image-will-be-a-good-size.png">
+<cd-row>
+  <div em-width="10">
+    You can use em-width to set the size of your cd-row items! This is super helpful.
+  </div>
+  <div em-width="20" row="1/2">
+    If you set em-width and row, em-width will win.
+  </div>
+</cd-row>
+<cd-map em-width="16">
+  <img src="map.png">
+  <div pin class="thing">You can use em-width to constrain the size of cd-map, but be sure to test carefully and apply no-scale if needed.</div>
+</cd-map>
+```
+
 
 <br>
 
