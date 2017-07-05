@@ -418,7 +418,12 @@ By default, when the viewport is narrower than the [main column width](#cd-main)
 * To customize this, set a different `font-size` for your individual cd-map items.
 * To disable this, add the `no-scale` attribute to the `<cd-map>`.
 * If the cd-map is inside a [cd-row](#cd-row), the font size will double when the cd-row switches to column layout. To disable this, add the `no-col` attribute to the `<cd-map>`. `no-col` and `no-scale` are redundant, so only use the one that's appropriate for your situation.
-* Please use these customizations sparingly.
+* If you use `em-width` on your cd-map, `no-scale` is automatically activated, to avoid a conflict between them. If you'd like to keep the responsive text sizing but set a maximum width using `em-width`, wrap the `cd-map` in a `<div>` and apply `em-width` to that:
+    ```html
+    <div em-width="20">
+      <cd-map>
+        ...
+    ```
 
 #### cd-map Padding
 If you aren't using a background image, or if your background image is insufficiently large, you will need to manually control the size of the cd-map. You do this using `padding`, as a percentage. Just guess and check until you find a nice value.
