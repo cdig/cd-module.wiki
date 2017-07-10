@@ -48,7 +48,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
 <br><br>
 
 # Folder Structure
-Here's a list of all the typical stuff that'll show up inside your project folder.
+Here's a list of all the typical stuff that'll show up inside your project folder. To get started with a new or existing cd-module, follow the [Content Lifecycle](https://github.com/cdig/lunchboxsessions/wiki/Content-Lifecycle) docs.
 
 ```
 your-project-folder
@@ -66,11 +66,15 @@ your-project-folder
 │  │  └─ ...
 │  └─ styles
 │     └─ fonts.scss
+├─ svga
 └─ yarn.lock
 ```
 
-* The only stuff that should go inside the `source` folder is stuff that's actually used by the lesson.
+* The `source` folder is where you'll build your module.
+  * The only stuff that should go inside the `source` folder is stuff that's actually used by the module.
   * Files like `my-page-OLD-VERSION.html` or `notes.txt` should be stored in the `resources` folder.
+* The `resources` folder is where you'll put files that are related to the production of your module, but aren't actually used in the module itself.
+* The `svga` folder is where you'll add child SVGA projects that should be auto-compiled as part of this module. See the section on [SVGA](#svga) below for more info.
 
 <br><br>
 
