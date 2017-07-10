@@ -48,33 +48,34 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
 <br><br>
 
 # Folder Structure
-Here's a list of all the typical stuff that'll show up inside your project folder. To get started with a new or existing cd-module, follow the [Content Lifecycle](https://github.com/cdig/lunchboxsessions/wiki/Content-Lifecycle) docs.
+To get started with a new or existing cd-module, follow the [Content Lifecycle](https://github.com/cdig/lunchboxsessions/wiki/Content-Lifecycle) docs.
 
-```
-your-project-folder
-├─ .gitignore
-├─ cdig.json
-├─ deploy
-├─ node_modules
-├─ package.json
-├─ public
-├─ resources
-├─ source
-│  ├─ index.kit
-│  ├─ pages
-│  │  ├─ objectives.html
-│  │  └─ ...
-│  └─ styles
-│     └─ fonts.scss
-├─ svga
-└─ yarn.lock
-```
+Inside your cd-module project folder, you'll find a bunch of different files and subfolders, depending on which `cdig` commands you've run. Here are the files and folders you'll be working with directly:
 
 * The `source` folder is where you'll build your module.
   * The only stuff that should go inside the `source` folder is stuff that's actually used by the module.
   * Files like `my-page-OLD-VERSION.html` or `notes.txt` should be stored in the `resources` folder.
 * The `resources` folder is where you'll put files that are related to the production of your module, but aren't actually used in the module itself.
 * The `svga` folder is where you'll add child SVGA projects that should be auto-compiled as part of this module. See the section on [SVGA](#svga) below for more info.
+
+Here's a list of all the files that might appear, with brief details about what they do:
+```
+your-project-folder
+├─ cdig.json              # Metadata used by the cdig tool
+├─ deploy                 # Compiled files used to upload the module to S3 and LBS
+├─ node_modules           # Dependencies used to compile the module
+├─ package.json           # Metadata used to download node_modules
+├─ public                 # Compiled files used to develop and preview the module
+├─ resources              # Author files that aren't directly used in the module
+├─ source                 # Author files that are compiled into the module
+│  ├─ index.kit           # The main file that assembles all module HTML
+│  ├─ pages               # Source files for individual module pages
+│  │  └─ objectives.html  # A starter page generated when creating a new module
+│  └─ styles              # SCSS files that aren't page-specific
+│     └─ fonts.scss       # States which fonts are needed by this module
+├─ svga                   # SVGA projects that are auto-compiled into this module
+└─ yarn.lock              # Metadata used to download node_modules
+```
 
 <br><br>
 
