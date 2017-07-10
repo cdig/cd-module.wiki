@@ -61,20 +61,20 @@ Inside your cd-module project folder, you'll find a bunch of different files and
 Here's a list of all the files that might appear, with brief details about what they do:
 ```
 your-project-folder
-├─ cdig.json              # Metadata used by the cdig tool
-├─ deploy                 # Compiled files used to upload the module to S3 and LBS
-├─ node_modules           # Dependencies used to compile the module
-├─ package.json           # Metadata used to download node_modules
-├─ public                 # Compiled files used to develop and preview the module
-├─ resources              # Author files that aren't directly used in the module
-├─ source                 # Author files that are compiled into the module
-│  ├─ index.kit           # The main file that assembles all module HTML
-│  ├─ pages               # Source files for individual module pages
-│  │  └─ objectives.html  # A starter page generated when creating a new module
-│  └─ styles              # SCSS files that aren't page-specific
-│     └─ fonts.scss       # States which fonts are needed by this module
-├─ svga                   # SVGA projects that are auto-compiled into this module
-└─ yarn.lock              # Metadata used to download node_modules
+├─ cdig.json             # Metadata used by the cdig tool
+├─ deploy                # Compiled files used to upload the module to S3 & LBS
+├─ node_modules          # Dependencies used to compile the module
+├─ package.json          # Metadata used to download node_modules
+├─ public                # Compiled files used to develop & preview the module
+├─ resources             # Author files that aren't used in the module
+├─ source                # Author files that are compiled into the module
+│  ├─ index.kit          # The main file that assembles all module HTML
+│  ├─ pages              # Source files for individual module pages
+│  │  └─ objectives.html # Starter page generated when creating a new module
+│  └─ styles             # SCSS files that aren't page-specific
+│     └─ fonts.scss      # States which fonts are needed by this module
+├─ svga                  # SVGA projects auto-compiled into this module
+└─ yarn.lock             # Metadata used to download node_modules
 ```
 
 <br><br>
