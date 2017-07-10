@@ -48,7 +48,26 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
 <br><br>
 
 # Folder Structure
-TODO
+Here's a list of all the typical stuff that'll show up inside your project folder.
+
+```
+your-project-folder
+├─ .gitignore
+├─ cdig.json
+├─ deploy
+├─ node_modules
+├─ package.json
+├─ public
+├─ resources
+├─ source
+│  ├─ index.kit
+│  ├─ pages
+│  │  ├─ objectives.html
+│  │  └─ ...
+│  └─ styles
+│     └─ fonts.scss
+└─ yarn.lock
+```
 
 * The only stuff that should go inside the `source` folder is stuff that's actually used by the lesson.
   * Files like `my-page-OLD-VERSION.html` or `notes.txt` should be stored in the `resources` folder.
