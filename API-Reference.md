@@ -716,12 +716,12 @@ Bold red text for warning statements.
 <br>
 
 #### formula
-Inline-block navy text for science & math formulae.
+Non-wrapping navy text for science & math formulae.
 ```html
 <p>The most trite example of a formula is <span class="formula">e = mc<sup>2</sup></span>, also known as "Rolly's Theorem" (calculus joke, move along).</p>
 ```
 * Best used on a `<span>`
-* The inline-block means it won't break when wrapping.
+* This class forces the formula to not wrap, because wrapping makes the formula less readable. But, if your formula ends up wider than 320px (the smallest supported phone size), that'd cause bad horizontal scrolling, so talk to Ivan.
 
 <br>
 
