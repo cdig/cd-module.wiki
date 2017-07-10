@@ -1,5 +1,6 @@
 This wiki is a technical reference for everything in cd-module. Do a "find on page" in your browser to quickly look things up. If something is missing, let me know!
 
+* [Folder Structure](#folder-structure)
 * [Features](#features)
   * [Dev Mode](#dev-mode)
   * [Focus Mode](#focus-mode)
@@ -43,6 +44,14 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [legend](#legend)
   * [outline](#outline)
 
+
+<br><br>
+
+# Folder Structure
+TODO
+
+* The only stuff that should go inside the `source` folder is stuff that's actually used by the lesson.
+  * Files like `my-page-OLD-VERSION.html` or `notes.txt` should be stored in the `resources` folder.
 
 <br><br>
 
