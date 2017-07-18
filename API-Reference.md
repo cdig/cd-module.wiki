@@ -451,10 +451,14 @@ Apply these classes to the [pin](#cd-map-pin)ned items.
 * `controls` - Smaller font for control labels like "click and drag", in smoke.
 
 #### cd-map Responsive Text
-By default, when the viewport is narrower than the [main column width](#cd-main), the font size of the cd-map scales with the width of the viewport.
-* To customize this, set a different `font-size` for your individual cd-map items.
-* To disable this, add the `no-scale` attribute to the `<cd-map>`.
-* If the cd-map is inside a [cd-row](#cd-row), the font size will double when the cd-row switches to column layout. To disable this, add the `no-col` attribute to the `<cd-map>`. `no-col` and `no-scale` are redundant, so only use the one that's appropriate for your situation.
+By default, when the screen is narrower than the [main column width](#cd-main), the font size of the cd-map scales with the width of the viewport.
+* By default, this font scaling is 1:1 with the size of the screen — when the screen is half as big, the font is half the size. This works great with full-width images.
+* If the responsive scaling effect is too dramatic (for instance, if the image isn't full-width, or if the text becomes too small to read after a while), you can apply the `less-scale` attribute: `<cd-map less-scale>`
+* To disable the scaling effect entirely, use the `no-scale` attribute: `<cd-map no-scale>`
+* If the cd-map is inside a [cd-row](#cd-row), the font size will automatically double when the cd-row switches to column layout, since this tends to produce a great result. To disable this, add the `no-col` attribute to the `<cd-map>`.
+  * You can mix `no-col` and `less-scale`.
+  * `no-col` and `no-scale` are redundant, so only use the one that's appropriate for your situation.
+* You can do some fine-tuning by setting a desired `font-size` in the CSS for your individual cd-map items. This doesn't affect their scaling behaviour, but it does make them bigger or smaller overall.
 
 #### cd-map Padding
 If you aren't using a background image, or if your background image is insufficiently large, you will need to manually control the size of the cd-map. You do this using `padding`, as a percentage. Just guess and check until you find a nice value.
