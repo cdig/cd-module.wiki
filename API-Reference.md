@@ -39,6 +39,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [Hide Classes](#hide-classes)
   * [Shape Classes](#shape-classes)
   * [Special Classes](#special-classes)
+  * [Situation-Specific Classes](#situation-specific-classes)
 * [Attributes](#attributes)
   * [editable](#editable)
   * [em-width](#em-width)
@@ -524,7 +525,7 @@ These attributes are applied to the `<cd-row>` element directly, and determine w
 
 Modes: `row` only<br>
 Example: `<cd-row row="top">`<br>
-Default: `center`, or `top` if the cd-row has `class="text"`
+Default: `center`
 
 Attribute | Description
 ---------:|------------------
@@ -763,10 +764,56 @@ The shape classes use CSS to crop an image or element to a certain shape. We onl
 * `oval` - Crop the element to an oval (or circle, if square).
 * Best used on images and videos. Also usable on colored boxes like [cd-text-bubble](#cd-text-bubble), though beware that contents might get cut off.
 
+<br>
+
+### Situation-Specific Classes
+Some classes only have their effect when used in a particular place, or when combined in a particular way.
+
+<br>
+
+#### full
+Only applies to content that's directly a child of a cd-page (ie: outside a cd-main). This class makes the content go fully edge-to-edge, which looks absolutely gorgeous for images and artwork that have a high width-to-height ratio.
+
+```html
+    ...
+  </cd-main>
+  
+  <img class="full" src="beautiful-landscape.jpg">
+
+  <cd-main>
+    ...
+```
+
+* Images with a high width-to-height ratio can be annoying on phones. It's recommended that you use the [hide classes](#hide-classes) to switch to a more closely-cropped image, or a different image that serves the same function, for small screens.
+
+<br>
+
+#### text
+Only applies to [`<cd-row>`](#cd-row). This class makes the row items equal width and top-aligned.
+
+```html
+<cd-row class="text">
+  <div><p>I'm a column of text that will look nice next to these other columns.</p></div>
+  <div><p>I'm another column of text that will look nice next to these other columns.</p></div>
+  <div><p>I'm yet another column of text that will look nice next to these other columns.</p></div>
+</cd-row>
+```
+
+The above example, which uses `class="text"`, is equivalent to the following example that doesn't.
+
+```html
+<cd-row row="top">
+  <div row="1/3"><p>I'm a column of text that will look nice next to these other columns.</p></div>
+  <div row="1/3"><p>I'm another column of text that will look nice next to these other columns.</p></div>
+  <div row="1/3"><p>I'm yet another column of text that will look nice next to these other columns.</p></div>
+</cd-row>
+```
+
 
 <br>
 
 ### Special Classes
+These classes are one-offs that don't fit into a broader category.
 
 <br>
 
@@ -808,22 +855,7 @@ Adds a grey border to images.
 * Best used on an `<img>`, `<video>`, or `<object>`
 * Under normal circumstances, the frame is created using an **outline**. Outlines don't occupy space, which allows the frame to be cut-off by the edge of the screen if the image is full-width. However, outlines don't support border-radius, so when you use `framed` along with `circle` or `oval`, it'll use a real **border** instead of an outline. If you encounter other cases where `framed` is interacting badly with other styling, please report it.
 
-<br>
 
-#### full
-Only applies to content that's directly a child of a cd-page (ie: outside a cd-main). This class makes the content go fully edge-to-edge, which looks absolutely gorgeous for images and artwork that have a high width-to-height ratio.
-
-```html
-    ...
-  </cd-main>
-  
-  <img class="full" src="beautiful-landscape.jpg">
-
-  <cd-main>
-    ...
-```
-
-* Images with a high width-to-height ratio can be annoying on phones. It's recommended that you use the [hide classes](#hide-classes) to switch to a more closely-cropped image, or a different image that serves the same function, for small screens.
 
 <br><br>
 
