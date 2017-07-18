@@ -36,6 +36,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [Color Classes](#color-classes)
   * [Flip Classes](#flip-classes)
   * [Float Classes](#float-classes)
+  * [Hide Classes](#hide-classes)
   * [Shape Classes](#shape-classes)
   * [Special Classes](#special-classes)
 * [Attributes](#attributes)
@@ -728,6 +729,19 @@ Floats are standard part of CSS/HTML layout. If you've never worked with them be
 * `float-left`, `float-right` - When an element is floated, it's pulled out of normal flow, and pushed to either the left or right edge of a containing element. Inline elements (like text) will flow around the floating element.
 * `clear-float` - You can "clear" an element, which forces it to come after any floating elements.
 * `contain-float` - You can also set a parent of a floating element to "contain" the floating element. If you _don't_ do this, the floating element might poke out the bottom of the parent. The contain uses `overflow: hidden`, so it might cause some unexpected side effects. Use only when necessary.
+
+<br>
+
+### Hide Classes
+When you have some bodies you'd like to.. you know.. "disappear"
+
+```html
+<p class="hide-row">Small screens are the best!</p>
+<p class="hide-col">Large screens are the best!</p>
+```
+
+* `hide-row` - This element will be hidden when in the narrow layout (phones).
+* `hide-col` - This element will be hidden when in the wide layout (computers and tablets).
 
 <br>
 
