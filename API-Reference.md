@@ -34,6 +34,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [Alignment Classes](#alignment-classes)
   * [Button Classes](#button-classes)
   * [Color Classes](#color-classes)
+  * [Flip Classes](#flip-classes)
   * [Float Classes](#float-classes)
   * [Shape Classes](#shape-classes)
   * [Special Classes](#special-classes)
@@ -691,6 +692,24 @@ These are applied as text colors. To use them on backgrounds, add `-bg` to the e
 * `electric`, `magnetic`
 
 See also: the LBS Wiki [page on colors](https://github.com/cdig/lunchboxsessions/wiki/Colors), which gives the hsl/hex values for each color.
+
+<br>
+
+### Flip Classes
+These wicked cool flip wizards are here to knock off your socks and upturn your stocks!
+
+```html
+<img class="flip-x" src="now-i-am-looking-the-other-way.jpg">
+<p class="flip-y">UPSIDE DOWN TEXT</p>
+```
+
+* `flip-x` flips the element horizontally
+* `flip-y` flips the element vertically
+* `flip-xy` flips along both axes, which is equivalent to a 180° rotation
+
+* These dolphin-cool flipper doodles use the CSS `transform` property, so you might have issues if you combine them with other things that do transforms. If that even becomes a problem, just wrap a div around your thing and flip that.
+* You might also have problems if you flip something that isn't rectangular (for instance, a wrapped inline element), because then it might cover up some other element. That happens because CSS transforms don't affect the layout position of the element, just the rendered position. Not likely something you'll ever run into, but if you do, do a kickflip off it and call Ivan over to grind it down.
+
 
 <br>
 
