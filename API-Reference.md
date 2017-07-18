@@ -777,6 +777,7 @@ For styled text that sits nicely under an image, video, or object.
 <div class="caption">A wild Blah in its natural habitat.</div>
 ```
 * Best used on a `<div>`
+* Captioned text should always be under the image, not above.
 
 <br>
 
