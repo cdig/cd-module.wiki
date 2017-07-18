@@ -740,8 +740,8 @@ When you have some HTML you'd like to have.. you know.. "disappear"..
 <p class="hide-col">Large screens are the best!</p>
 ```
 
-* `hide-row` - This element will be hidden when in the narrow layout (phones).
-* `hide-col` - This element will be hidden when in the wide layout (computers and tablets).
+* `hide-row` - This element will be hidden when in the wide row-oriented layout (computers and tablets).
+* `hide-col` - This element will be hidden when in the narrow column-oriented layout (phones).
 
 Now, it might be tempting to use these classes to overcome the pains of responsive design — just build two versions of your content, one for small screens, a separate one for large screens. For instance, you might duplicate the HTML for a cd-map, so that you can lay them out differently for each screen size. **You are expressly forbidden from doing this. Do not put duplicated content in your HTML.** You should only use these classes to hide an unimportant element when it doesn't make sense in one layout, or causes a problem.
 
