@@ -499,6 +499,9 @@ You'll import all of these page files into the `index.kit` for your module.
 
 * You must give each page an `id`, which must be unique within the module.
 * The page file should have the same name as the `id` of the `<cd-page>`
+* Usually, the cd-page element will have a bunch of cd-main element as children. But this is not required. Sometimes, it's nice to put other elements directly inside the cd-page.
+  * Images, videos, and animations look good as direct children of the page — the have a bit of their own spacing, and may appear slightly larger than they would inside a cd-main. If you'd like to have the go all the way edge-to-edge on the screen, apply the [full class](#full).
+  * `<h1>` elements look good outside a main, too. They get a bit of extra breathing room.
 
 <br>
 
@@ -776,7 +779,7 @@ Some classes only have their effect when used in a particular place, or when com
 <br>
 
 #### full
-Only applies to content that's directly a child of a cd-page (ie: outside a cd-main). This class makes the content go fully edge-to-edge, which looks absolutely gorgeous for images and artwork that have a high width-to-height ratio.
+Only applies to content that's directly a child of a [`<cd-page>`](#cd-page) (ie: outside a [`<cd-main>`](#cd-main)). This class makes the content go fully edge-to-edge, which looks absolutely gorgeous for images and artwork that have a high width-to-height ratio.
 
 ```html
     ...
