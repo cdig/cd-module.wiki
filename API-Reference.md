@@ -418,7 +418,7 @@ You may include as many `<cd-main>` elements within the page as you'd like,
 to break up the flow of the page into nice units.
 
 * cd-main establishes the main column of your content. Typically, the content of your module will go inside the `<cd-main>` element.
-  * You are also free to place content outside of the `<cd-main>` element. This can be used to create extra large "hero" content. And, if you give it the ["full" class](#full-class), it'll stretch right edge-to-edge.
+  * You are also free to place content outside of the `<cd-main>` element. This can be used to create extra large "hero" content. And, if you give it the ["full" class](#full), it'll stretch right edge-to-edge.
   * It's also sometimes useful to put the `<h1>` page titles above the first `<cd-main>`
 * cd-main must always be a direct child of a [cd-page](#cd-page).
 
