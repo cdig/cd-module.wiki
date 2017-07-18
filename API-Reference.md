@@ -576,6 +576,10 @@ Attribute | Description
 4th       | Fourth
 5th       | Last
 
+#### cd-row Other
+
+See also the [text class](#text).
+
 <br>
 
 ### cd-text-bubble
