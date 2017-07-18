@@ -733,7 +733,7 @@ Floats are standard part of CSS/HTML layout. If you've never worked with them be
 <br>
 
 ### Hide Classes
-When you have some bodies you'd like to.. you know.. "disappear"
+When you have some HTML you'd like to have.. you know.. "disappear"..
 
 ```html
 <p class="hide-row">Small screens are the best!</p>
@@ -742,6 +742,14 @@ When you have some bodies you'd like to.. you know.. "disappear"
 
 * `hide-row` - This element will be hidden when in the narrow layout (phones).
 * `hide-col` - This element will be hidden when in the wide layout (computers and tablets).
+
+Now, it might be tempting to use these classes to overcome the pains of responsive design — just build two versions of your content, one for small screens, a separate one for large screens. For instance, you might duplicate the HTML for a cd-map, so that you can lay them out differently for each screen size. **You are expressly forbidden from doing this. Do not put duplicated content in your HTML.** You should only use these classes to hide an unimportant element when it doesn't make sense in one layout, or causes a problem.
+
+* Very Good: Hiding a character image because it juxtaposes weirdly with adjacent images on phones
+* Good: Swapping to a closely-cropped version of an image on phones because it's otherwise too hard to see an important detail
+* Neutral: Showing a long paragraph on big screens, and switching to a shortened paragraph on phones
+* Bad: Having an `<h1>` inside a cd-row on large screens, and switching to a different `<h1>` outside the cd-row on phones
+* Very Bad: Two different layouts for the same cd-map
 
 <br>
 
