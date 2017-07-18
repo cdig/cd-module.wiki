@@ -808,7 +808,22 @@ Adds a grey border to images.
 * Best used on an `<img>`, `<video>`, or `<object>`
 * Under normal circumstances, the frame is created using an **outline**. Outlines don't occupy space, which allows the frame to be cut-off by the edge of the screen if the image is full-width. However, outlines don't support border-radius, so when you use `framed` along with `circle` or `oval`, it'll use a real **border** instead of an outline. If you encounter other cases where `framed` is interacting badly with other styling, please report it.
 
+<br>
 
+#### full
+Only applies to content that's directly a child of a cd-page (ie: outside a cd-main). This class makes the content go fully edge-to-edge, which looks absolutely gorgeous for images and artwork that have a high width-to-height ratio.
+
+```html
+    ...
+  </cd-main>
+  
+  <img class="full" src="beautiful-landscape.jpg">
+
+  <cd-main>
+    ...
+```
+
+* Images with a high width-to-height ratio can be annoying on phones. It's recommended that you use the [hide classes](#hide-classes) to switch to a more closely-cropped image, or a different image that serves the same function, for small screens.
 
 <br><br>
 
