@@ -1,6 +1,8 @@
 This wiki is a technical reference for everything in cd-module. Do a "find on page" in your browser to quickly look things up. If something is missing, let me know!
 
-* [Folder Structure](#folder-structure)
+* [Files & Folders](#files-folders)
+  * [Project Structure](#project-structure)
+  * [Hashes & Caches](#hashes-caches)
 * [Features](#features)
   * [Dev Mode](#dev-mode)
   * [Focus Mode](#focus-mode)
@@ -50,7 +52,11 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
 
 <br><br>
 
-# Folder Structure
+# Files & Folders
+
+<br>
+
+### Project Structure
 To get started with a new or existing cd-module, follow the [Content Lifecycle](https://github.com/cdig/lunchboxsessions/wiki/Content-Lifecycle) docs.
 
 Inside your cd-module project folder, you'll find a bunch of different files and subfolders, depending on which `cdig` commands you've run. Here are the files and folders you'll be working with directly:
@@ -79,6 +85,25 @@ your-project-folder
 ├─ svga                  # SVGA projects auto-compiled into this module
 └─ yarn.lock             # Metadata used to download node_modules
 ```
+
+<br>
+
+### Hashes & Caches
+
+New in cd-module v4, when you `cdig deploy` your module to the web, a new optimization process takes place. Here's how it works.
+
+1. Every file in your compiled module (`public` folder) is scanned.
+2. Files are renamed to a unique "hash" name based on the exact byte-by-byte contents of the file. Eg: 
+3. The `cdig` tool checks if a file with this hash already exists on LBS.
+4. If not, the file is uploaded.
+
+This means that if you use the same file in two different projects, it's only going to be uploaded once to LBS, _even if the filename is different_.
+
+When the user loads your module, these files are downloaded with caching headers set very far into the future (at least 1 year). This means that if you use the same file in two different projects, and the user looks at both of them within their 1 year subscription, they'll only have to download the file once.
+
+So in v4, the more we share identical files between modules, the faster it is to upload, and the faster LBS will be for users.
+
+One last tip: Here's a great way to make sure you're sharing identical files between modules. When you optimize your files by following the [Asset Optimization](https://github.com/cdig/lunchboxsessions/wiki/Asset-Optimization) guide, rename the file to include a `.min` segment in the name, like this: `myfile.min.jpg`. That way, when you go to use the file in the future, you don't accidentally re-optimize it, which would subtly change the data in the file, which would cause the file to have a different hash, which destroys the benefits outlined above.
 
 <br><br>
 
