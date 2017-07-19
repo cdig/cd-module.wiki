@@ -355,12 +355,12 @@ If there's more than one correct answer (marked with the `x-correct` attribute),
 <div class="answers" no-shuffle>
 ```
 
-If you want to have an image off to the left like in the old Q&A activity, just put the activity inside a cd-row. Note that there's now a `row="1/3"` on the `cd-activity` tag.
+If you want to have an image off to the left like in the old Q&A activity, just put the activity inside a cd-row. Note that there's now a `row="1/3"` on the `cd-activity` tag. You can also use [em-width](#em-width) if you prefer.
 
 ```html
 <cd-row>
-  <div row="1/2">
-    <img src="path/to/image.svg">
+  <div>
+    <img em-width="20" src="path/to/image.svg">
   </div>
   <cd-activity row="1/3" name="q-what-is" points=200 type="Et Tu, Q?">
     <!-- same as above -->
@@ -368,6 +368,7 @@ If you want to have an image off to the left like in the old Q&A activity, just 
 </cd-row>
 ```
 
+* If your answers are short (less than 120 characters total across all answers), the Q&A will use a "short-answer" layout, with the answers appearing as `inline-block` elements. If you have more than 120 characters across all your answers, the Q&A will use a "long-answer" layout, with the answers appearing as `block` elements.
 * Writing guidelines for questions [found here](https://github.com/cdig/lunchboxsessions/wiki/Writing-Standards#multiple-choice-questions).
 
 
