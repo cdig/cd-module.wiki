@@ -93,13 +93,13 @@ your-project-folder
 When you `cdig deploy` your module to the web, a sophisticated optimization process takes place.
 
 1. Every file in your compiled module (`public` folder) is scanned.
-2. Files are renamed to a unique "hash" name based on the exact byte-by-byte contents of the file. Eg: 
+2. Files are renamed to a unique "hash" name based on the exact byte-by-byte contents of the file. Eg: `0a31e6292acc9d8f9f87eea371c85969.jpg`
 3. The `cdig` tool checks if a file with this hash already exists on LBS.
 4. If not, the file is uploaded.
 
 This means that if you use the same file in two different projects, it's only going to be uploaded once to LBS, _even if the filename is different_.
 
-When the user loads your module, these files are downloaded with caching headers set very far into the future (at least 1 year). This means that if you use the same file in two different projects, and the user looks at both of them within their 1 year subscription, they'll only have to download the file once.
+When the user loads your module, these files are downloaded with caching set very far into the future (at least 1 year). This means that if you use the same file in two different projects, and the user looks at both of them within their 1 year subscription, they'll only have to download the file once.
 
 So in v4, the more we share identical files between modules, the faster it is to upload, and the faster LBS will be for users.
 
