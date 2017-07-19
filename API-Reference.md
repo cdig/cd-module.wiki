@@ -1,8 +1,8 @@
 This wiki is a technical reference for everything in cd-module. Do a "find on page" in your browser to quickly look things up. If something is missing, let me know!
 
-* [Files & Folders](#files-folders)
+* [Files & Folders](#files--folders)
   * [Project Structure](#project-structure)
-  * [Hashes & Caches](#hashes-caches)
+  * [Hashes & Caches](#hashes--caches)
 * [Features](#features)
   * [Dev Mode](#dev-mode)
   * [Focus Mode](#focus-mode)
