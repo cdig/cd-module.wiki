@@ -90,7 +90,7 @@ your-project-folder
 
 ### Hashes & Caches
 
-New in cd-module v4, when you `cdig deploy` your module to the web, a new optimization process takes place. Here's how it works.
+When you `cdig deploy` your module to the web, a sophisticated optimization process takes place.
 
 1. Every file in your compiled module (`public` folder) is scanned.
 2. Files are renamed to a unique "hash" name based on the exact byte-by-byte contents of the file. Eg: 
