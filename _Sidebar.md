@@ -3,10 +3,5 @@ Jump to [SVGA Wiki](https://github.com/cdig/svga/wiki)<br>
 Jump to [cd-module Wiki](https://github.com/cdig/cd-module/wiki)<br>
 
 # cd-module
-
-#### Reference
 * [[API Reference]]
 * [[Things That Suck]]
-
-#### Guides
-* Coming Soon
