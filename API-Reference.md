@@ -263,12 +263,18 @@ When running in [dev mode](#dev-mode), embedded SVGA content will show the **Fra
 
 ### Caution Sign
 
-Copy-paste this HTML into your module:
+Copy-paste one of these into your module.
 
+WITH TEXT:
 ```svg
 <svg width="260px" height="280px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 260 280" style="max-width:100%"><style>@keyframes caution{from{fill:#FC0}to{fill:#F90}}</style><path style="animation:caution .5s ease-out infinite alternate" fill="#FB0" stroke="#000" stroke-width="6" d="M25,225 C11,225 5,215 12,203 L117,21 C124,9 135,9 142,21 L247,203 C254,215 248,225 234,225 Z"></path><g fill="#000"><path d="M143,158 L116,158 L113,58 L147,58"></path><circle cx="130" cy="188" r="20"></circle><text font-family="Lato" font-size="40" font-weight="bold" x="130" y="275" text-anchor="middle">
   CAUTION!
 </text></g></svg>
+```
+
+NO TEXT:
+```svg
+<svg width="260px" height="230px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 260 230" style="max-width:100%"><style>@keyframes caution{from{fill:#FC0}to{fill:#F90}}</style><path style="animation:caution .5s ease-out infinite alternate" fill="#FB0" stroke="#000" stroke-width="6" d="M25,225 C11,225 5,215 12,203 L117,21 C124,9 135,9 142,21 L247,203 C254,215 248,225 234,225 Z"></path><g fill="#000"><path d="M143,158 L116,158 L113,58 L147,58"></path><circle cx="130" cy="188" r="20"></circle></svg>
 ```
 
 * To resize the sign, change the width and height attributes. It's on you to preserve the aspect ratio - it doesn't have to be exact, but try to stay within 10%.
