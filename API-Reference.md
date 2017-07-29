@@ -31,6 +31,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [`<cd-text-bubble>`](#cd-text-bubble)
   * [`<center-block>`](#center-block)
   * [`<html>` element](#html-element)
+  * [`<side-scroller>`](#side-scroller)
   * [`<video>`](#video)
 * [Classes](#classes)
   * [Alignment Classes](#alignment-classes)
@@ -655,6 +656,23 @@ Extensively customized to establish overall page style. Things that might notice
 * A boatload of media queries slightly, gradually ramp up the font size as the screen width increases, from `17px` for devices smaller than 1000px wide, up to `24px` for devices larger than 2350px wide.
 * The tap highlight color for smartphones is a very transparent white.
 * The line-height is ~10% larger than normal.
+
+<br>
+
+### `<side-scroller>`
+We sometimes want a way to say, "This element _has_ to be a certain minimum width, and so on narrow screens, we want it to scroll side to side". Enter the `<side-scroller>`:
+
+```html
+<side-scroller em-width="50">
+  <table>
+    ...
+  </table>
+<side-scroller>
+```
+
+* The `em-width` you give it is a _minimum_ width.
+* On iOS, Android, and Macs with trackpads, there's no UI hint that the item can be scrolled sideways. On Windows and Macs with mice, there will probably be a horizontal scroll bar at the bottom.
+* This custom element is experimental, so please ask for help using it if it doesn't work as expected.
 
 <br>
 
