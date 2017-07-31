@@ -30,6 +30,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [`<cd-row>`](#cd-row)
   * [`<cd-text-bubble>`](#cd-text-bubble)
   * [`<center-block>`](#center-block)
+  * [`<dfn>`](#dfn)
   * [`<html>` element](#html-element)
   * [`<side-scroller>`](#side-scroller)
   * [`<video>`](#video)
@@ -648,6 +649,19 @@ Put one or more block-level elements inside a center-block. They'll be centered 
   </p>
 </center-block>
 ```
+
+<br>
+
+### `<dfn>`
+This element is used for terms that should appear in our glossary.
+
+```html
+<p>May the <dfn>force</dfn> be with you.</p>
+```
+
+* Treat it like Wikipedia. Don't wrap every instance of a term with `<dfn>`, just the first instance, or the next instance if it's been a while since the last instance.
+* Terms will get a bit of special styling to make them stand out. For now, it's blue text.
+* In the future, terms will be turned into links that open the glossary. Glossary entries may link back to the page(s) where you used `<dfn>`.
 
 <br>
 
