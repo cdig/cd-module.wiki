@@ -916,7 +916,7 @@ Bold red text for warning statements.
 <br>
 
 #### formula
-Inline-block navy text for science & math formulae.
+Inline-block navy text with an off-white background and a bit of padding, for science & math formulae.
 ```html
 <p>The most trite example of a formula is <span class="formula">e = mc<sup>2</sup></span>, also known as "Rolly's Theorem" (calculus joke, move along).</p>
 ```
