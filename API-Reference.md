@@ -310,10 +310,18 @@ NO TEXT:
 * For each piece that should be draggable in the game, add a `piece` attribute.
   * If you want two elements to be interchangeable, give them matching values, like `piece="valve"` for all the valves.
   * If you want a piece to be unused, mark it with `piece="wrong"`
-  * If you want to tweak the layout using [editable](#editable), remove the `piece` attribute temporarily. I just like to do a quick selection of all the `piece` values, and replace them with `editable`. Don't worry if your HTML says something like `editable="valve"`, that won't break anything.
+  * If you want to tweak the layout using [editable](#editable), remove the `piece` attribute temporarily. I just like to do a quick multiple-cursor selection of all the `piece`s, and replace them with `editable`s. Don't worry if your HTML says something like `editable="valve"`, that won't break anything.
 * If the piece is just text (rather than an image), add the `text` attribute. The text will be wrapped in a padded box, to make it easier for smartphone users.
   * The default background color for `text` pieces is off-white, but you can easily override that using a color class.
   * If you want to make a drop target for your text, duplicate the text piece element and change the word `piece` to `target`. This is experimental, so ask Ivan for help if this doesn't work nicely for you. For an example of this feature, check the EHC Valves lesson.
+  * To make all the text pieces the same size, add some CSS like:
+    ```css
+    [text] {
+      min-width: 10em;
+      text-align: center;
+    }
+    ```
+    If adding this CSS makes your pieces panel look messed up, just refresh the page.
 * The game creates the pieces panel for you, so bear in mind that it's going to get prepended to your activity (before the cd-map).
 
 <br>
