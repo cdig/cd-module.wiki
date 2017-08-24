@@ -296,11 +296,14 @@ NO TEXT:
 <cd-activity name="squeeze-manifold-pit" points="100" type="piece-it-together">
   <cd-map>
     <img src="image/squeeze-manifold.png">
+    
     <img pin piece         class="wellhead"   src="image/wellhead.png">
     <img pin piece="valve" class="valve1"     src="image/hamer-valve.png">
     <img pin piece="valve" class="valve2"     src="image/hamer-valve.png">
     <img pin piece="wrong" class="puppy"      src="image/puppy.png">
+    
     <div pin piece text    class="t-port">T-Port</div>
+    <div pin target text   class="t-port">T-Port</div>
   </cd-map>
 </cd-activity>
 ```
