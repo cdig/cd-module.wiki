@@ -21,6 +21,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [Q&A](#q--a)
 * [Elements](#elements)
   * [Standard Element Styling](#standard-element-styling)
+  * [HTML Comments](#html-comments)
   * [`<call-out>`](#call-out)
   * [`<cd-activity>`](#cd-activity)
   * [`<cd-main>`](#cd-main)
@@ -416,6 +417,22 @@ Custom styling is added to certain standard elements.
   * `<ol>` in particular is super heavily customized. If you encounter weirdness when putting nested HTML elements inside the `<li>`s, it might help to wrap them with a div: `<li><div>My stuff is <em>awesome!</em></li>`
 * `<p>` - Limited to standard column width, with top & bottom margin.
 * `<table>` — There's a bunch of styling applied to the table, tr, th, and td elements, so that your tables will look quite nice by default (which is normally a pain to do on your own).
+
+<br>
+
+### HTML Comments
+You can add comments to your module HTML, like so:
+
+```html
+<!-- This is a comment -->
+
+<!--
+This comment spans multiple lines.
+You can use longer comments to explain tricky things.
+-->
+```
+
+You should use comments freely for whatever uses you desire. Comments are stripped out of the module when it is deployed, so don't worry about nefarious users seeing your random musings.
 
 <br>
 
