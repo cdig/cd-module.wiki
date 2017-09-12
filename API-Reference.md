@@ -878,7 +878,7 @@ Some classes only have their effect when used in a particular place, or when com
 <br>
 
 #### cd-map labels
-For info on the classes `controls`, `dark, `label`, `light`, see [cd-map Labels](#cd-map-labels).
+For info on the classes `controls`, `dark`, `label`, `light`, see [cd-map Labels](#cd-map-labels).
 
 
 #### full
