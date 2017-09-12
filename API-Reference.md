@@ -940,6 +940,7 @@ Bold red text for warning statements.
 <p class="caution">Never tell me the odds!</p>
 ```
 * Best used on an `<em>` or `<p>`
+* Since red-green color blindness is common, it's best to use the (caution sign)(#caution-sign) in conjunction with this class.
 
 <br>
 
@@ -961,6 +962,15 @@ Adds a grey border to images.
 * Best used on an `<img>`, `<video>`, or `<object>`
 * Under normal circumstances, the frame is created using an **outline**. Outlines don't occupy space, which allows the frame to be cut-off by the edge of the screen if the image is full-width. However, outlines don't support border-radius, so when you use `framed` along with `circle` or `oval`, it'll use a real **border** instead of an outline. If you encounter other cases where `framed` is interacting badly with other styling, please report it.
 
+<br>
+
+#### strike
+Adds a line-through / strike-through to the text.
+```html
+<p class="strike">Strike 1</p>
+<p class="strike">Strike 2</p>
+<p>Third time's the charm!</p>
+```
 
 
 <br><br>
