@@ -511,9 +511,9 @@ and gives that element helpful default values.
 
 #### cd-map Labels
 Apply these classes to the [pin](#cd-map-pin)ned items.
-* `dark` - Sets the text color to smoke.
-* `light` - For placing text on images. Grey background, white text, slight text shadow, padding, center-alignment.
 * `controls` - Smaller font for control labels like "click and drag", in smoke.
+* `dark` - Sets the text color to smoke.
+* `label` or `light` - For placing text on images. Grey background, white text, slight text shadow, padding, center-alignment.
 
 #### cd-map Responsive Text
 By default, when the screen is narrower than the [main column width](#cd-main), the font size of the cd-map scales with the width of the viewport.
@@ -876,6 +876,10 @@ The shape classes use CSS to crop an image or element to a certain shape. We onl
 Some classes only have their effect when used in a particular place, or when combined in a particular way.
 
 <br>
+
+#### cd-map labels
+For info on the classes `controls`, `dark, `label`, `light`, see [cd-map Labels](#cd-map-labels).
+
 
 #### full
 Only applies to content that's directly a child of a [`<cd-page>`](#cd-page) (ie: outside a [`<cd-main>`](#cd-main)). This class makes the content go fully edge-to-edge, which looks absolutely gorgeous for images and artwork that have a high width-to-height ratio.
