@@ -880,6 +880,7 @@ Some classes only have their effect when used in a particular place, or when com
 #### cd-map labels
 For info on the classes `controls`, `dark`, `label`, `light`, see [cd-map Labels](#cd-map-labels).
 
+<br>
 
 #### full
 Only applies to content that's directly a child of a [`<cd-page>`](#cd-page) (ie: outside a [`<cd-main>`](#cd-main)). This class makes the content go fully edge-to-edge, which looks absolutely gorgeous for images and artwork that have a high width-to-height ratio.
