@@ -6,7 +6,6 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
 * [Features](#features)
   * [Dev Mode](#dev-mode)
   * [Focus Mode](#focus-mode)
-  * [Fonts](#fonts)
   * [Print](#print)
   * [Title, Ending, Byline](#title-ending-byline)
   * [Warnings](#warnings)
@@ -41,6 +40,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [Color Classes](#color-classes)
   * [Flip Classes](#flip-classes)
   * [Float Classes](#float-classes)
+  * [Font Classes](#font-classes)
   * [Hide Classes](#hide-classes)
   * [Shape Classes](#shape-classes)
   * [Situation-Specific Classes](#situation-specific-classes)
@@ -81,10 +81,8 @@ your-project-folder
 ├─ resources             # Author files that aren't used in the module
 ├─ source                # Author files that are compiled into the module
 │  ├─ index.kit          # The main file that assembles all module HTML
-│  ├─ pages              # Source files for individual module pages
-│  │  └─ objectives.html # Starter page generated when creating a new module
-│  └─ styles             # SCSS files that aren't page-specific
-│     └─ fonts.scss      # States which fonts are needed by this module
+│  └─ pages              # Source files for individual module pages
+│     └─ objectives.html # Starter page generated when creating a new module
 ├─ svga                  # SVGA projects auto-compiled into this module
 └─ yarn.lock             # Metadata used to download node_modules
 ```
@@ -136,26 +134,6 @@ When running in [dev mode](#dev-mode), option-click / alt-click on any [cd-main]
 If you're having difficulty option-clicking on certain elements, here are some tips:
 * Click on the white background rather than on images
 * Click on a neighbouring cd-main, then edit the number in the `?focus-mode=X` query param in the URL.
-
-<br>
-
-### Fonts
-In your cd-module, there's a file [`source/styles/fonts.scss`](https://github.com/cdig/cd-module-starter/blob/v4/dist/source/styles/fonts.scss), with a bunch of import statements for various fonts, most of which are commented out.
-
-* Uncomment the fonts you want to use.
-* Apply fonts in your HTML as a class:
-
-```html
-<div class="lato-heavy">I'm Lato Heavy</div>
-<div class="lato-medium-italic">I'm Lato Medium Italic</div>
-<div class="quicksand-regular">I'm Quicksand Regular</div>
-<div class="quicksand">I'm also Quicksand Regular</div>
-```
-
-* The file name of the font is the class name you should use.
-  * If a font name ends with `-regular`, you can optionally omit or include that part of the name in the class.
-* Fonts are inherited, so you should apply them to a common ancestor rather than individually to each child.
-* There is a small cost to each additional font family you include in your module, so please only uncomment the fonts you are going to use.
 
 <br>
 
@@ -836,6 +814,55 @@ Floats are standard part of CSS/HTML layout. If you've never worked with them be
 * `float-left`, `float-right` - When an element is floated, it's pulled out of normal flow, and pushed to either the left or right edge of a containing element. Inline elements (like text) will flow around the floating element.
 * `clear-float` - You can "clear" an element, which forces it to come after any floating elements.
 * `contain-float` - You can also set a parent of a floating element to "contain" the floating element. If you _don't_ do this, the floating element might poke out the bottom of the parent. The contain uses `overflow: hidden`, so it might cause some unexpected side effects. Use only when necessary.
+
+<br>
+
+### Font Classes
+
+#### Semantic Fonts
+The most common case for using a custom font is to give your text a hand-written look.
+There are two handy classes you can use to accomplish this effect:
+
+```html
+<p class="handwriting">Looks like it was written in pen/pencil.</p>
+<p class="felt">Looks like it was written with a felt marker.</p>
+```
+
+We call these classes _semantic_ because you aren't picking a particular font to use,
+you're just picking the meaning that the font should convey.
+If you come up with an idea for a new semantic font we should have (eg: a "danger" font, or a "heavy duty" font, etc)
+find a font that you'd like to use for that purpose and let Ivan know.
+
+#### Custom Fonts
+If you want to use a specific font, the following fonts are available:
+
+* architects-daughter
+* helsinki
+* lato (the default)
+  * lato-black
+  * lato-bold
+  * lato-hairline
+  * lato-heavy
+  * lato-light
+  * lato-medium
+  * lato-semibold
+  * lato-thin
+* quicksand
+  * quicksand-light
+  * quicksand-bold
+* rock-salt
+* varela-round
+  * varela-round-bold
+
+Apply fonts in your HTML as a class:
+
+```html
+<div class="quicksand">I'm Quicksand</div>
+<div class="lato-heavy">I'm Lato Heavy</div>
+```
+
+* Fonts are inherited, so you should apply them to a common ancestor rather than individually to each child.
+* For the fonts that come in a "bold" weight, you don't need to use the (eg) `quicksand-bold` class, you can just use (eg) `quicksand` and a `<b>` element.
 
 <br>
 
