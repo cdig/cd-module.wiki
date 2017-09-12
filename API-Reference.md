@@ -940,7 +940,7 @@ Bold red text for warning statements.
 <p class="caution">Never tell me the odds!</p>
 ```
 * Best used on an `<em>` or `<p>`
-* Since red-green color blindness is common, it's best to use the (caution sign)(#caution-sign) in conjunction with this class.
+* Since red-green color blindness is common, it's best to use the [caution sign](#caution-sign) in conjunction with this class.
 
 <br>
 
@@ -965,7 +965,7 @@ Adds a grey border to images.
 <br>
 
 #### strike
-Adds a line-through / strike-through to the text.
+Adds a ~~line-through / strike-through~~ to the text.
 ```html
 <p class="strike">Strike 1</p>
 <p class="strike">Strike 2</p>
