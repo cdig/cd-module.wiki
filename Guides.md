@@ -1,3 +1,5 @@
+<br>
+
 ## Using `outline` to help size a cd-map
 
 1. Resize your view to either 320px wide (iPhone 5), or right above the breakpoint where we switch from column to row (667px - iPhone 6 Landscape), whichever size makes your map the smallest.
@@ -7,6 +9,7 @@
 5. Position your elements using `editable`. Repeat steps 3 to 5 as needed.
 6. Remove the `outline` and all `editable` attrs.
 
+<br>
 
 ## Using floats as an alternative to cd-row
 
