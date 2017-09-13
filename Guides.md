@@ -1,6 +1,6 @@
 #### How to do cd-map
 
-1. Resize your view to either 320px wide (iPhone 5), or right above the breakpoint where we switch from column to row (667px - iPhone 6 Landscape), whichever size shows your map at the smallest.
+1. Resize your view to either 320px wide (iPhone 5), or right above the breakpoint where we switch from column to row (667px - iPhone 6 Landscape), whichever size makes your map the smallest.
 2. Throw the outline attr on your cd-map element: `<cd-map outline>`.
 3. You want the purple debug box to completely enclose your map and all text. If necessary, add padding to the sides of your map in the SCSS using % units, to create more space for your text.
 4. If you're using `less-scale` or `no-scale`, set your pin="x y" attrs to pin the spot that shouldn't move with respect to the background image (the opposite side/corner will grow/shrink with respect to the image).
