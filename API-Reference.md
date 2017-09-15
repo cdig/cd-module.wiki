@@ -703,9 +703,9 @@ This is a lightweight alternative to [cd-row](#cd-row), with a few key differenc
 It supports many of the same attributes as `cd-row`:
 
 * [Row X-Alignment](#cd-row-row-x-alignment)
-* [Row Height & Y-Alignment](#cd-row-height-y-alignment)
+* [Row Height & Y-Alignment](#cd-row-row-height--y-alignment)
 * [Item Width](#cd-row-item-width)
-* [Item Height & Y-Alignment](#cd-row-item-height-y-alignment)
+* [Item Height & Y-Alignment](#cd-row-item-height--y-alignment)
 
 Please only use small-row in situations where cd-row absolutely does not work, and you can't find a nicer alternative. It's a special purpose tool meant for special situations, not a general layout tool for everyday use.
 
