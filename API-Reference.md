@@ -33,6 +33,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [`<dfn>`](#dfn)
   * [`<html>` element](#html-element)
   * [`<side-scroller>`](#side-scroller)
+  * [`<small-row>`](#small-row)
   * [`<video>`](#video)
 * [Classes](#classes)
   * [Alignment Classes](#alignment-classes)
@@ -677,6 +678,36 @@ Extensively customized to establish overall page style. Things that might notice
 * A boatload of media queries slightly, gradually ramp up the font size as the screen width increases, from `17px` for devices smaller than 1000px wide, up to `24px` for devices larger than 2350px wide.
 * The tap highlight color for smartphones is a very transparent white.
 * The line-height is ~10% larger than normal.
+
+<br>
+
+### `<small-row>`
+This is a lightweight alternative to [cd-row](#cd-row), with a few key differences. Let's start with an example.
+
+```html
+<small-row row="top space-between">
+  <div row="1/3">Diesel engine converts chemical energy to rotational energy</div>
+  <div row="1/3">Pump converts rotational energy to a combination of kinetic and potential energy</div>
+  <div row="1/3">Motor converts the kinetic/potential energy combination back to rotational energy</div>
+</small-row>
+```
+
+`small-row` has a few notable differences from cd-row:
+
+* small-row does not switch to a column layout on narrow screens
+* the font size inside row items is slightly smaller
+* the row item element must be a div with no classes
+* you can use a small-row inside a cd-row or cd-text-bubble
+* does not support the [text class](#text)
+
+It supports many of the same attributes as `cd-row`:
+
+* [Row X-Alignment](#cd-row-row-x-alignment)
+* [Row Height & Y-Alignment](#cd-row-height-y-alignment)
+* [Item Width](#cd-row-item-width)
+* [Item Height & Y-Alignment](#cd-row-item-height-y-alignment)
+
+Please only use small-row in situations where cd-row absolutely does not work, and you can't find a nicer alternative. It's a special purpose tool meant for special situations, not a general layout tool for everyday use.
 
 <br>
 
