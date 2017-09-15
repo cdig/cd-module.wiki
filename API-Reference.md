@@ -685,10 +685,10 @@ Extensively customized to establish overall page style. Things that might notice
 This is a lightweight alternative to [cd-row](#cd-row), with a few key differences. Let's start with an example.
 
 ```html
-<small-row row="top space-between">
-  <div row="1/3">Diesel engine converts chemical energy to rotational energy</div>
-  <div row="1/3">Pump converts rotational energy to a combination of kinetic and potential energy</div>
-  <div row="1/3">Motor converts the kinetic/potential energy combination back to rotational energy</div>
+<small-row row="top">
+  <div row="1/3"><p class="caption">Diesel engine converts chemical energy to rotational energy</p></div>
+  <div row="1/3"><p class="caption">Pump converts rotational energy to a combination of kinetic and potential energy</p></div>
+  <div row="1/3"><p class="caption">Motor converts the kinetic/potential energy combination back to rotational energy</p></div>
 </small-row>
 ```
 
