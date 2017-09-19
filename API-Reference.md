@@ -50,6 +50,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [editable](#editable)
   * [em-width](#em-width)
   * [hide-loading](#hide-loading)
+  * [lbs-link](#hide-loading)
   * [legend](#legend)
   * [outline](#outline)
 
@@ -382,6 +383,7 @@ If you want to have an image off to the left like in the old Q&A activity, just 
 ### Standard Element Styling
 Custom styling is added to certain standard elements.
 * `<a>` - Inline block in LBS blue with an underline.
+  * For info on linking to other content on lbs, see [lbs-link](#lbs-link)
 * `<button>` - Styled to match the [button class](#button-classes).
   * The button behaviour needs to be defined by JS.
 * `<center>`, `<left>`, `<right>` - Block with top & bottom margin that sets text alignment.
@@ -1095,6 +1097,26 @@ The `hide-loading` attribute makes an element `display: none` while the cd-modul
 </div>
 ```
 The element is unhidden after all HTML finishes downloading and scripts begin to execute (i.e. when `DOMContentLoaded` scripts fire), but not necessarily after styles, images, videos, or objects have loaded.
+
+<br>
+
+### lbs-link
+The `lbs-link` attribute allows you to link to other parts of the LBS site.
+
+```html
+<p>
+  Take a look at our session on
+  <a lbs-link="hydraulics/fixed-variable-displacement-pumps">Fixed & Variable Displacement Pumps</a>
+</p>
+```
+
+The path that you use comes from the URL of the session — it's everything after the `.com`. You're best off opening the session you want to link to in your browser, and then copying that part of the URL.
+
+For now, we're only going to be linking to other _sessions_, and not to other materials.
+If you'd like to link to a different part of the site (eg: to an FAQ, or to a topic), let's talk about it first.
+
+By using this special attribute rather than a standard link, we get a handful of extra safety and analytics features.
+For example, we can easily figure out if renaming a session will break any existing links in our content, since we'll be tracking where all these special links are used.
 
 <br>
 
