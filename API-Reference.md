@@ -50,7 +50,7 @@ This wiki is a technical reference for everything in cd-module. Do a "find on pa
   * [editable](#editable)
   * [em-width](#em-width)
   * [hide-loading](#hide-loading)
-  * [lbs-link](#hide-loading)
+  * [lbs-link](#lbs-link)
   * [legend](#legend)
   * [outline](#outline)
 
