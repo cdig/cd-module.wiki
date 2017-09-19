@@ -1106,7 +1106,7 @@ The `lbs-link` attribute allows you to link to other parts of the LBS site.
 ```html
 <p>
   Take a look at our session on
-  <a lbs-link="hydraulics/fixed-variable-displacement-pumps">Fixed & Variable Displacement Pumps</a>
+  <a lbs-link="explore/hydraulics/fixed-variable-displacement-pumps">Fixed & Variable Displacement Pumps</a>
 </p>
 ```
 
