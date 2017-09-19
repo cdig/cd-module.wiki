@@ -1110,10 +1110,10 @@ The `lbs-link` attribute allows you to link to other parts of the LBS site.
 </p>
 ```
 
-The path that you use comes from the URL of the session — it's everything after the `.com`. You're best off opening the session you want to link to in your browser, and then copying that part of the URL.
-
-For now, we're only going to be linking to other _sessions_, and not to other materials.
+For now, we're only going to be linking to other _sessions_, and not to other materials (since that would end badly — with a 404 — if the user hadn't purchased the session).
 If you'd like to link to a different part of the site (eg: to an FAQ, or to a topic), let's talk about it first.
+
+The path that you use comes from the URL of the session — it's everything after the `.com`. You're best off opening the session you want to link to in your browser, and then copying that part of the URL.
 
 By using this special attribute rather than a standard link, we get a handful of extra safety and analytics features.
 For example, we can easily figure out if renaming a session will break any existing links in our content, since we'll be tracking where all these special links are used.
