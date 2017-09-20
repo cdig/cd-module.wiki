@@ -4,5 +4,4 @@ Jump to [cd-module Wiki](https://github.com/cdig/cd-module/wiki)<br>
 
 # cd-module
 * [[API Reference]]
-* [[Guides]]
 * [[Things That Suck]]
