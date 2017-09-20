@@ -1,5 +1,3 @@
-<hr>
-
 **CD-MODULE v4.1 REFERENCE**
 
 <hr>
