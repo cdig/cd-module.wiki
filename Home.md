@@ -57,7 +57,7 @@ This page is a technical reference for everything in cd-module. Do a "find on pa
   * [lbs-link](#lbs-link)
   * [legend](#legend)
   * [outline](#outline)
-* [Things That Suck)(#things-that-suck)
+* [Things That Suck](#things-that-suck)
 
 <br><br>
 
