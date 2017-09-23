@@ -315,7 +315,7 @@ NO TEXT:
 <br>
 
 ### Q & A
-Copy this HTML template, give it a unique name (in accordance with [cd-activity](#cd-activity) and away you go.
+Copy this HTML template, give it a unique name (in accordance with [cd-activity](#cd-activity)) and away you go.
 
 ```html
 <cd-activity name="NAME" points="100" type="Et Tu, Q?">
@@ -340,6 +340,8 @@ Copy this HTML template, give it a unique name (in accordance with [cd-activity]
 
 Inside the question `<h4>` block, you can put whatever HTML you want — text, images, etc.
 
+Mark the correct answers with the `x-correct` attribute. If there's more than one correct answer, you get the "Select all correct answers" behaviour.
+
 You can have as many answers as you want. Inside the answer `<label>` block, you can put plain text or HTML. If you're putting HTML in your answer, wrap your answer in a div, like so:
 
 ```html
@@ -354,26 +356,14 @@ You can have as many answers as you want. Inside the answer `<label>` block, you
 </label>
 ```
 
-If there's more than one correct answer (marked with the `x-correct` attribute), you get the "Select all correct answers" behaviour. The answers will be shuffled, except when the first answer is "True" or if there's a "no-shuffle" attribute added to the answers block, like so:
+The answers will be shuffled, except when the first answer is "True" or if there's a "no-shuffle" attribute added to the answers block, like so:
 
 ```html
 <div class="answers" no-shuffle>
 ```
 
-If you want to have an image off to the left like in the old Q&A activity, just put the activity inside a cd-row. Note that there's now a `row="1/3"` on the `cd-activity` tag. You can also use [em-width](#em-width) if you prefer.
-
-```html
-<cd-row>
-  <div>
-    <img em-width="20" src="path/to/image.svg">
-  </div>
-  <cd-activity row="1/3" name="q-what-is" points=200 type="Et Tu, Q?">
-    <!-- same as above -->
-  </cd-activity>
-</cd-row>
-```
-
-* If your answers are short (less than 120 characters total across all answers), the Q&A will use a "short-answer" layout, with the answers appearing as `inline-block` elements. If you have more than 120 characters across all your answers, the Q&A will use a "long-answer" layout, with the answers appearing as `block` elements.
+* If you put anything inside the answers block (eg: cd-rows, to better organize your image-based answers), you must also disable shuffling, since the the shuffling will demolish your customizations. If you forget to do this, you'll get a warning.
+* If your answers are short (less than 120 characters total across all answers), the Q&A will use a "short-answer" layout, with the answers appearing as `inline-block` elements. If you have more than 120 characters across all your answers, the Q&A will use a "long-answer" layout, with the answers appearing as `block` elements. You can force the layout one way or the other by adding an `x-short` or `x-long` attribute to the `<div class="answers">` element.
 * Writing guidelines for questions [found here](https://github.com/cdig/lunchboxsessions/wiki/Writing-Standards#multiple-choice-questions).
 
 
