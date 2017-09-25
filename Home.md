@@ -552,18 +552,27 @@ You'll import all of these page files into the `index.kit` for your module.
 * You must give each page an `id`, which must be unique within the module.
 * The page file should have the same name as the `id` of the `<cd-page>`
 
-#### Content Outside cd-main
-Usually, the cd-page element will have a bunch of cd-main element as children. But this is not required.
-Sometimes, it's nice to put other elements directly inside the cd-page.
+#### Content Outside `cd-main`
+Most of the time, the `cd-page` element will have [`cd-main`](#cd-main) elements as children, since the `cd-main` establishes the main column of the page.
+
+But sometimes, it's nice to put other elements directly inside the cd-page, around or in between `cd-main`s.
 This can be used to create extra large "hero" content.
-Images, videos, and animations look good as direct children of the page — the have a bit of their own spacing, and may appear slightly larger than they would inside a cd-main.
+
+```html
+    ...
+  </cd-main>
+  
+  <img src="beautiful-landscape.jpg">
+
+  <cd-main>
+    ...
+```
+
+Images, videos, and animations look great as direct children of the page — they get a bit of their own spacing, and may appear slightly larger than they would inside a `cd-main`.
 
 * If you'd like to have this content go all the way edge-to-edge on the screen, apply the [full class](#full).
-* It's also sometimes useful to put the `<h1>` page titles above the first `<cd-main>`
-* When you pull content outside the `<cd-main>` element, it gets a little extra space above and below it. To remove this space, add the [`no-top-pad` and/or `no-bottom-pad` classes](#no-top-pad-and-no-bottom-pad).
-
-
-* `<h1>` elements look good outside a main, too. They get a bit of extra breathing room.
+* Content outside a `<cd-main>` gets a little extra space above and below it. To remove this space, add the [`no-top-pad` and/or `no-bottom-pad` classes](#no-top-pad-and-no-bottom-pad).
+* It's sometimes useful to put the `<h1>` page titles above the first `<cd-main>`, for a bit of extra breathing room.
 
 <br>
 
