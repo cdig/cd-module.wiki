@@ -460,6 +460,7 @@ to break up the flow of the page into nice units.
 * cd-main establishes the main column of your content. Typically, the content of your module will go inside the `<cd-main>` element.
   * You are also free to place content outside of the `<cd-main>` element. This can be used to create extra large "hero" content. And, if you give it the ["full" class](#full), it'll stretch right edge-to-edge.
   * It's also sometimes useful to put the `<h1>` page titles above the first `<cd-main>`
+  * When you pull content outside the `<cd-main>` element, it gets a little extra space above and below it. To remove this space, add the `no-top-pad` and/or `no-bottom-pad` classes.
 * cd-main must always be a direct child of a [cd-page](#cd-page).
 
 <br>
@@ -959,6 +960,23 @@ Only applies to content that's directly a child of a [`<cd-page>`](#cd-page) (ie
 ```
 
 * Images with a high width-to-height ratio can be annoying on phones. It's recommended that you use the [hide classes](#hide-classes) to switch to a more closely-cropped image, or a different image that serves the same function, for small screens.
+
+<br>
+
+#### `no-top-pad` and `no-bottom-pad`
+Only applies to content that's directly a child of a [`<cd-page>`](#cd-page) (ie: outside a [`<cd-main>`](#cd-main)).
+Normally, these elements are given a bit of extra top and bottom space.
+These classes remove that space.
+
+```html
+    ...
+  </cd-main>
+  
+  <img class="no-top-pad no-bottom-pad" src="beautiful-landscape.jpg">
+
+  <cd-main>
+    ...
+```
 
 <br>
 
