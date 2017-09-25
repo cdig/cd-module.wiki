@@ -458,9 +458,7 @@ You may include as many `<cd-main>` elements within the page as you'd like,
 to break up the flow of the page into nice units.
 
 * cd-main establishes the main column of your content. Typically, the content of your module will go inside the `<cd-main>` element.
-  * You are also free to place content outside of the `<cd-main>` element. This can be used to create extra large "hero" content. And, if you give it the ["full" class](#full), it'll stretch right edge-to-edge.
-  * It's also sometimes useful to put the `<h1>` page titles above the first `<cd-main>`
-  * When you pull content outside the `<cd-main>` element, it gets a little extra space above and below it. To remove this space, add the `no-top-pad` and/or `no-bottom-pad` classes.
+  * You are also free to [place content outside of the `<cd-main>` element](#content-outside-cd-main).
 * cd-main must always be a direct child of a [cd-page](#cd-page).
 
 <br>
@@ -553,9 +551,19 @@ You'll import all of these page files into the `index.kit` for your module.
 
 * You must give each page an `id`, which must be unique within the module.
 * The page file should have the same name as the `id` of the `<cd-page>`
-* Usually, the cd-page element will have a bunch of cd-main element as children. But this is not required. Sometimes, it's nice to put other elements directly inside the cd-page.
-  * Images, videos, and animations look good as direct children of the page — the have a bit of their own spacing, and may appear slightly larger than they would inside a cd-main. If you'd like to have the go all the way edge-to-edge on the screen, apply the [full class](#full).
-  * `<h1>` elements look good outside a main, too. They get a bit of extra breathing room.
+
+#### Content Outside cd-main
+Usually, the cd-page element will have a bunch of cd-main element as children. But this is not required.
+Sometimes, it's nice to put other elements directly inside the cd-page.
+This can be used to create extra large "hero" content.
+Images, videos, and animations look good as direct children of the page — the have a bit of their own spacing, and may appear slightly larger than they would inside a cd-main.
+
+* If you'd like to have this content go all the way edge-to-edge on the screen, apply the [full class](#full).
+* It's also sometimes useful to put the `<h1>` page titles above the first `<cd-main>`
+* When you pull content outside the `<cd-main>` element, it gets a little extra space above and below it. To remove this space, add the [`no-top-pad` and/or `no-bottom-pad` classes](#no-top-pad-and-no-bottom-pad).
+
+
+* `<h1>` elements look good outside a main, too. They get a bit of extra breathing room.
 
 <br>
 
