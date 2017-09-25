@@ -964,7 +964,8 @@ For info on the classes `controls`, `dark`, `label`, `light`, see [cd-map Labels
 <br>
 
 #### full
-Only applies to content that's directly a child of a [`<cd-page>`](#cd-page) (ie: outside a [`<cd-main>`](#cd-main)). This class makes the content go fully edge-to-edge, which looks absolutely gorgeous for images and artwork that have a high width-to-height ratio.
+Only applies to content that's [outside a <cd-main>](#content-outside-cd-main).
+This class makes the content go fully edge-to-edge, which looks absolutely gorgeous for images and artwork that have a high width-to-height ratio.
 
 ```html
     ...
@@ -981,7 +982,7 @@ Only applies to content that's directly a child of a [`<cd-page>`](#cd-page) (ie
 <br>
 
 #### `no-top-pad` and `no-bottom-pad`
-Only applies to content that's directly a child of a [`<cd-page>`](#cd-page) (ie: outside a [`<cd-main>`](#cd-main)).
+Only applies to content that's [outside a <cd-main>](#content-outside-cd-main).
 Normally, these elements are given a bit of extra top and bottom space.
 These classes remove that space.
 
