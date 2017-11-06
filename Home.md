@@ -196,7 +196,7 @@ In those cases, you'll need to follow [Embedding from LBS](#svga-embedding-from-
 1. To load the SVGA into a module page, write an `<object>` tag (more details in the [configuration](#svga-configuration) section below. The file path will be `svga/name-of-svga.html`. For instance:
 
 ```html
-<object data="svga/three-section-valve.html" x-autosize></object>
+<object data="svga/three-section-valve.html"></object>
 ```
 
 #### Auto-Compile an Existing SVGA
@@ -208,7 +208,7 @@ Follow the instructions above, but instead of creating a new SVGA, just move you
 Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field at the bottom labelled "Embed in a cd-module". Copy the contents of this field, and use it as the data attribute in an in your cd-module:
 
 ```html
-<object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html" x-autosize></object>
+<object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
 ```
 
 * For the time being, embedded SVGAs will fail to load in dev. This is due to changes in our content security protocols in v4, but SVGA hasn't been updated accordingly yet. This will be resolved later this fall.
@@ -221,17 +221,16 @@ Start your SVGA as a standalone project. When you're ready, deploy it to LBS. Wh
 You can add attributes to your `<object>` to configure the SVGA.
 
 ```html
-<object em-width="10em" data="svga/my-svga.html" x-autosize x-background="false" x-nav="false"></object>
+<object em-width="10em" data="svga/my-svga.html" x-background="false" x-nav="false"></object>
 ```
 
 * You can set the width however you want — using `width`, `em-width`, or by putting the SVGA inside a cd-row.
-  * The `x-autosize` attribute is now required. This will make sure all SVGAs (even ones that haven't been updated recently) will have the correct height.
-  * You should not set the height yourself.
+  * You should not set the height.
 * Attributes like `x-background` or `x-nav` override the values set in the SVGA's `config.coffee` file.
-  * For a full list of options, see the [Config](https://github.com/cdig/svga/wiki/Config) page on the SVGA wiki.
+  * For a full list of options, see the [Config](https://github.com/cdig/svga/wiki#Config) section in the SVGA docs.
   * The above example shows the most common configuration for SVGAs embedded in a cd-module, but you could just as easily have `x-background="#F00"` or `x-background="blue"`
   * You can also tweak the control panel: `x-controlPanel='{ "x":-1, "y":0 }'`. The value must be valid JSON, so you have to use single quotes on the outside and double quotes around each property. Let's say you want the control panel to be at the bottom, with rounded corners, forced into the horizontal arrangement: `x-controlPanel='{ "x":0, "y":0.95, "vertical":false }'`
-  * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki/Config#custom-options) tool.
+  * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki#Mode) tool.
 
 <br>
 
@@ -1193,8 +1192,8 @@ To debug the size and position of an element, add the `outline` attribute.
 
 What sucks in cd-module v4? Well...
 
-* SVGA's that are embedded from LBS don't show up in dev (will not be fixed)
+* SVGA's that are embedded from LBS don't show up in dev (can't currently be fixed)
 * Call-outs tend to stick off the edge of the screen on mobile (will be fixed eventually)
-* Call-outs jump up when you start dragging with `editable` (will not be fixed)
+* Call-outs jump up when you start dragging with `editable` (will be fixed eventually)
 * Piece It Together is hard to use on mobile (will be fixed eventually)
 * Piece It Together is impossible to use on touchscreen windows (will be fixed eventually)
