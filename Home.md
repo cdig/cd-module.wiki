@@ -227,10 +227,10 @@ You can add attributes to your `<object>` to configure the SVGA.
 * You can set the width however you want — using `width`, `em-width`, or by putting the SVGA inside a cd-row.
   * You should not set the height.
 * Attributes like `x-background` or `x-nav` override the values set in the SVGA's `config.coffee` file.
-  * For a full list of options, see the [Config](https://github.com/cdig/svga/wiki#Config) section in the SVGA docs.
+  * For a full list of options, see the [Config](https://github.com/cdig/svga/wiki#config) section in the SVGA docs.
   * The above example shows the most common configuration for SVGAs embedded in a cd-module, but you could just as easily have `x-background="#F00"` or `x-background="blue"`
   * You can also tweak the control panel: `x-controlPanel='{ "x":-1, "y":0 }'`. The value must be valid JSON, so you have to use single quotes on the outside and double quotes around each property. Let's say you want the control panel to be at the bottom, with rounded corners, forced into the horizontal arrangement: `x-controlPanel='{ "x":0, "y":0.95, "vertical":false }'`
-  * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki#Mode) tool.
+  * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki#mode) tool.
 
 <br>
 
@@ -1192,8 +1192,8 @@ To debug the size and position of an element, add the `outline` attribute.
 
 What sucks in cd-module v4? Well...
 
-* SVGA's that are embedded from LBS don't show up in dev (can't currently be fixed)
+* SVGA's that are embedded from LBS don't show up in dev (will not be fixed)
 * Call-outs tend to stick off the edge of the screen on mobile (will be fixed eventually)
-* Call-outs jump up when you start dragging with `editable` (will be fixed eventually)
+* Call-outs jump up when you start dragging with `editable` (will not be fixed)
 * Piece It Together is hard to use on mobile (will be fixed eventually)
 * Piece It Together is impossible to use on touchscreen windows (will be fixed eventually)
