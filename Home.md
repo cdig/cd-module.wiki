@@ -1,6 +1,6 @@
 ### cd-module v4.1 Developer Documentation Wiki
 
-This page is a technical reference for everything in cd-module. Do a "find on page" in your browser to quickly look things up. If something is missing, let me know!
+*This page is a technical reference for everything in cd-module. Do a "find on page" in your browser to quickly look things up. If something is missing, let me know!*
 
 <br>
 
