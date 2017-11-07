@@ -57,7 +57,6 @@
   * [lbs-link](#lbs-link)
   * [legend](#legend)
   * [outline](#outline)
-* [Things That Suck](#things-that-suck)
 
 <br><br>
 
@@ -128,7 +127,7 @@ Dev mode can be activated in several ways:
 There are several special features of cd-module available during development.
 * The [Editor](#editable) is available.
 * [Focus Mode](#focus-mode) is available.
-* [SVGA FPS](#svga-fps) is displayed.
+* The [HUD](#hud) is displayed.
 * [Warnings](#warnings) are displayed.
 * The right-click context menu is only available in dev mode.
 
@@ -211,8 +210,7 @@ Start your SVGA as a standalone project. When you're ready, deploy it to LBS. Wh
 <object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
 ```
 
-* For the time being, embedded SVGAs will fail to load in dev. This is due to changes in our content security protocols in v4, but SVGA hasn't been updated accordingly yet. This will be resolved later this fall.
-* If you see an "Access Denied" or similar error in the browser, or a 403 error in your browser console, that means your LBS cookies have gone stale. Open a new browser window, log in to LBS, open any piece of v4 content, then close that window. Doing this will set some fresh cookies in your browser, and you should be good to load LBS content for 24 hours.
+* Embedded SVGAs will fail to load in dev, due to security restrictions that prevent LBS-hosted content from being loaded outside LBS.
 * If you update the SVGA, you need to grab the new embed URL and then update and re-deploy any modules where this SVGA is embedded. It's probably a good idea to keep a list of where each SVGA is used. If you start a list for that purpose (eg: a Google doc), please add a link to it here.
 
 <br>
@@ -221,24 +219,19 @@ Start your SVGA as a standalone project. When you're ready, deploy it to LBS. Wh
 You can add attributes to your `<object>` to configure the SVGA.
 
 ```html
-<object em-width="10em" data="svga/my-svga.html" x-background="false" x-nav="false"></object>
+<object em-width="10em" data="svga/my-svga.html" x-background="false" x-settings="false"></object>
 ```
 
 * You can set the width however you want — using `width`, `em-width`, or by putting the SVGA inside a cd-row.
   * You should not set the height.
-* Attributes like `x-background` or `x-nav` override the values set in the SVGA's `config.coffee` file.
-  * For a full list of options, see the [Config](https://github.com/cdig/svga/wiki#config) section in the SVGA docs.
-  * The above example shows the most common configuration for SVGAs embedded in a cd-module, but you could just as easily have `x-background="#F00"` or `x-background="blue"`
-  * You can also tweak the control panel: `x-controlPanel='{ "x":-1, "y":0 }'`. The value must be valid JSON, so you have to use single quotes on the outside and double quotes around each property. Let's say you want the control panel to be at the bottom, with rounded corners, forced into the horizontal arrangement: `x-controlPanel='{ "x":0, "y":0.95, "vertical":false }'`
-  * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki#mode) tool.
+* Attributes like `x-background` or `x-settings` override the values set in the SVGA's `config.coffee` file.
+  * For a full list of options, see the [config.coffee](https://github.com/cdig/svga/wiki#config-coffee) section in the SVGA docs.
+  * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki#custom-config-with-mode) tool.
 
 <br>
 
-### SVGA FPS
-When running in [dev mode](#dev-mode), embedded SVGA content will show the **Frames Per Second** faintly in the top left. If the frame rate gets too low, the number will turn red.
-
-* You are not to release a cd-module that includes any SVGA that shows a red FPS number when tested on the office iPad.
-
+### HUD
+When running in [dev mode](#dev-mode), embedded SVGA content will show [the HUD](https://github.com/cdig/svga/wiki#hud) faintly in the top left.
 
 
 <br><br>
@@ -1182,18 +1175,3 @@ To debug the size and position of an element, add the `outline` attribute.
 * You can add it to as many elements as you need.
 * It only shows up in [Dev Mode](#dev-mode).
 * It's very, very helpful for building a [Piece It Together](#piece-it-together).
-
-
-<br><br>
-
-# Things That Suck
-
-<br>
-
-What sucks in cd-module v4? Well...
-
-* SVGA's that are embedded from LBS don't show up in dev (will not be fixed)
-* Call-outs tend to stick off the edge of the screen on mobile (will be fixed eventually)
-* Call-outs jump up when you start dragging with `editable` (will not be fixed)
-* Piece It Together is hard to use on mobile (will be fixed eventually)
-* Piece It Together is impossible to use on touchscreen windows (will be fixed eventually)
