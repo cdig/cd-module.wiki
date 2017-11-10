@@ -17,7 +17,7 @@
   * [SVGA Auto-Compiling](#svga-auto-compiling)
   * [SVGA Embedding from LBS](#svga-embedding-from-lbs)
   * [SVGA Configuration](#svga-configuration)
-  * [SVGA FPS](#svga-fps)
+  * [SVGA HUD](#svga-hud)
 * [Components](#components)
   * [Caution Sign](#caution-sign)
   * [Piece It Together](#piece-it-together)
@@ -127,7 +127,7 @@ Dev mode can be activated in several ways:
 There are several special features of cd-module available during development.
 * The [Editor](#editable) is available.
 * [Focus Mode](#focus-mode) is available.
-* The [HUD](#hud) is displayed.
+* The [SVGA HUD](#svga-hud) is displayed.
 * [Warnings](#warnings) are displayed.
 * The right-click context menu is only available in dev mode.
 
@@ -230,7 +230,7 @@ You can add attributes to your `<object>` to configure the SVGA.
 
 <br>
 
-### HUD
+### SVGA HUD
 When running in [dev mode](#dev-mode), embedded SVGA content will show [the HUD](https://github.com/cdig/svga/wiki#hud) faintly in the top left.
 
 
