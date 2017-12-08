@@ -1009,7 +1009,7 @@ This class makes the content go fully edge-to-edge, which looks absolutely gorge
 <br>
 
 #### `no-top-pad` and `no-bottom-pad`
-Only applies to content that's [outside a <cd-main>](#content-outside-cd-main).
+Only applies to content that's [outside a `<cd-main>`](#content-outside-cd-main).
 Normally, these elements are given a bit of extra top and bottom space.
 These classes remove that space.
 
