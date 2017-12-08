@@ -845,7 +845,6 @@ These wicked cool flip wizards are here to knock off your socks and upturn your 
 * These dolphin-cool flipper doodles use the CSS `transform` property, so you might have issues if you combine them with other things that do transforms. If that even becomes a problem, just wrap a div around your thing and flip that.
 * You might also have problems if you flip something that isn't rectangular (for instance, a wrapped inline element), because then it might cover up some other element. That happens because CSS transforms don't affect the layout position of the element, just the rendered position. Not likely something you'll ever run into, but if you do, do a kickflip off it and call Ivan over to grind it down.
 
-
 <br>
 
 ### Float Classes
@@ -939,6 +938,8 @@ Now, it might be tempting to use these classes to overcome the pains of responsi
 ### Shape Classes
 The shape classes use CSS to crop an image or element to a certain shape. We only have a few shapes for now, but more advanced shapes (triangles, paths) are possible if there's a desire to use them.
 
+<br>
+
 #### circle & oval
 ```html
 <img class="circle" src="square-image.png">
@@ -947,6 +948,8 @@ The shape classes use CSS to crop an image or element to a certain shape. We onl
 * `circle` - Crop the element to a circle (or pill, if rectangular).
 * `oval` - Crop the element to an oval (or circle, if square).
 * Best used on images and videos. Also usable on colored boxes like [cd-text-bubble](#cd-text-bubble), though beware that contents might get cut off.
+
+<br>
 
 #### small-circle
 Small circle is a special circle class used for numbering things.
@@ -1042,7 +1045,6 @@ The above example, which uses `class="text"`, is equivalent to the following exa
   <div row="1/3"><p>I'm yet another column of text that will look nice next to these other columns.</p></div>
 </cd-row>
 ```
-
 
 <br>
 
