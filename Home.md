@@ -934,7 +934,9 @@ Now, it might be tempting to use these classes to overcome the pains of responsi
 <br>
 
 ### Shape Classes
-The shape classes use CSS to crop an image or element to a certain shape. We only have two basic shapes for now, but more advanced shapes (triangles, paths) are possible if there's a desire to use them.
+The shape classes use CSS to crop an image or element to a certain shape. We only have a few shapes for now, but more advanced shapes (triangles, paths) are possible if there's a desire to use them.
+
+#### circle & oval
 ```html
 <img class="circle" src="square-image.png">
 <img class="oval" src="rectangular-image.png">
@@ -942,6 +944,33 @@ The shape classes use CSS to crop an image or element to a certain shape. We onl
 * `circle` - Crop the element to a circle (or pill, if rectangular).
 * `oval` - Crop the element to an oval (or circle, if square).
 * Best used on images and videos. Also usable on colored boxes like [cd-text-bubble](#cd-text-bubble), though beware that contents might get cut off.
+
+#### small-circle
+Small circle is a special circle class used for numbering things.
+
+```html
+<p><span class="small-circle">1</span> Do this stuff first.</p>
+<p><span class="small-circle">2</span> Do this stuff second.</p>
+```
+
+You can customize the text and background colors.
+
+```html
+<span class="small-circle red white-text">500</span> This error code means the server exploded.
+```
+
+Small circles work great inside [small-rows](#small-row), but you need to give their div an em-width. We've found that `3.5` works best on both wide and narrow screens.
+
+```html
+<small-row>
+  <div em-width="3.5">
+    <span class="small-circle">3</span>
+  </div>
+  <div>
+    In matters of topsy-turveydom, this is the number of little maids from school.
+  </div>
+</small-row>
+```
 
 <br>
 
