@@ -4,6 +4,10 @@
 
 <br>
 
+> **[Recent Changes](#recent-changes)**
+
+<br>
+
 * [Files & Folders](#files--folders)
   * [Project Structure](#project-structure)
   * [Hashes & Caches](#hashes--caches)
@@ -58,6 +62,7 @@
   * [legend](#legend)
   * [outline](#outline)
 
+
 <br><br>
 
 # Files & Folders
@@ -110,6 +115,7 @@ When the user loads your module, these files are downloaded with caching set ver
 So in v4, the more we share identical files between modules, the faster it is to upload, and the faster LBS will be for users.
 
 One last tip: Here's a great way to make sure you're sharing identical files between modules. When you optimize your files by following the [Asset Optimization](https://github.com/cdig/lunchboxsessions/wiki/Asset-Optimization) guide, rename the file to include a `.min` segment in the name, like this: `myfile.min.jpg`. That way, when you go to use the file in the future, you don't accidentally re-optimize it, which would subtly change the data in the file, which would cause the file to have a different hash, which destroys the benefits outlined above.
+
 
 <br><br>
 
@@ -168,7 +174,6 @@ Here are a few examples of errors caught by the Warnings feature.
 * Each id must be unique
 * Each activity must have a unique name
 * Don't put images, objects, or videos directly in cd-row — wrap them in a div
-
 
 
 <br><br>
@@ -357,7 +362,6 @@ The answers will be shuffled, except when the first answer is "True" or if there
 * If you put anything inside the answers block (eg: cd-rows, to better organize your image-based answers), you must also disable shuffling, since the the shuffling will demolish your customizations. If you forget to do this, you'll get a warning.
 * If your answers are short (less than 120 characters total across all answers), the Q&A will use a "short-answer" layout, with the answers appearing as `inline-block` elements. If you have more than 120 characters across all your answers, the Q&A will use a "long-answer" layout, with the answers appearing as `block` elements. You can force the layout one way or the other by adding an `x-short` or `x-long` attribute to the `<div class="answers">` element.
 * Writing guidelines for questions [found here](https://github.com/cdig/lunchboxsessions/wiki/Writing-Standards#multiple-choice-questions).
-
 
 
 <br><br>
@@ -761,7 +765,6 @@ The standard pattern for embedding a looping video is as follows.
     ```html
     <video src="video/my-video.mp4" poster="image/my-video-preview.png"></video>
     ```
-
 
 
 <br><br>
@@ -1204,3 +1207,13 @@ To debug the size and position of an element, add the `outline` attribute.
 * You can add it to as many elements as you need.
 * It only shows up in [Dev Mode](#dev-mode).
 * It's very, very helpful for building a [Piece It Together](#piece-it-together).
+
+
+<br><br>
+
+# Recent Changes
+
+<br>
+
+### 2017-12-08
+* Added [small-circle](#small-circle) shape class.
