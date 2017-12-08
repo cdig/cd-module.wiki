@@ -991,7 +991,7 @@ For info on the classes `controls`, `dark`, `label`, `light`, see [cd-map Labels
 <br>
 
 #### full
-Only applies to content that's [outside a <cd-main>](#content-outside-cd-main).
+Only applies to content that's [outside a `<cd-main>`](#content-outside-cd-main).
 This class makes the content go fully edge-to-edge, which looks absolutely gorgeous for images and artwork that have a high width-to-height ratio.
 
 ```html
