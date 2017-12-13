@@ -567,6 +567,7 @@ This can be used to create extra large "hero" content.
 Images, videos, and animations look great as direct children of the page — they get a bit of their own spacing, and may appear slightly larger than they would inside a `cd-main`.
 
 * If you'd like to have this content go all the way edge-to-edge on the screen, apply the [full class](#full).
+  * Beware of using this with [cd-map](#cd-map), since it has some font scaling rules that assume it's not stretching edge-to-edge at large window sizes.
 * Content outside a `<cd-main>` gets a little extra space above and below it. To remove this space, add the [`no-top-pad` and/or `no-bottom-pad` classes](#no-top-pad-and-no-bottom-pad).
 * It's sometimes useful to put the `<h1>` page titles above the first `<cd-main>`, for a bit of extra breathing room.
 
@@ -1005,6 +1006,7 @@ This class makes the content go fully edge-to-edge, which looks absolutely gorge
 ```
 
 * Images with a high width-to-height ratio can be annoying on phones. It's recommended that you use the [hide classes](#hide-classes) to switch to a more closely-cropped image, or a different image that serves the same function, for small screens.
+* Beware of using this with [cd-map](#cd-map), since it has some font scaling rules that assume it's not stretching edge-to-edge at large window sizes.
 
 <br>
 
@@ -1219,6 +1221,7 @@ To debug the size and position of an element, add the `outline` attribute.
 
 ### 2017-12-13
 * Bugfix: Limit the maximum font size of cd-map with [`less-scale`](#cd-map-responsive-text).
+* Add a warning about using the [full class](#full) with cd-map.
 
 <br>
 
