@@ -1217,5 +1217,10 @@ To debug the size and position of an element, add the `outline` attribute.
 
 <br>
 
+### 2017-12-13
+* Bugfix: Limit the maximum font size of cd-map with [`less-scale`](#cd-map-responsive-text).
+
+<br>
+
 ### 2017-12-08
 * Added [small-circle](#small-circle) shape class.
