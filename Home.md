@@ -1230,7 +1230,7 @@ To debug the size and position of an element, add the `outline` attribute.
 <br>
 
 ### 2018-01-02
-* Embedded SVGAs now require a unique `data` attribute. If you don't do this, you'll get a warning. For more info, see [SVGA Configuration](#svga-configuration).
+* Embedded SVGAs now require a unique `data` attribute. If you don't do this, you'll get a warning in dev. For more info, see the note at the end of the [SVGA Configuration](#svga-configuration) section.
 
 <br>
 
