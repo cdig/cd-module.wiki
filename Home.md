@@ -233,6 +233,16 @@ You can add attributes to your `<object>` to configure the SVGA.
   * For a full list of options, see the [config.coffee](https://github.com/cdig/svga/wiki#configcoffee) section in the SVGA docs.
   * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki#custom-config-with-mode) tool.
 
+If you're using the same SVGA in more than one place in your module, you need to make sure each of them has a unique `data` value. You can do this by adding a "hash" to the end of the path, like so:
+
+```html
+<!-- On the "intro" page -->
+<object data="svga/my-svga.html"></object>
+
+<!-- On the "review" page -->
+<object data="svga/my-svga.html#review"></object>
+```
+
 <br>
 
 ### SVGA HUD
@@ -1216,6 +1226,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2018-01-02
+* Embedded SVGAs now require a unique `data` attribute. If you don't do this, you'll get a warning. For more info, see [SVGA Configuration](#svga-configuration).
 
 <br>
 
