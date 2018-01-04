@@ -212,11 +212,10 @@ Follow the instructions above, but instead of creating a new SVGA, just move you
 Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field at the bottom labelled "Embed in a cd-module". Copy the contents of this field, and use it as the data attribute in an in your cd-module:
 
 ```html
-<object data="https://cdn.lunchboxsessions.com/v4/8be7005e5bd489fda8f9f0ea9c65f0ac.html"></object>
+<object data="lbs://v4-1/my-svga"></object>
 ```
 
 * Embedded SVGAs will fail to load in dev, due to security restrictions that prevent LBS-hosted content from being loaded outside LBS.
-* If you update the SVGA, you need to grab the new embed URL and then update and re-deploy any modules where this SVGA is embedded. It's probably a good idea to keep a list of where each SVGA is used. If you start a list for that purpose (eg: a Google doc), please add a link to it here.
 
 <br>
 
@@ -1231,6 +1230,7 @@ To debug the size and position of an element, add the `outline` attribute.
 
 ### 2018-01-02
 * Embedded SVGAs now require a unique `data` attribute. If you don't do this, you'll get a warning in dev. For more info, see the note at the end of the [SVGA Configuration](#svga-configuration) section.
+* Embedded SVGAs from LBS will now auto-update.
 
 <br>
 
