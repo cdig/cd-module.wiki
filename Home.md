@@ -1113,6 +1113,25 @@ Adds a ~~line-through / strike-through~~ to the text.
 <p>Third time's the charm!</p>
 ```
 
+<br>
+
+#### vimeo
+To embed a video from Vimeo in your cd-module, you first need to grab the URL of the uploaded video. It'll look something like this:
+
+```
+https://vimeo.com/252541214/1b70577eb9
+```
+
+The first number in the URL is the _video ID_.
+
+Copy-paste the following embed code into your module, and replace `VIDEO_ID` with the right video ID.
+
+```
+<div class="vimeo"><iframe src="https://player.vimeo.com/video/VIDEO_ID?color=374D90&title=0&byline=0&portrait=0" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></div>
+```
+
+* This won't work in dev — for security reasons, Vimeo embeds will only load when running right on the LBS site.
+* If you put the `framed` class on the video, you're going to get white "pixel cracks" between the frame and the video, depending on the size of your browser window. This is unavoidable, so I recommend not using a frame.
 
 <br><br>
 
@@ -1225,6 +1244,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2018-01-24
+* Added support for [embedding Vimeo videos](#vimeo).
 
 <br>
 
