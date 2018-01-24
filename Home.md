@@ -758,7 +758,9 @@ We sometimes want a way to say, "This element _has_ to be a certain minimum widt
 <br>
 
 ### `<video>`
-Here's primer on how to use videos (such as those rendered by Chris) in our HTML media. In addition to this info, it's worth reviewing the docs on [Asset Optimization](https://github.com/cdig/lunchboxsessions/wiki/Asset-Optimization).
+Here's primer on how to use videos (such as those rendered by Chris) in our HTML media.
+
+If your video is big, long, and beautiful, or if it has any sound, you should upload & embed it from Vimeo — [follow these directions](#vimeo). On the other hand, if your video is short and small — more like a GIF than a movie — continue reading.
 
 The standard pattern for embedding a looping video is as follows.
 
@@ -766,6 +768,8 @@ The standard pattern for embedding a looping video is as follows.
 <video src="video/my-video.mp4" autoplay controls loop muted playsinline></video>
 ```
 
+* Like images, videos need to be sized appropriately (roughly 1.2 times the biggest display size) and compressed as much as possible (just to the point where gross artifacts become clearly visible).
+  * It's worth reviewing the docs on [Asset Optimization](https://github.com/cdig/lunchboxsessions/wiki/Asset-Optimization).
 * The `autoplay` attribute will both preload the video and automatically start playing it.
   * If you're using `autoplay`, it's best to use the `muted` attribute as well, or else it might not autoplay on some mobile devices.
 * The `controls` attribute will show browser controls for the video. If you don't include it, the video may or may not have controls, depending on the browser.
@@ -1116,7 +1120,11 @@ Adds a ~~line-through / strike-through~~ to the text.
 <br>
 
 #### vimeo
-To embed a video from Vimeo in your cd-module, you first need to grab the URL of the uploaded video. It'll look something like this:
+If your video is big, long, and beautiful, or if it has any sound, you should upload & embed it from Vimeo, following the directions below. On the other hand, if your video is short and small — more like a GIF than a movie — read the instructions under the [`<video>` element](#video) above.
+
+If you've never uploaded a video to Vimeo before, talk to Chris or Ivan for a primer.
+
+To embed an existing video from Vimeo in your cd-module, you first need to grab the URL of the uploaded video. It'll look something like this:
 
 ```
 https://vimeo.com/252541214/1b70577eb9
