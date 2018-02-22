@@ -1255,6 +1255,8 @@ Use this attribute on to mark the place where the free Look Inside preview will 
 * You _must_ use this attribute on a [cd-main](#cd-main), exactly as written in this example.
 * No extra spaces, nothing inside the cd-main.
 * The cd-main has to follow all the usual rules that apply to a cd-main.
+* Alternatively, you can use the number field when editing a Material to set the length of the Look Inside preview to a desired number of cd-pages.
+  * The cd-main method overrides the cd-page method.
 
 <br>
 
