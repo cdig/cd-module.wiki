@@ -465,6 +465,7 @@ to break up the flow of the page into nice units.
 * cd-main establishes the main column of your content. Typically, the content of your module will go inside the `<cd-main>` element.
   * You are also free to [place content outside of the `<cd-main>` element](#content-outside-cd-main).
 * cd-main must always be a direct child of a [cd-page](#cd-page).
+* You can use the [`no-more-lookie-inside`](#no-more-lookie-inside) attribute to set a custom cutoff point for Look Inside previews.
 
 <br>
 
@@ -1236,6 +1237,27 @@ The legends (aka color keys) are popup panels that show the meaning of hydraulic
 
 <br>
 
+### no-more-lookie-inside
+Use this attribute on to mark the place where the free Look Inside preview will end.
+
+```html
+...
+
+</cd-main>
+
+<cd-main no-more-lookie-inside></cd-main>
+
+<cd-main>
+
+...
+```
+
+* You _must_ use this attribute on a [cd-main](cd-main), exactly as written in this example.
+* No extra spaces, nothing inside the cd-main.
+* The cd-main has to follow all the usual rules that apply to a cd-main.
+
+<br>
+
 ### outline
 To debug the size and position of an element, add the `outline` attribute.
 ```html
@@ -1252,6 +1274,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2018-02-22
+* Added the [`no-more-lookie-inside`](#no-more-lookie-inside) attribute for setting a custom split point for Look Inside previews.
 
 <br>
 
