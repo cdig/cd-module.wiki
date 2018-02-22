@@ -60,6 +60,7 @@
   * [hide-loading](#hide-loading)
   * [lbs-link](#lbs-link)
   * [legend](#legend)
+  * [no-more-lookie-inside](#no-more-lookie-inside)
   * [outline](#outline)
 
 
