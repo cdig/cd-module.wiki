@@ -210,13 +210,13 @@ Follow the instructions above, but instead of creating a new SVGA, just move you
 <br>
 
 ### SVGA Embedding from LBS
-Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a field in the middle labelled "Embed this project in a cd-module". Copy the contents of this field, and use it as the data attribute of an object in your cd-module:
+Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a section titled "Automatic Embedding". At the bottom, there'll be a text field with a special URL. Copy the contents of this field, and use it as the data attribute of an object in your cd-module:
 
 ```html
 <object data="lbs://v4-1/my-svga"></object>
 ```
 
-* When the cd-module is loaded in LBS, whichever artifact is marked as current will be the one used. That lets you publish new "work in progress" versions of this SVGA without them showing up for users.
+* Use the controls in the "Automatic Embedding" section to pick which version of each SVGA should be automatically embedded into this cd-module. For example, you might want to use an older version of an SVGA if the newer versions are work-in-progress.
 * Embedded SVGAs will fail to load in dev, due to security restrictions that prevent LBS-hosted content from being loaded outside LBS.
 
 <br>
