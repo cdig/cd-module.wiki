@@ -1143,6 +1143,7 @@ Copy-paste the following embed code into your module, and replace `VIDEO_ID` wit
 
 * This won't work in dev — for security reasons, Vimeo embeds will only load when running right on the LBS site.
 * If you put the `framed` class on the video, you're going to get white "pixel cracks" between the frame and the video, depending on the size of your browser window. This is unavoidable, so I recommend not using a frame.
+* If you put the video inside a cd-row, you probably don't need to wrap it with a div — the `<div class="vimeo">` can be a direct child of the cd-row. If you have trouble sizing it, you can try putting `em-width` or `row` attributes on that div, or you can try wrapping it with a div and putting those attributes on there. Try it, see what works, and replace this long bullet point with some better advice, yo.
 
 <br><br>
 
