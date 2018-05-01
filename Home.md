@@ -40,6 +40,7 @@
   * [`<center-block>`](#center-block)
   * [`<dfn>`](#dfn)
   * [`<html>` element](#html-element)
+  * [`<inline-answer>`](#inline-answer)
   * [`<side-scroller>`](#side-scroller)
   * [`<small-row>`](#small-row)
   * [`<video>`](#video)
@@ -713,6 +714,21 @@ Extensively customized to establish overall page style. Things that might notice
 
 <br>
 
+### `<inline-answer>`
+A handy little activity that you can use in a cd-map or right inside your paragraph text. The learner will need to type in an answer, then click a "submit" button.
+
+```html
+<inline-answer label="Radio Moscow" type="number" hint="---.-" unit="Hz" answer="123.4"></inline-answer>
+```
+
+* `label` is an optional label that will appear over the input field. Most useful for inside a cd-map.
+* `type` should be either "number" or "text", depending on the data in the answer. This just affects how we do our answer checking, and should mean that weirdo Europeans can type in a comma as a valid decimal separator.
+* `hint` (required) is a pattern of dashes (for letters or numbers) with an optional dot (decimal point).
+* `unit` is an optional unit of measurement that appears next to the input field.
+* `answer` is the correct answer.
+
+<br>
+
 ### `<small-row>`
 This is a lightweight alternative to [cd-row](#cd-row), with a few key differences. Let's start with an example.
 
@@ -1279,6 +1295,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2018-05-01
+* Added the [`<inline-answer>`](#inline-answer) element.
 
 <br>
 
