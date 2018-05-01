@@ -721,9 +721,9 @@ A handy little activity that you can use in a cd-map or right inside your paragr
 <inline-answer label="Radio Moscow" type="number" hint="---.-" unit="Hz" answer="123.4"></inline-answer>
 ```
 
-* `label` is an optional label that will appear over the input field. Most useful for inside a cd-map.
+* `label` is an optional label that will appear over the input field. Most useful when the inline-answer is inside a cd-map.
 * `type` should be either "number" or "text", depending on the data in the answer. This just affects how we do our answer checking, and should mean that weirdo Europeans can type in a comma as a valid decimal separator.
-* `hint` (required) is a pattern of dashes (for letters or numbers) with an optional dot (decimal point).
+* `hint` shows the user the shape of the expected answer. Please use dashes for letters and numbers, with an optional decimal dot. (Pro tip: you could also insert some correct letters/numbers in the hint pattern.)
 * `unit` is an optional unit of measurement that appears next to the input field.
 * `answer` is the correct answer.
 
