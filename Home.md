@@ -219,6 +219,7 @@ Start your SVGA as a standalone project. When you're ready, deploy it to LBS. Wh
 
 * Use the controls in the "Automatic Embedding" section to pick which version of each SVGA should be automatically embedded into this cd-module. For example, you might want to use an older version of an SVGA if the newer versions are work-in-progress.
 * Embedded SVGAs will fail to load in dev, due to security restrictions that prevent LBS-hosted content from being loaded outside LBS.
+* If you try to load an SVGA that doesn't exist on LBS (eg: if you didn't deploy it yet) or if you use an invalid data attribute (eg: if you put `.html` at the end), the auto-embed will fail. When you deploy the cd-module to LBS and preview it, you'll see 404 errors in your console with URLs like `EMBEDDED-SVGA-NOT-FOUND` followed by the data attributes you used.
 
 <br>
 
