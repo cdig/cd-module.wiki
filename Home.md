@@ -1240,7 +1240,7 @@ The `lbs-link` attribute allows you to link to other parts of the LBS site.
 
 The path that you use comes from the URL of the page you want to link to — it's everything after the `.com`. You're best off opening the page you want to link to in your browser, and then copying that part of the URL.
 
-* You can link to Sessions (like the example above), Materials (including quizzes), or other parts of the site.
+* You can link to Sessions (like the example above), Materials (including quizzes), or other parts of the site.
 * Make sure to test that your link works as expected. If your link is visible to public users (eg: if it's in the free preview part of a lesson), check that it works in a reasonable way for people...
    * who are not logged-in (eg: that it directs them to the `/login` login/singup page, not an error page)
    * who do not have a paid account (eg: that it directs them to the `/join` membership enrollment page, not an error page)
