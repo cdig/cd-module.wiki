@@ -15,6 +15,7 @@
   * [Dev Mode](#dev-mode)
   * [Focus Mode](#focus-mode)
   * [Print](#print)
+  * [SVGs with Custom Fonts](#svgs-with-custom-fonts)
   * [Title, Ending, Byline](#title-ending-byline)
   * [Warnings](#warnings)
 * [SVGA](#svga)
@@ -152,6 +153,37 @@ If you're having difficulty option-clicking on certain elements, here are some t
 
 ### Print
 There are special CSS rules that apply when a cd-module is printed, which should make it easier to review the module on paper. These rules haven't been updated in years, so if you're planning to do some printing, _caveat emptor!_
+
+<br>
+
+### SVGs with Custom Fonts
+Normally, SVG files can't use custom fonts like Lato. However, when the `cdig` tool compiles your `cd-module`, it will inject some special code into each of your SVG images to let them load custom fonts.
+
+This is awesome, but there are a few things you need to be aware of.
+
+#### Use an <object> Tag
+When using an SVG in your module, if you want the custom fonts to work properly, you have to embed it with an object tag, like `<object data="image/my-graphic.svg"></object>` and not `<img src="image/my-graphic.svg">`
+
+#### Only Certain Fonts
+You can only use the following fonts and weights in your graphic:
+
+* Architect's Daughter — Regular
+* Helsinki — Regular
+* Lato — Regular
+* Lato — Italic
+* Lato — Bold
+* Rock Salt — Regular
+
+Note that you can't use Lato Bold Italic, and you can't use any other font in Italic or Bold.
+
+If you want to use a font that's not listed here, talk to Ivan.
+
+#### It's Fallback Time
+If you try to use a font that isn't supported, or if (say) something goes wrong and the font doesn't work, your graphic might look fine on your machine. However, when you test it on a PC or iOS, you'll see the fallback font — Times. Your only _sign of_ whether it worked or not is _the Times_.
+
+#### Don't Be a Flash in the Pan
+Use Illustrator, and [follow the guidelines](https://docs.google.com/document/d/1eAgSHQpCJVOGu61R5tbCGVrvexb93W7A_zngpyi0A70/edit?ts=5bdce141#)
+
 
 <br>
 
@@ -1303,6 +1335,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2018-11-09
+* Added support for [SVGs with Custom Fonts](#svgs-with-custom-fonts)
 
 <br>
 
