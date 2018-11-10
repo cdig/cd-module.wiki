@@ -157,11 +157,11 @@ There are special CSS rules that apply when a cd-module is printed, which should
 <br>
 
 ### SVGs with Custom Fonts
-Normally, SVG files can't use custom fonts like Lato. However, when the `cdig` tool compiles your `cd-module`, it will inject some special code into each of your SVG images to let them load custom fonts.
+Normally, SVG files can't use custom fonts like Lato. However, when the `cdig` tool compiles your cd-module, it will inject some special code into each of your SVG images to let them load custom fonts.
 
 This is awesome, but there are a few things you need to be aware of.
 
-#### Use an <object> Tag
+#### Use an `<object>` Tag
 When using an SVG in your module, if you want the custom fonts to work properly, you have to embed it with an object tag, like `<object data="image/my-graphic.svg"></object>` and not `<img src="image/my-graphic.svg">`
 
 #### Only Certain Fonts
