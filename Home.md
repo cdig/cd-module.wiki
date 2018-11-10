@@ -164,6 +164,8 @@ This is awesome, but there are a few things you need to be aware of.
 #### Use an `<object>` Tag
 When using an SVG in your module, if you want the custom fonts to work properly, you have to embed it with an object tag, like `<object data="image/my-graphic.svg"></object>` and not `<img src="image/my-graphic.svg">`
 
+Also, the same `<object>` tag restrictions that apply to SVGA reuse applies to SVG reuse — see [the note about hashes](#use-a-hash-for-reuse).
+
 #### Only Certain Fonts
 You can only use the following fonts and weights in your graphic:
 
@@ -267,6 +269,8 @@ You can add attributes to your `<object>` to configure the SVGA.
 * Attributes like `x-background` or `x-settings` override the values set in the SVGA's `config.coffee` file.
   * For a full list of options, see the [config.coffee](https://github.com/cdig/svga/wiki#configcoffee) section in the SVGA docs.
   * You can also provide your own custom data here, like `x-speed="100"`, and then access that data in your SVGA code using the [Mode](https://github.com/cdig/svga/wiki#custom-config-with-mode) tool.
+
+#### Use a Hash for Reuse
 
 If you're using the same SVGA in more than one place in your module, you need to make sure each of them has a unique `data` value. You can do this by adding a "hash" to the end of the path, like so:
 
