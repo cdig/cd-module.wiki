@@ -711,6 +711,30 @@ See also the [text class](#text).
 * Color as you wish with the [background color classes](#color-classes).
 * The text color will be set automatically to white or black, whichever is easier to read.
 
+#### Speech Bubbles!
+
+````html
+<cd-text-bubble class="bottom speech billy">
+  <div>There will be math. Oh yes, there will be math.</div>
+</cd-text-bubble>
+````
+
+* Add the `speech` class to a `cd-text-bubble` to make it a speech bubble.
+* Add a `top`, `left`, `right`, or `bottom` class to point a stem off that side of the bubble.
+    * The stems are a half triangle. If you want to flip that half triangle, apply a `flip-x` or `flip-y` class to the `cd-text-bubble`, and then another `flip-x` or `flip-y` to the bubble's content.
+* To color the speech bubble, use the appropriate character name. Don't use the color name, because we might change a character's color in the future.
+    * *benjamin*  is purple
+    * *billy*     is blue
+    * *dimitri*   is yellow
+    * *hank*      is navy
+    * *jj*        is teal
+    * *john*      is mint
+    * *morty*     is orange
+    * *nathan*    is smoke
+    * *pat*       is green
+    * *ruth*      is light-blue
+    * *treebeard* is brown
+
 <br>
 
 ### center-block
@@ -1339,6 +1363,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+#### 2018-11-16
+* You can now make your [cd-text-bubble](#cd-text-bubble) into a [speech bubble](#speech-bubbles)!
 
 <br>
 
