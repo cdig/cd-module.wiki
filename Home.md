@@ -722,7 +722,7 @@ See also the [text class](#text).
 * Add the `speech` class to a `cd-text-bubble` to make it a speech bubble.
 * Add a `top`, `left`, `right`, or `bottom` class to point a stem off that side of the bubble.
     * The stems are a half triangle. If you want to flip that half triangle, apply a `flip-x` or `flip-y` class to the `cd-text-bubble`, and then another `flip-x` or `flip-y` to the bubble's content.
-* To color the speech bubble, use the appropriate character name. Don't use the color name, because we might change a character's color in the future.
+* To color the speech bubble, use the appropriate character name. Don't use the color name, because we might change a character's color in the future. Here's the [Google Doc](https://docs.google.com/document/d/1Yp1vXVimVnKMawnrw3YCk1riW9JKff5J-BmQi1Hzc1k/edit) if you can't remember who is who.
     * **benjamin**  is purple
     * **billy**     is blue
     * **dimitri**   is yellow
