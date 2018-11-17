@@ -1366,7 +1366,7 @@ To debug the size and position of an element, add the `outline` attribute.
 
 <br>
 
-#### 2018-11-16
+### 2018-11-16
 * You can now make your [cd-text-bubble](#cd-text-bubble) into a [speech bubble](#speech-bubbles)!
 
 <br>
