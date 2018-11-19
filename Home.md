@@ -734,6 +734,7 @@ See also the [text class](#text).
     * **pat**       is green
     * **ruth**      is light-blue
     * **treebeard** is brown
+* The text needs to be wrapped with a `<div>` or `<p>` something — any container will work. Otherwise, the text will end up as the same color as the bubble background.
 
 <br>
 
