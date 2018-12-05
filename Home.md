@@ -1310,8 +1310,9 @@ For example, we can easily figure out if renaming a session will break any exist
   * Note that this isn't an automatic process, so if you are aware of an lbs-link that might be broken, please check and change it.
 * If you need to link to content outside of LBS...
   * Tell Ivan
-  * If you want it to open in a new window, add these attributes to your link: `<a target="_blank" rel="nofollow noopener noreferrer" href="THE URL">`
-  * If you want it to open in the same window, use these attributes: `<a rel="nofollow external" href="THE URL">`
+  * Use a regular `href` attribute rather than the special `lbs-link` attribute.
+  * If you want it to open in a new window, add these `target` and `rel` attributes to your link: `<a target="_blank" rel="nofollow noopener noreferrer" href="THE URL">`
+  * If you want it to open in the same window, use this `rel` attribute: `<a rel="nofollow external" href="THE URL">`
 
 <br>
 
