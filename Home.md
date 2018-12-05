@@ -1308,7 +1308,10 @@ The path that you use comes from the URL of the page you want to link to — it'
 * By using this special attribute rather than a standard link, we get a handful of extra safety and analytics features.
 For example, we can easily figure out if renaming a session will break any existing links in our content, since we'll be tracking where all these special links are used.
   * Note that this isn't an automatic process, so if you are aware of an lbs-link that might be broken, please check and change it.
-* If you need to link to content outside of LBS, talk to Ivan.
+* If you need to link to content outside of LBS...
+  * Tell Ivan
+  * If you want it to open in a new window, add these attributes to your link: `<a target="_blank" rel="nofollow noopener noreferrer" href="THE URL">`
+  * If you want it to open in the same window, use these attributes: `<a rel="nofollow external" href="THE URL">`
 
 <br>
 
@@ -1364,6 +1367,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2018-12-05
+* Added info about external links to [lbs-link](#lbs-link).
 
 <br>
 
