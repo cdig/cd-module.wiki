@@ -535,6 +535,8 @@ Apply these classes to the [pin](#cd-map-pin)ned items.
 * `dark` - Sets the text color to smoke.
 * `label` or `light` - For placing text on images. Grey background, white text, slight text shadow, padding, center-alignment.
 
+Note: Don't use them with call-outs.
+
 #### cd-map Responsive Text
 By default, when the screen is narrower than the [main column width](#cd-main), the font size of the cd-map scales with the width of the viewport.
 * By default, this font scaling is 1:1 with the size of the screen — when the screen is half as big, the font is half the size. This works great with full-width images.
