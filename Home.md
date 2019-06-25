@@ -1196,6 +1196,17 @@ Adds a grey border to images.
 
 <br>
 
+#### inbl
+Gives the element `display: inline-block`, which is useful as a gentle way to discourage text wrapping without the nasty side effects of `white-space: nowrap`.
+```html
+<span class="inbl">123 456.78 lbs</span>
+```
+* In paragraphs, use this on numbers with spaces as thousands-separators, numbers with units, and other cases where text needs to hold together.
+* When the text is floating off on its own, or for actual math formulas, it's better to use the `"formula"` class.
+* You can use `"inline-block"` instead of `"inbl"` if you prefer.
+
+<br>
+
 #### strike
 Adds a ~~line-through / strike-through~~ to the text.
 ```html
@@ -1370,6 +1381,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2019-06-25
+* Added [inbl](#inbl) class.
 
 <br>
 
