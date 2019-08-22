@@ -794,6 +794,7 @@ A handy little activity that you can use in a cd-map or right inside your paragr
 * `label` is an optional text label that will appear over the input field. Most useful when the inline-answer is inside a cd-map.
 * `type` is an optional setting to adjust the algorithm that checks whether an answer is correct. By default we assume "number", so if you're doing a text answer you need to set it to "text" (as in the second example above).
 * `unit` is an optional unit of measurement that appears next to the input field.
+* You can add a `show-answer` attribute to put the inline answer in a mode that just shows the correct answer, useful for answer keys. Eg: `<inline-answer show-answer ...></inline-answer>`
 
 <br>
 
@@ -1381,6 +1382,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2019-08-22
+* Added a `show-answer` attribute to [inline-answer](#inline-answer).
 
 <br>
 
