@@ -1388,6 +1388,8 @@ To debug the size and position of an element, add the `outline` attribute.
 ### 2019-08-27
 * Added a `show-answer` attribute to [Q&A](#q--a).
 
+<br>
+
 ### 2019-08-22
 * Added a `show-answer` attribute to [inline-answer](#inline-answer).
 
