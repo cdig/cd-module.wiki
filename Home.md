@@ -360,7 +360,7 @@ NO TEXT:
 
 <br>
 
-### Q & A
+### Q&A
 Copy this HTML template, give it a unique name (in accordance with [cd-activity](#cd-activity)) and away you go.
 
 ```html
@@ -411,7 +411,7 @@ The answers will be shuffled, except when the first answer is "True" or if there
 * If you put anything inside the answers block (eg: cd-rows, to better organize your image-based answers), you must also disable shuffling, since the the shuffling will demolish your customizations. If you forget to do this, you'll get a warning.
 * If your answers are short (less than 120 characters total across all answers), the Q&A will use a "short-answer" layout, with the answers appearing as `inline-block` elements. If you have more than 120 characters across all your answers, the Q&A will use a "long-answer" layout, with the answers appearing as `block` elements. You can force the layout one way or the other by adding an `x-short` or `x-long` attribute to the `<div class="answers">` element.
 * Writing guidelines for questions [found here](https://github.com/cdig/lunchboxsessions/wiki/Writing-Standards#multiple-choice-questions).
-
+* You can add a `show-answer` attribute to put the Q&A activity in a mode that just shows the correct answer, useful for answer keys. Eg: `<cd-activity type="Et Tu, Q?" show-answer ...></cd-activity>`
 
 <br><br>
 
@@ -1384,6 +1384,9 @@ To debug the size and position of an element, add the `outline` attribute.
 # Recent Changes
 
 <br>
+
+### 2019-08-27
+* Added a `show-answer` attribute to [Q&A](#q--a).
 
 ### 2019-08-22
 * Added a `show-answer` attribute to [inline-answer](#inline-answer).
