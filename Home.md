@@ -143,11 +143,9 @@ There are several special features of cd-module available during development.
 <br>
 
 ### Focus Mode
-When running in [dev mode](#dev-mode), option-click / alt-click on any [cd-main](#cd-main) to hide all other cd-mains. This makes it easy to test responsiveness. Focus Mode adds a query param to the URL, so focus mode is preserved across reloads.
+You can option-click / alt-click on any [cd-main](#cd-main) to hide all other cd-mains. This makes it easy to test the responsive layout at different screen widths, without the browser scrolling away from the section you want to test. Focus Mode adds a query param to the URL, so the focussed section is preserved across reloads.
 
-If you're having difficulty option-clicking on certain elements, here are some tips:
-* Click on the white background rather than on images
-* Click on a neighbouring cd-main, then edit the number in the `?focus-mode=X` query param in the URL.
+Focus mode used to be a developer-only feature, but it's now been improved and turned into a user-facing feature. You can read more about it here: [[https://www.lunchboxsessions.com/help/how-to-i-link-to-a-specific-section-of-a-lesson]]
 
 <br>
 
@@ -1382,6 +1380,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2020-03-11
+* [Focus Mode](#focus-mode) is now a user-facing feature.
 
 <br>
 
