@@ -1,1 +1,0 @@
-Moved here: https://github.com/cdig/cd-module/wiki
