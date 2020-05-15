@@ -25,6 +25,7 @@
   * [SVGA HUD](#svga-hud)
 * [Components](#components)
   * [Caution Sign](#caution-sign)
+  * [Choice Words](#choice-words)
   * [Piece It Together](#piece-it-together)
   * [Q&A](#q--a)
 * [Elements](#elements)
@@ -317,6 +318,34 @@ NO TEXT:
       @keyframes caution{from{fill:#FC0}to{fill:#F90}}
       ```
       
+<br>
+
+### Choice Words
+
+```html
+<cd-activity name="example-game" points="100" type="choice-words">
+  <p>
+    Choice words is a very simple game type. You should be able to use it
+    anywhere that you have paragraphs of text. Within your paragraph, you
+    can <select>wrap</select> individual words or <select>short phrases</select>
+    with a select element, like <select>this</select>.
+  </p>
+
+  <p>
+    When the game runs, it will find all the select elements <select>inside</select>
+    the game, and turn them all into blank select boxes. When the user clicks on one
+    of them, they'll see a list of all <select>choices</select> sorted alphabetically.
+  </p>
+
+  <img src="example-of-an-image.jpg">
+
+  <p>
+    This game is very simple, and you should be able to mix it in to your regular lesson
+    content or make standalone puzzles out of it.
+  </p>
+</cd-activity>
+```
+
 <br>
 
 ### Piece It Together
@@ -1380,6 +1409,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2020-05-14
+* [Choice Words](#choice-words) is a new, very simple game type.
 
 <br>
 
