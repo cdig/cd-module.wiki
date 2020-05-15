@@ -327,12 +327,12 @@ NO TEXT:
   <p>
     Choice words is a very simple game type. You should be able to use it
     anywhere that you have paragraphs of text. Within your paragraph, you
-    can <select>wrap</select> individual words or <select>short phrases</select>
-    with a select element, like <select>this</select>.
+    can wrap individual <select>words</select> or <select>short phrases</select>
+    with a select element.
   </p>
 
   <p>
-    When the game runs, it will find all the select elements <select>inside</select>
+    When the game runs, it will find all the select <select>elements</select> inside
     the game, and turn them all into blank select boxes. When the user clicks on one
     of them, they'll see a list of all <select>choices</select> sorted alphabetically.
   </p>
@@ -341,7 +341,12 @@ NO TEXT:
 
   <p>
     This game is very simple, and you should be able to mix it in to your regular lesson
-    content or make standalone puzzles out of it.
+    content or make standalone puzzles out of it. You can put unrelated stuff, like images
+    or cd-rows, inside the game and they should all work fine. If they don't, then don't!
+  </p>
+
+  <p>
+    I recommend wrapping <select>nouns</select>, since that seems to make the game the most fun.
   </p>
 </cd-activity>
 ```
