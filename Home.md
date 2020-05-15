@@ -342,9 +342,9 @@ NO TEXT:
 
   <p>
     This game is very simple, and you should be able to mix it in to your regular
-    lesson content or make standalone puzzles out of it. You can put unrelated stuff,
-    like images or cd-rows, inside the game and they should all work fine. If they
-    don't, then don't!
+    lesson content or make standalone puzzles out of it. You can put unrelated
+    stuff, like images or cd-rows, inside the game and they should all work fine.
+    If they don't, then don't!
   </p>
 
   <p>
