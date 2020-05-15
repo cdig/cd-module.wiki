@@ -332,21 +332,24 @@ NO TEXT:
   </p>
 
   <p>
-    When the game runs, it will find all the select <select>elements</select> inside
-    the game, and turn them all into blank select boxes. When the user clicks on one
-    of them, they'll see a list of all <select>choices</select> sorted alphabetically.
+    When the game runs, it will find all the select <select>elements</select>
+    inside the game, and turn them all into blank select boxes. When the user
+    clicks on one of them, they'll see a list of all <select>choices</select>
+    sorted alphabetically.
   </p>
 
   <img src="example-of-an-image.jpg">
 
   <p>
-    This game is very simple, and you should be able to mix it in to your regular lesson
-    content or make standalone puzzles out of it. You can put unrelated stuff, like images
-    or cd-rows, inside the game and they should all work fine. If they don't, then don't!
+    This game is very simple, and you should be able to mix it in to your regular
+    lesson content or make standalone puzzles out of it. You can put unrelated stuff,
+    like images or cd-rows, inside the game and they should all work fine. If they
+    don't, then don't!
   </p>
 
   <p>
-    I recommend wrapping <select>nouns</select>, since that seems to make the game the most fun.
+    I recommend wrapping <select>nouns</select>, since that seems to make the game
+    the most fun.
   </p>
 </cd-activity>
 ```
