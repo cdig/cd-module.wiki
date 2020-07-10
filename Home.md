@@ -333,12 +333,21 @@ NO TEXT:
 
   <p>
     When the game runs, it will find all the select <select>elements</select>
-    inside the game, and turn them all into blank select boxes. When the user
+    inside the game, and turn them all into blank select boxes. When the learner
     clicks on one of them, they'll see a list of all <select>choices</select>
     sorted alphabetically.
   </p>
 
   <img src="example-of-an-image.jpg">
+
+  <p>
+    Answers are marked correct in groups of 3, to limit the utility of brute-forcing.
+    You can also add a wrong-answer tag anywhere inside the activity to provide some
+    red herrings to throw off the learner.
+  </p>
+
+  <wrong-answer>banana</wrong-answer>
+  <wrong-answer>voltage</wrong-answer>
 
   <p>
     This game is very simple, and you should be able to mix it in to your regular
@@ -1417,6 +1426,12 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2020-07-10
+* [Choice Words](#choice-words) now supports `<wrong-answer>`s, and will mark answers as correct in groups of three.
+
 
 <br>
 
