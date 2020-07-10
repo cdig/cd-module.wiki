@@ -338,8 +338,6 @@ NO TEXT:
     sorted alphabetically.
   </p>
 
-  <img src="example-of-an-image.jpg">
-
   <p>
     Answers are marked correct in groups of 3, to limit the utility of brute-forcing.
     You can also add a wrong-answer tag anywhere inside the activity to provide some
@@ -348,6 +346,8 @@ NO TEXT:
 
   <wrong-answer>banana</wrong-answer>
   <wrong-answer>voltage</wrong-answer>
+
+  <img src="example-of-an-image.jpg">
 
   <p>
     This game is very simple, and you should be able to mix it in to your regular
