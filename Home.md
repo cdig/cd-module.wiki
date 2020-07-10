@@ -322,6 +322,8 @@ NO TEXT:
 
 ### Choice Words
 
+For an example of this game type, see the [Compare Two Systems](https://www.lunchboxsessions.com/materials/positive-non-positive-pumping/compare-two-systems-puzzle) puzzle.
+
 ```html
 <cd-activity name="example-game" points="100" type="choice-words">
   <p>
