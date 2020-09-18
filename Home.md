@@ -74,7 +74,7 @@
 <br>
 
 ### Project Structure
-To get started with a new or existing cd-module, follow the [Content Lifecycle](https://github.com/cdig/lunchboxsessions/wiki/Content-Lifecycle) docs.
+To get started with a new or existing cd-module, follow the [Content Lifecycle](https://github.com/cdig/docs/wiki/Content-Lifecycle) docs.
 
 Inside your cd-module project folder, you'll find a bunch of different files and subfolders, depending on which `cdig` commands you've run. Here are the files and folders you'll be working with directly:
 
@@ -118,7 +118,7 @@ When the user loads your module, these files are downloaded with caching set ver
 
 So in v4, the more we share identical files between modules, the faster it is to upload, and the faster LBS will be for users.
 
-One last tip: Here's a great way to make sure you're sharing identical files between modules. When you optimize your files by following the [Asset Optimization](https://github.com/cdig/lunchboxsessions/wiki/Asset-Optimization) guide, rename the file to include a `.min` segment in the name, like this: `myfile.min.jpg`. That way, when you go to use the file in the future, you don't accidentally re-optimize it, which would subtly change the data in the file, which would cause the file to have a different hash, which destroys the benefits outlined above.
+One last tip: Here's a great way to make sure you're sharing identical files between modules. When you optimize your files by following the [Asset Optimization](https://github.com/cdig/docs/wiki/Asset-Optimization) guide, rename the file to include a `.min` segment in the name, like this: `myfile.min.jpg`. That way, when you go to use the file in the future, you don't accidentally re-optimize it, which would subtly change the data in the file, which would cause the file to have a different hash, which destroys the benefits outlined above.
 
 
 <br><br>
@@ -456,7 +456,7 @@ The answers will be shuffled, except when the first answer is "True" or if there
 
 * If you put anything inside the answers block (eg: cd-rows, to better organize your image-based answers), you must also disable shuffling, since the the shuffling will demolish your customizations. If you forget to do this, you'll get a warning.
 * If your answers are short (less than 120 characters total across all answers), the Q&A will use a "short-answer" layout, with the answers appearing as `inline-block` elements. If you have more than 120 characters across all your answers, the Q&A will use a "long-answer" layout, with the answers appearing as `block` elements. You can force the layout one way or the other by adding an `x-short` or `x-long` attribute to the `<div class="answers">` element.
-* Writing guidelines for questions [found here](https://github.com/cdig/lunchboxsessions/wiki/Writing-Standards#multiple-choice-questions).
+* Writing guidelines for questions [found here](https://github.com/cdig/docs/wiki/Writing-Standards#multiple-choice-questions).
 * You can add a `show-answer` attribute to put the Q&A activity in a mode that just shows the correct answer, useful for answer keys. Eg: `<cd-activity type="Et Tu, Q?" show-answer ...></cd-activity>`
 
 <br><br>
@@ -903,7 +903,7 @@ The standard pattern for embedding a looping video is as follows.
 ```
 
 * Like images, videos need to be sized appropriately (roughly 1.2 times the biggest display size) and compressed as much as possible (just to the point where gross artifacts become clearly visible).
-  * It's worth reviewing the docs on [Asset Optimization](https://github.com/cdig/lunchboxsessions/wiki/Asset-Optimization).
+  * It's worth reviewing the docs on [Asset Optimization](https://github.com/cdig/docs/wiki/Asset-Optimization).
 * The `autoplay` attribute will both preload the video and automatically start playing it.
   * If you're using `autoplay`, it's best to use the `muted` attribute as well, or else it might not autoplay on some mobile devices.
 * The `controls` attribute will show browser controls for the video. If you don't include it, the video may or may not have controls, depending on the browser.
@@ -974,7 +974,7 @@ These are applied as text colors. To use them on backgrounds, add `-bg` to the e
 * `atmospheric-pressure`, `no-pressure`, `low-pressure`, `medium-pressure`, `high-pressure`, `vacuum-pressure`
 * `electric`, `magnetic`
 
-See also: the LBS Wiki [page on colors](https://github.com/cdig/lunchboxsessions/wiki/Colors), which gives the hsl/hex values for each color.
+See also: the LBS Wiki [page on colors](https://github.com/cdig/docs/wiki/Colors), which gives the hsl/hex values for each color.
 
 <br>
 
