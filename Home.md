@@ -244,14 +244,14 @@ Follow the instructions above, but instead of creating a new SVGA, just move you
 <br>
 
 ### SVGA Embedding from LBS
-Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, you'll see a section titled "Automatic Embedding". At the bottom, there'll be a text field with a special URL. Copy the contents of this field, and use it as the data attribute of an object in your cd-module:
+Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, there'll be a text field with a special URL for embedding. Copy the contents of this field, and use it as the data attribute of an object in your cd-module:
 
 ```html
 <object data="lbs://v4-1/my-svga"></object>
 ```
 
-* Use the controls in the "Automatic Embedding" section to pick which version of each SVGA should be automatically embedded into this cd-module. For example, you might want to use an older version of an SVGA if the newer versions are work-in-progress.
-* Embedded SVGAs will fail to load in dev, due to security restrictions that prevent LBS-hosted content from being loaded outside LBS.
+* The cd-module will embed whichever artifact version of the SVGA is marked as current.
+* Embedded SVGAs will fail to load in dev, due to security restrictions that prevent LBS-hosted content from being loaded outside LBS. You can put the SVGA project folder inside your cd-module project folder for development, and then separate them when you're done.
 * If you try to load an SVGA that doesn't exist on LBS (eg: if you didn't deploy it yet) or if you use an invalid data attribute (eg: if you put `.html` at the end), the auto-embed will fail. When you deploy the cd-module to LBS and preview it, you'll see 404 errors in your console with URLs like `EMBEDDED-SVGA-NOT-FOUND` followed by the data attributes you used.
 
 <br>
