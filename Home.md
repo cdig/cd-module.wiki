@@ -247,7 +247,7 @@ Follow the instructions above, but instead of creating a new SVGA, just move you
 Start your SVGA as a standalone project. When you're ready, deploy it to LBS. When the Artifact page appears, there'll be a text field with a special URL for embedding. Copy the contents of this field, and use it as the data attribute of an object in your cd-module:
 
 ```html
-<object data="lbs://v4-1/my-svga"></object>
+<object data="lbs://my-svga"></object>
 ```
 
 * The cd-module will embed whichever artifact version of the SVGA is marked as current.
