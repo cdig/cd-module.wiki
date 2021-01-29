@@ -260,7 +260,7 @@ Start your SVGA as a standalone project. When you're ready, deploy it to LBS. Wh
 You can add attributes to your `<object>` to configure the SVGA.
 
 ```html
-<object em-width="10em" data="svga/my-svga.html" x-background="false" x-settings="false"></object>
+<object em-width="10" data="svga/my-svga.html" x-background="false" x-settings="false"></object>
 ```
 
 * You can set the width however you want — using `width`, `em-width`, or by putting the SVGA inside a cd-row.
