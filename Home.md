@@ -481,6 +481,7 @@ Custom styling is added to certain standard elements.
   * If you place the `<hr>` as a direct child of a cd-main, it'll add `4vw` of top & bottom margin. This is great for breaking up subsections within a densely-packed cd-main.
 * `<ol>`, `<ul>` - Extensively customized to support responsiveness and nesting. Limited to standard column width, with top & bottom margin.
   * `<ol>` in particular is super heavily customized. If you encounter weirdness when putting nested HTML elements inside the `<li>`s, it might help to wrap them with a div: `<li><div>My stuff is <em>awesome!</em></li>`
+  * If you need to start an ordered list somewhere other than one, use `<ol style="counter-reset: item 3">` (this is zero based, so the displayed number will be 2 in this example.) 
 * `<p>` - Limited to standard column width, with top & bottom margin.
 * `<table>` — There's a bunch of styling applied to the table, tr, th, and td elements, so that your tables will look quite nice by default (which is normally a pain to do on your own).
 
