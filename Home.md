@@ -837,9 +837,12 @@ A handy little activity that you can use in a cd-map or right inside your paragr
 ```
 
 * `answer` is the correct answer.
-* `hint` is required. It shows the user the shape of the expected answer. Please use dashes for letters and numbers, with an optional decimal dot. You can also insert some correct letters/numbers in the hint patter, like in the second example above.
+* `hint` is required. It shows the user the shape of the expected answer. Please use dashes for letters and numbers, with an optional decimal dot. You can also insert some correct letters/numbers in the hint pattern, like in the second example above.
 * `label` is an optional text label that will appear over the input field. Most useful when the inline-answer is inside a cd-map.
-* `type` is an optional setting to adjust the algorithm that checks whether an answer is correct. By default we assume "number", so if you're doing a text answer you need to set it to "text" (as in the second example above).
+* `type` is an optional setting to adjust the algorithm that checks whether an answer is correct.
+    * "number" (default) — converts the input and answer to numbers and then compare them for equality. (This *might* cause weirdness with some decimal numbers, so watch out for that.)
+    * "text" — case insensitive
+    * "exact" — case sensitive
 * `unit` is an optional unit of measurement that appears next to the input field.
 * You can add a `show-answer` attribute to put the inline answer in a mode that just shows the correct answer, useful for answer keys. Eg: `<inline-answer show-answer ...></inline-answer>`
 
@@ -1429,6 +1432,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2021-04-21
+* [Inline Answer](#inline-answer) now lets you choose whether to use case-sensitive or case-insensitive matching.
 
 <br>
 
