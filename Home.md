@@ -1436,6 +1436,11 @@ To debug the size and position of an element, add the `outline` attribute.
 
 <br>
 
+### 2022-03-29
+* When embedding a [Vimeo](#vimeo) video, you now need to include a special _hash ID_.
+
+<br>
+
 ### 2021-04-21
 * [Inline Answer](#inline-answer) now lets you choose whether to use case-sensitive or case-insensitive matching.
 
