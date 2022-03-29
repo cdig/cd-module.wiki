@@ -1284,7 +1284,7 @@ The first number in the URL is the _video ID_, and the second (hex) number is th
 Copy-paste the following embed code into your module, and replace `VIDEO_ID` and `HASH_ID` with the values from the URL.
 
 ```
-<div class="vimeo"><iframe src="https://player.vimeo.com/video/VIDEO_ID?h=HASH_ID&color=374D90&title=0&byline=0&portrait=0&dnt=1" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></div>
+<div class="vimeo"><iframe src="https://player.vimeo.com/video/VIDEO_ID?h=HASH_ID&color=374D90&title=0&byline=0&portrait=0&dnt=1" frameborder="0" allowfullscreen></iframe></div>
 ```
 
 * If you do not see the HASH_ID in the URL for your video, ask Ivan for help.
