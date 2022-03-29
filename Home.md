@@ -1279,14 +1279,15 @@ To embed an existing video from Vimeo in your cd-module, you first need to grab 
 https://vimeo.com/252541214/1b70577eb9
 ```
 
-The first number in the URL is the _video ID_.
+The first number in the URL is the _video ID_, and the second (hex) number is the _hash ID_.
 
-Copy-paste the following embed code into your module, and replace `VIDEO_ID` with the right video ID.
+Copy-paste the following embed code into your module, and replace `VIDEO_ID` and `HASH_ID` with the values from the URL.
 
 ```
-<div class="vimeo"><iframe src="https://player.vimeo.com/video/VIDEO_ID?color=374D90&title=0&byline=0&portrait=0" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></div>
+<div class="vimeo"><iframe src="https://player.vimeo.com/video/VIDEO_ID?h=HASH_ID&color=374D90&title=0&byline=0&portrait=0&dnt=1" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></div>
 ```
 
+* If you do not see the HASH_ID in the URL for your video, ask Ivan for help.
 * This won't work in dev — for security reasons, Vimeo embeds will only load when running right on the LBS site.
 * If you put the `framed` class on the video, you're going to get white "pixel cracks" between the frame and the video, depending on the size of your browser window. This is unavoidable, so I recommend not using a frame.
 * If you put the video inside a cd-row, you probably don't need to wrap it with a div — the `<div class="vimeo">` can be a direct child of the cd-row. If you have trouble sizing it, you can try putting `em-width` or `row` attributes on that div, or you can try wrapping it with a div and putting those attributes on there. Try it, see what works, and replace this long bullet point with some better advice, yo.
