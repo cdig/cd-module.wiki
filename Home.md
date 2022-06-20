@@ -775,6 +775,8 @@ See also the [text class](#text).
     * **benjamin**  is purple
     * **billy**     is blue
     * **dimitri**   is yellow
+    * **frank**     is forest green
+    * **kevin**     is light brown
     * **hank**      is navy
     * **jj**        is teal
     * **john**      is mint
@@ -782,6 +784,7 @@ See also the [text class](#text).
     * **nathan**    is smoke
     * **pat**       is green
     * **ruth**      is light-blue
+    * **sophie**    is rose
     * **treebeard** is brown
 * The text needs to be wrapped with a `<div>` or `<p>` something — any container will work. Otherwise, the text will end up as the same color as the bubble background.
 
@@ -1433,6 +1436,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2022-06-19
+* Added [Kevin, Sophie, and Frank](#speech-bubbles)
 
 <br>
 
