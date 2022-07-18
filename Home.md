@@ -27,7 +27,7 @@
   * [Caution Sign](#caution-sign)
   * [Choice Words](#choice-words)
   * [Piece It Together](#piece-it-together)
-  * [Q&A](#q-a)
+  * [Q&A](#qa)
 * [Elements](#elements)
   * [Standard Element Styling](#standard-element-styling)
   * [HTML Comments](#html-comments)
