@@ -132,6 +132,7 @@ One last tip: Here's a great way to make sure you're sharing identical files bet
 When previewing a cd-module Artifact on LunchBox Sessions, you can now add comments!
 * Double-click on any cd-main to create a new comment.
   * If you're not sure where the cd-mains are, hold the option/alt key to turn on Focus Mode, which will show cd-mains in yellow.
+* Comments support Markdown. You can use asterisks (`*`) and underscores (`_`) to indicate emphasis. Text wrapped with one `*` or `_` — `_like this_ or *like this*` — will be _italicized_; double `*`'s or `_`'s — `__like this__ or **like this**` will *bold*.
 * When you're done writing your comment, hit return, escape, or click outside the comment to save it.
 * Comments sync automatically. New comments by others will appear on the page after a brief delay.
 * You can edit your own comments.
