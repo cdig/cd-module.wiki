@@ -133,7 +133,7 @@ When previewing a cd-module Artifact on LunchBox Sessions, you can now add comme
 * Double-click on any cd-main to create a new comment.
   * If you're not sure where the cd-mains are, hold the option/alt key to turn on Focus Mode, which will show cd-mains in yellow.
 * Comments support Markdown.
-  * You can make text *italic* by writing it with asterisks or underscores `*like this*` or `_like this_`.
+  * You can make text *italic* by writing it with asterisks or underscores `*like this*` or `_like this_`
   * You can make text **bold** by writing it with two of them `**like this**` or `__like this__`
   * You can make text `quoted` by writing it with backticks `` `like this` ``
   * You can add [links](#) by writing them `[like this](cdiginc.com)`
