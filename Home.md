@@ -12,6 +12,7 @@
   * [Project Structure](#project-structure)
   * [Hashes & Caches](#hashes--caches)
 * [Features](#features)
+  * [Comments](#comments)
   * [Dev Mode](#dev-mode)
   * [Focus Mode](#focus-mode)
   * [Print](#print)
@@ -124,6 +125,18 @@ One last tip: Here's a great way to make sure you're sharing identical files bet
 <br><br>
 
 # Features
+
+<br>
+
+### Comments
+When previewing a cd-module Artifact on LunchBox Sessions, you can now add comments!
+* Double-click on any cd-main to create a new comment.
+  * If you're not sure where the cd-mains are, hold the option/alt key to turn on Focus Mode, which will show cd-mains in yellow.
+* When you're done writing your comment, hit return, escape, or click outside the comment to save it.
+* Comments sync automatically. New comments by others will appear on the page after a brief delay.
+* You can edit your own comments.
+* To delete a comment, delete all the text.
+* Comments are associated with each Artifact version — newly deployed versions start off blank, and comments on old versions are saved with those versions.
 
 <br>
 
@@ -1436,6 +1449,11 @@ To debug the size and position of an element, add the `outline` attribute.
 <br><br>
 
 # Recent Changes
+
+<br>
+
+### 2023-03-20
+* LBS now supports [Comments](#comments) when previewing a cd-module Artifact.
 
 <br>
 
