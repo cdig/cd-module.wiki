@@ -136,7 +136,8 @@ When previewing a cd-module Artifact on LunchBox Sessions, you can now add comme
   * You can make text *italic* by writing it with asterisks or underscores `*like this*` or `_like this_`
   * You can make text **bold** by writing it with two of them `**like this**` or `__like this__`
   * You can make text `quoted` by writing it with backticks `` `like this` ``
-  * Links and most other Markdown tags _probably_ don't work, but I won't stop you from trying!
+  * You can make text [into a link](#) by writing it `[like this](cdiginc.com)`
+  * Other Markdown tags _might_ not work, but I won't stop you from trying!
 * When you're done writing your comment, hit return, escape, or click outside the comment to save it.
 * Comments sync automatically. New comments by others will appear on the page after a brief delay.
 * You can edit your own comments. To delete a comment, delete all the text.
