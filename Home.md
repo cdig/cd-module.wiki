@@ -1059,26 +1059,32 @@ If you want to use a specific font, the following fonts are available:
 
 * architects-daughter
 * helsinki
-* lato (the default)
-  * lato-black
-  * lato-bold
-  * lato-hairline
-  * lato-heavy
-  * lato-light
-  * lato-medium
-  * lato-semibold
-  * lato-thin
-* quicksand
-  * quicksand-light
-  * quicksand-bold
+* lato-black
+* lato-black-italic (†)
+* lato-bold
+* lato-bold-italic (†)
+* lato-hairline
+* lato-hairline-italic (†)
+* lato-heavy
+* lato-heavy-italic (†)
+* lato-italic
+* lato-light
+* lato-light-italic (†)
+* lato-medium
+* lato-medium-italic (†)
+* lato-regular (†)
+* lato-semibold
+* lato-semibold-italic (†)
+* lato-thin
+* lato-thin-italic (†)
 * rock-salt
-* varela-round
-  * varela-round-bold
+
+Note: fonts marked with a (†) are not yet available (as of May, 2023). Check back in a few weeks.
 
 Apply fonts in your HTML as a class:
 
 ```html
-<div class="quicksand">I'm Quicksand</div>
+<div class="helsinki">I'm Helsinki</div>
 <div class="lato-heavy">I'm Lato Heavy</div>
 ```
 
