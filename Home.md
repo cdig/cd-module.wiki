@@ -903,14 +903,14 @@ Please only use small-row in situations where cd-row absolutely does not work, a
 We sometimes want a way to say, "This element _has_ to be a certain minimum width, and so on narrow screens, we want it to scroll side to side". Enter the `<side-scroller>`:
 
 ```html
-<side-scroller em-width="50">
-  <table>
+<side-scroller>
+  <table em-width="50">
     ...
   </table>
 <side-scroller>
 ```
 
-* The `em-width` you give it is a _minimum_ width.
+* Put one thing inside the side-scroller, and give it an em-width. Fingers crossed, it'll always been exactly that wide, but it'll scroll sideways on small screens.
 * On iOS, Android, and Macs with trackpads, there's no UI hint that the item can be scrolled sideways. On Windows and Macs with mice, there will probably be a horizontal scroll bar at the bottom.
 * This custom element is experimental, so please ask for help using it if it doesn't work as expected.
 
