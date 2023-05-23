@@ -1465,6 +1465,7 @@ To debug the size and position of an element, add the `outline` attribute.
 * `cdig` or 'cdig help' will display all of the valid cdig commands. 
   * `cdig help dev` will display all of the flags you can add to your commands
 * Translation Commands
+  * `cdig scan` to compare translation versions
   * `cdig watch -l es`
   * `cdig deploy -l es`
 
