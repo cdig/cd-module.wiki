@@ -66,6 +66,7 @@
   * [legend](#legend)
   * [no-more-lookie-inside](#no-more-lookie-inside)
   * [outline](#outline)
+# [Miscellaneous](#miscellaneous)
 
 
 <br><br>
@@ -1558,3 +1559,11 @@ To debug the size and position of an element, add the `outline` attribute.
 
 ### 2017-12-08
 * Added [small-circle](#small-circle) shape class.
+
+# Miscellaneous
+## CDIG Terminal Commands
+* `cdig` / 'cdig help' will display all of the valid cdig commands. 
+    `cdig help dev` will display all of the flags you can add to your commands
+* Translation Commands
+    `cdig watch -l es`
+    `cdig deploy -l es`
