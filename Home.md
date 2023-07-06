@@ -422,7 +422,7 @@ For an example of this game type, see the [Compare Two Systems](https://www.lunc
     ```
     If adding this CSS makes your pieces panel look messed up, just refresh the page.
 * The game creates the pieces panel for you, so bear in mind that it's going to get prepended to your activity (before the cd-map).
-* Piece it together CAN NOT be used with an SVGA as a background element! (Because of a load-time race condition between PIT and SVGA. Robyn, quit trying to make this happen.)
+* Piece it together CAN NOT be used with an SVGA as a background element! (This is because of a load-time race condition between PIT and SVGA. Robyn, quit trying to make this happen.)
 
 <br>
 
