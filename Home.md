@@ -1461,11 +1461,11 @@ To debug the size and position of an element, add the `outline` attribute.
 
 
 <br><br>
-# Adventures
+# Adventure
 ## Structure
 Adventures are built off of CD-module. Create a single html page, and make sure to give the cd-page an id of "adventure". This is a special id with special powers. Each cd-main in that page will become a single "page", gone through in the order you list in the html.
 
-###Sample Adventure html Page
+### Sample Adventure html Page
 ```<cd-page id="adventure">
   
   <cd-main>
@@ -1494,7 +1494,8 @@ Adventures are built off of CD-module. Create a single html page, and make sure 
     
   </cd-main>
   
-</cd-page>```
+</cd-page>
+```
 <br><br>
 
 # Miscellaneous
