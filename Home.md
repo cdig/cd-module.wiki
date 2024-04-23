@@ -66,6 +66,7 @@
   * [legend](#legend)
   * [no-more-lookie-inside](#no-more-lookie-inside)
   * [outline](#outline)
+* [Adventure](#adventure)
 * [Miscellaneous](#miscellaneous)
 
 
