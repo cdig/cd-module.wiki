@@ -1465,32 +1465,33 @@ To debug the size and position of an element, add the `outline` attribute.
 ## Structure
 Adventures are built off of CD-module. Create a single html page, and make sure to give the cd-page an id of "adventure". This is a special id with special powers. Each cd-main in that page will become a single "page", gone through in the order you list in the html.
 
+### Can I...?
+We *think* you can do anything in an Adventure that you can do in a cd-main, so this would include incorporating video, Piece It Together, Choice Words, & more. Please add notes here as you learn more about what works and what doesn't.
+
+#### Successfully used!
+* SVGA
+* cd-map
+
+
 ### Sample Adventure html Page
 ```<cd-page id="adventure">
   
   <cd-main>
     
-    <img src="images/001-first-day.png">
+    <img src="images/first-day.png">
     
   </cd-main>
   <cd-main>
     
-    <img src="images/002-skills.png">
+    <cd-map>
+      <img src="images/jungle.png">
+      <img editable pin="bottom" class="pg11-guys" src="images/pg11.svg">
+    </cd-map>
     
   </cd-main>
   <cd-main>
     
-    <img src="images/003-lets-see.png">
-    
-  </cd-main>
-  <cd-main>
-    
-    <img src="images/004-around-somewhere.png">
-    
-  </cd-main>
-  <cd-main>
-    
-    <img src="images/005-parts-box.png">
+    <object data="svga/pg29.html"></object>
     
   </cd-main>
   
