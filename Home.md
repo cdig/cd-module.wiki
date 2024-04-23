@@ -1474,7 +1474,8 @@ We *think* you can do anything in an Adventure that you can do in a cd-main, so 
 
 
 ### Sample Adventure html Page
-```<cd-page id="adventure">
+```
+<cd-page id="adventure">
   
   <cd-main>
     
