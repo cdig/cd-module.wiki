@@ -1460,6 +1460,41 @@ To debug the size and position of an element, add the `outline` attribute.
 
 
 <br><br>
+# Adventures
+## Structure
+Adventures are built off of CD-module. Create a single html page, and make sure to give the cd-page an id of "adventure". This is a special id with special powers. Each cd-main in that page will become a single "page", gone through in the order you list in the html.
+
+###Sample Adventure html Page
+```<cd-page id="adventure">
+  
+  <cd-main>
+    
+    <img src="images/001-first-day.png">
+    
+  </cd-main>
+  <cd-main>
+    
+    <img src="images/002-skills.png">
+    
+  </cd-main>
+  <cd-main>
+    
+    <img src="images/003-lets-see.png">
+    
+  </cd-main>
+  <cd-main>
+    
+    <img src="images/004-around-somewhere.png">
+    
+  </cd-main>
+  <cd-main>
+    
+    <img src="images/005-parts-box.png">
+    
+  </cd-main>
+  
+</cd-page>```
+<br><br>
 
 # Miscellaneous
 ## CDIG Terminal Commands
