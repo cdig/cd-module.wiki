@@ -496,7 +496,9 @@ Locking can be applied to content within a cd-module. It removes all of the rest
 ##### cd-activity Locking
 
 2. Skip to the bottom of activities.coffee, and follow the pattern to enter your locking cd-activities/svgas. E.g. If you want to lock at this cd-activity, `<cd-activity name="azipod1-1" points="100" type="Et Tu, Q?">` , add `setupActivity("azipod1-1")` to the setup. 
-3.
+
+#### svga
+Will fill in info here as soon as I remember where I have used this.
 
 <br><br>
 
