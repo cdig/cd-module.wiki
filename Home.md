@@ -29,6 +29,7 @@
   * [Choice Words](#choice-words)
   * [Piece It Together](#piece-it-together)
   * [Q&A](#qa)
+  * [Locking](#locking)
 * [Elements](#elements)
   * [Standard Element Styling](#standard-element-styling)
   * [HTML Comments](#html-comments)
@@ -480,7 +481,26 @@ The answers will be shuffled, except when the first answer is "True" or if there
 * Writing guidelines for questions [found here](https://github.com/cdig/docs/wiki/Writing-Standards#multiple-choice-questions).
 * You can add a `show-answer` attribute to put the Q&A activity in a mode that just shows the correct answer, useful for answer keys. Eg: `<cd-activity type="Et Tu, Q?" show-answer ...></cd-activity>`
 
+
 <br><br>
+### Locking
+This is in beta, at best.
+<br>
+Locking can be applied to content within a cd-module. It removes all of the rest of the cd-main until the user causes the content to unlock. See: Power Amplification Card Puzzles. You can use cd-activities and svgas to lock content.
+
+#### Setup 
+
+1. Grab a copy of `activities.coffee` and `activities.scss` from an existing locking cd-module, and put it into your project. The coffee file goes inside of source/pages, and the scss can go into pages/styles, or just stay inside of pages.
+
+
+##### cd-activity Locking
+
+2. Skip to the bottom of activities.coffee, and follow the pattern to enter your locking cd-activities/svgas. E.g. If you want to lock at this cd-activity, `<cd-activity name="azipod1-1" points="100" type="Et Tu, Q?">` , add `setupActivity("azipod1-1")` to the setup. 
+3.
+
+<br><br>
+
+##### SVGA Locking
 
 # Elements
 
