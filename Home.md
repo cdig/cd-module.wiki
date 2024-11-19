@@ -1310,7 +1310,7 @@ Gives the element `display: inline-block`, which is useful as a gentle way to di
 
 <br>
 
-####narrative-speech
+#### narrative-speech
 
 * This feature is intended for adventure style cd-module projects.
 
