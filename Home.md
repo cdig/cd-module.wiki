@@ -1310,6 +1310,34 @@ Gives the element `display: inline-block`, which is useful as a gentle way to di
 
 <br>
 
+####narrative-speech
+
+* This feature is intended for adventure style cd-module projects.
+
+* There should be two `<div>` tags nested within another `<div>` tag, the parent tag uses the class <b>narrative-speech</b>. Eg.
+
+```html
+<div class="narrative-speech">
+  <div class="billy">Billy</div>
+  <div class="general">So it's your first day on the job. Congratulations!<br>We've had a pump failure on the HPU for our hydraulic    press and we need a replacement ASAP.</div>
+</div>
+```
+
+* Using the example above. The author of the project declares two SCSS classes(billy and general), within the stylesheet the author will only have to set the <b>background-color</b> and <b>border-color</b> properties. Eg.
+
+```scss
+.billy{
+  background-color: #3F5CA6;
+  border-color: #3F5CA6;
+}
+.general{
+  background-color: #363A49dd;
+  border-color: #363A49;
+}
+```
+
+<br>
+
 #### strike
 Adds a ~~line-through / strike-through~~ to the text.
 ```html
