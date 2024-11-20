@@ -1314,7 +1314,7 @@ Gives the element `display: inline-block`, which is useful as a gentle way to di
 
 * This feature is intended for adventure style cd-module projects.
 
-* There should be two `<div>` tags nested within another `<div>` tag, the parent tag uses the class <b>narrative-speech</b>. Eg.
+* There should be two <div> tags nested within another <div> tag. The parent tag uses the class narrative-speech. E.g.
 
 ```html
 <div class="narrative-speech">
@@ -1323,7 +1323,7 @@ Gives the element `display: inline-block`, which is useful as a gentle way to di
 </div>
 ```
 
-* Using the example above. The author of the project declares two SCSS classes(billy and general), within the stylesheet the author will only have to set the <b>background-color</b> and <b>border-color</b> properties. Eg.
+* Using the example above, the author of the project declares two SCSS classes, (billy and general), within the stylesheet. The author will have to set the background-color and border-color properties, but positioning properties are taken care of by narrative-speech. E.g.
 
 ```scss
 .billy{
