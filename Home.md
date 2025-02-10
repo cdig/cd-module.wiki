@@ -1522,6 +1522,17 @@ We *think* you can do anything in an Adventure that you can do in a cd-main, so 
 * SVGA
 * cd-map
 
+### Inline Answers in Adventures
+Inline answers do not render properly when the parent `<cd-main>` is set to `display: none;`. The work-around for this is to add the `adventure-forced-ia-reload` attribute to any parent `<cd-main>` with `<inline-answer>` tags within, doing this will force the elements to recalculate their width styles when the parent `<cd-main>` becomes visible.
+
+```
+<cd-main id="someAdventureSlide" adventure-forced-ia-reload>
+   <cd-map>
+      <inline-answer label="Radius" hint="-.--" unit="in" answer="1.78"></inline-answer>
+   </cd-map>
+</cd-main>
+```
+
 
 ### Sample Adventure html Page
 ```
