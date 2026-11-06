@@ -19,6 +19,7 @@
   * [SVGs with Custom Fonts](#svgs-with-custom-fonts)
   * [Title, Ending, Byline](#title-ending-byline)
   * [Warnings](#warnings)
+  * [Units](#units)
 * [SVGA](#svga)
   * [SVGA Auto-Compiling](#svga-auto-compiling)
   * [SVGA Embedding from LBS](#svga-embedding-from-lbs)
@@ -230,6 +231,67 @@ Here are a few examples of errors caught by the Warnings feature.
 * Each id must be unique
 * Each activity must have a unique name
 * Don't put images, objects, or videos directly in cd-row — wrap them in a div
+
+
+<br>
+
+### Units
+
+In a cd-module every version of the three choices learners have(Imperial, SI, and Bar) have to be written by hand.
+
+To do this in a cd-module label each version with an attribute unique to the three unit selection options, `lbs-imperial`, `lbs-si`, or `lbs-bar`.
+
+This is what it looks like:
+```html
+<p>Max pressure is
+	<span lbs-imperial>3000 psi</span>
+	<span lbs-si>2000 kPa</span>
+	<span lbs-bar>1000 bar</span>.
+</p>
+```
+
+If an element is identical in both metric systems you can use both attributes:
+
+```html
+<span lbs-si lbs-bar>20 cm</span>
+```
+
+This works for any element in cd-module pages:
+
+```html
+<div lbs-imperial>
+	<h1>This entire section is:</h1>
+	<p>Imperial Units<p>
+</div>
+<div lbs-si>
+	<h1>This entire section is:</h1>
+	<p>SI/Metric Units<p>
+</div>
+<div lbs-bar>
+	<h1>This entire section is:</h1>
+	<p>Bar/Metric Units<p>
+</div>
+<div lbs-imperial lbs-si>
+	<h1>This entire section is:</h1>
+	<p>Imperial Units and SI/Metric Units<p>
+</div>
+```
+
+This also works with custom html elements, note that each has to be set up independently:
+
+```
+<inline-answer lbs-imperial answer="3000" unit="psi"></inline-answer>
+<inline-answer lbs-si answer="2000" unit="kPa"></inline-answer>
+<inline-answer lbs-si lbs-bar answer="80" unit="cm"></inline-answer>
+```
+
+#### Units for SVGA in cd-modules
+
+Every SVGA is told by the cd-module page what the users unit preference so you don’t have to worry about anything other than updating the SVGA drawing and code(please refer to the SVGA wiki for drawing and code instructions). 
+
+#### Debugging
+
+The same parameters appended to the end of your project in SVGA work for cd-module as well, just use `?units=imperial`, `?units=si`, or `?units=bar` to force the page to load to the variation you want to see. This is useful for local builds where we have no way of reading the users profile from the live site.
 
 
 <br><br>
