@@ -730,6 +730,9 @@ cd-map {
 5. Position your elements using `editable`. Repeat steps 3 to 5 as needed.
 6. Remove the `outline` and all `editable` attrs.
 
+#### Troubleshooting an SVG in a cd-map being too small in Column view
+Robyn, did you use Illustrator to create and export the image? Illustrator likes to export with responsive checked. This removes the width and height from the svg. Solution: Uncheck "Responsive" in the svg export dialogue box.
+
 <br>
 
 ### `<cd-module>` wrapper
